@@ -37,6 +37,15 @@ async function fotoPixabay(p, sugeridas = []) {
   if (process.env.PIN_FOTO_TESTE) return { id: 0, por: 'teste', pagina: '', dados: fs.readFileSync(process.env.PIN_FOTO_TESTE).toString('base64') }; // só para testar o visual
   const key = process.env.PIXABAY_API_KEY;
   if (!key) return null;
+  // Foto escolhida à mão (PIN_FOTOS = {"slug": idPixabay})
+  const escolhida = (() => { try { return JSON.parse(process.env.PIN_FOTOS || '{}')[p.slug]; } catch { return null; } })();
+  if (escolhida) {
+    try {
+      const r = await fetch(`https://pixabay.com/api/?key=${encodeURIComponent(key)}&id=${encodeURIComponent(escolhida)}`, { signal: AbortSignal.timeout(30000) });
+      const ph = r.ok ? ((await r.json()).hits || [])[0] : null;
+      if (ph) { const img = await fetch(ph.largeImageURL, { signal: AbortSignal.timeout(60000) }); if (img.ok) return { id: ph.id, por: ph.user, pagina: ph.pageURL, busca: 'escolhida', tags: ph.tags, dados: Buffer.from(await img.arrayBuffer()).toString('base64') }; }
+    } catch {}
+  }
   const buscas = [...sugeridas, ...(CURADAS[p.category] || CURADAS.treino)];
   for (const q of buscas) {
     const chave = q.toLowerCase().split(/\s+/).filter(w => w.length > 3 && !GENERICAS_FOTO.has(w));
@@ -46,6 +55,8 @@ async function fotoPixabay(p, sugeridas = []) {
       const ok = h => {
         if (estado.fotos.includes(h.id) || h.imageHeight < h.imageWidth * 1.2) return false;
         const t = String(h.tags || '').toLowerCase();
+        if (/\b(alcohol|wine|cocktail|bar|beer|whisky|vodka|cigarette|smoking|lingerie|bikini|sexy|erotic|nude)\b/.test(t)) return false;
+        if (!/(fitness|workout|exercise|gym|yoga|sport|training|running|pilates|dumbbell|athlet|skin|beauty|cosmetic|cream|spa|fashion|sneaker|activewear|sportswear|wellness|self care|healthy)/.test(t)) return false;
         return chave.length ? chave.some(w => t.includes(w.replace(/s$/, ''))) : true;
       };
       const ph = ((await r.json()).hits || []).find(ok);
