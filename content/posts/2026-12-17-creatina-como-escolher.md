@@ -47,9 +47,9 @@ Potes maiores costumam sair mais em conta por grama, mas só valem a pena se voc
 
 O rótulo mostra quanto de creatina tem em cada porção e qual é a recomendação do fabricante. É essa orientação que você deve seguir, sempre combinada com o seu nutricionista.
 
-## As mais vendidas
+## Algumas opções para conhecer
 
-Três creatinas em pó que estão entre as mais vendidas:
+Três creatinas em pó, em tamanhos diferentes. Escolha pelo tamanho de pote que faz sentido para a sua rotina:
 
 [[produto:creatina-growth-250g]]
 

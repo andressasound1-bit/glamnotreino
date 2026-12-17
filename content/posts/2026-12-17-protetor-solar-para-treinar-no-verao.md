@@ -34,7 +34,7 @@ Procure protetores com **textura leve e toque seco**, que deixam menos brilho. I
 
 [[produto:protetor-anthelios-fps80]]
 
-O Anthelios da La Roche-Posay tem FPS 80, é antioleosidade e vem em 40 g. É um dos protetores faciais mais vendidos, muito procurado por quem tem pele oleosa.
+O Anthelios da La Roche-Posay tem FPS 80, é antioleosidade e vem em 40 g. É indicado para pele oleosa.
 
 ### Pele sensível
 
