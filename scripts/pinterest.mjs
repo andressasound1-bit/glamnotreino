@@ -26,23 +26,33 @@ const site = config.siteUrl.replace(/\/$/, '');
 const urlArtigo = p => `${site}/${p.slug}/`;
 
 // ---------- foto vertical do Pixabay ----------
-async function fotoPixabay(p) {
+// Fotos de estilo de vida: buscas em inglês (da IA + lista própria) e só aceita foto cujas etiquetas combinem com a busca.
+const CURADAS = {
+  treino: ['woman workout home', 'woman fitness training', 'woman yoga mat', 'woman dumbbells gym'],
+  estilo: ['woman sportswear', 'woman running sneakers', 'woman leggings fitness', 'woman activewear outdoor'],
+  cuidados: ['woman skincare routine', 'woman applying cream face', 'woman self care spa', 'woman sunscreen beach'],
+};
+const GENERICAS_FOTO = new Set(['woman', 'women', 'girl', 'female', 'photo', 'with', 'home', 'beautiful']);
+async function fotoPixabay(p, sugeridas = []) {
   if (process.env.PIN_FOTO_TESTE) return { id: 0, por: 'teste', pagina: '', dados: fs.readFileSync(process.env.PIN_FOTO_TESTE).toString('base64') }; // só para testar o visual
   const key = process.env.PIXABAY_API_KEY;
   if (!key) return null;
-  const reserva = { treino: ['woman fitness workout', 'woman yoga'], estilo: ['woman activewear', 'woman fashion sneakers'], cuidados: ['woman skincare', 'beauty self care'] }[p.category] || ['woman fitness'];
-  const catPx = { treino: 'sports', estilo: 'fashion', cuidados: 'beauty' }[p.category] || '';
-  const buscas = [[p.keyword, 'pt'], [String(p.keyword || '').split(' ').slice(0, 2).join(' '), 'pt'], ...(p.tags || []).slice(0, 2).map(t => [t, 'pt']), ...reserva.map(q => [q, 'en'])];
-  for (const [q, lang] of buscas) {
-    if (!q) continue;
+  const buscas = [...sugeridas, ...(CURADAS[p.category] || CURADAS.treino)];
+  for (const q of buscas) {
+    const chave = q.toLowerCase().split(/\s+/).filter(w => w.length > 3 && !GENERICAS_FOTO.has(w));
     try {
-      const r = await fetch(`https://pixabay.com/api/?key=${encodeURIComponent(key)}&q=${encodeURIComponent(q)}&lang=${lang}&image_type=photo&orientation=vertical&safesearch=true&min_height=1400&per_page=40&order=popular${catPx ? '&category=' + catPx : ''}`, { signal: AbortSignal.timeout(30000) });
+      const r = await fetch(`https://pixabay.com/api/?key=${encodeURIComponent(key)}&q=${encodeURIComponent(q)}&lang=en&image_type=photo&orientation=vertical&safesearch=true&min_height=1400&per_page=60&order=popular`, { signal: AbortSignal.timeout(30000) });
       if (!r.ok) continue;
-      const ph = ((await r.json()).hits || []).find(h => !estado.fotos.includes(h.id) && h.imageHeight >= h.imageWidth * 1.2);
+      const ok = h => {
+        if (estado.fotos.includes(h.id) || h.imageHeight < h.imageWidth * 1.2) return false;
+        const t = String(h.tags || '').toLowerCase();
+        return chave.length ? chave.some(w => t.includes(w.replace(/s$/, ''))) : true;
+      };
+      const ph = ((await r.json()).hits || []).find(ok);
       if (!ph) continue;
       const img = await fetch(ph.largeImageURL, { signal: AbortSignal.timeout(60000) });
       if (!img.ok) continue;
-      return { id: ph.id, por: ph.user, pagina: ph.pageURL, dados: Buffer.from(await img.arrayBuffer()).toString('base64') };
+      return { id: ph.id, por: ph.user, pagina: ph.pageURL, busca: q, tags: ph.tags, dados: Buffer.from(await img.arrayBuffer()).toString('base64') };
     } catch {}
   }
   return null;
@@ -68,11 +78,13 @@ async function chamada(p) {
     const { conformidade } = await import('./conformidade.mjs');
     const r = parseJson(await askAI(
       'Você escreve capas de pins do Pinterest para o Glam no Treino, um blog feminino de treino, looks fitness e autocuidado. Tom: inspirador, acolhedor e elegante, como uma revista. Nunca prometa resultado (emagrecer, definir, curar), nunca cite preço, remédio ou dose. Responda só JSON.',
-      `Artigo: "${p.title}"\nResumo: ${p.description}\n\nCrie:\n- "chamada": frase inspiracional curta em português (3 a 7 palavras) que faça a pessoa querer salvar o pin. Marque UMA palavra de destaque entre *asteriscos*.\n- "gancho": subtítulo de até 60 caracteres dizendo o que o guia ensina.\n\nJSON: {"chamada":"...","gancho":"..."}`,
+      `Artigo: "${p.title}"\nResumo: ${p.description}\n\nCrie:\n- "chamada": frase inspiracional curta em português (3 a 7 palavras) que faça a pessoa querer salvar o pin. Marque UMA palavra de destaque entre *asteriscos*.\n- "gancho": subtítulo de até 55 caracteres dizendo o que o guia ensina.\n- "fotos": 3 buscas curtas em INGLÊS (2 a 4 palavras) para achar no Pixabay fotos bonitas, claras e inspiradoras no estilo Pinterest, de preferência com uma mulher, ligadas ao tema (ex.: "woman protein shake gym").\n\nJSON: {"chamada":"...","gancho":"...","fotos":["...","...","..."]}`,
       { temperature: 0.8 }));
     const ch = String(r?.chamada || '').trim(), g = String(r?.gancho || '').trim();
     const palavras = ch.replace(/\*/g, '').split(/\s+/).length;
-    if (ch && palavras >= 2 && palavras <= 9 && g.length <= 80 && !conformidade(`${ch} ${g}`).length) return { chamada: ch, gancho: g };
+    const fotos = (Array.isArray(r?.fotos) ? r.fotos : []).map(String).filter(x => /^[a-z ]{4,40}$/i.test(x)).slice(0, 3);
+    if (ch && palavras >= 2 && palavras <= 9 && g.length <= 70 && !conformidade(`${ch} ${g}`).length) return { chamada: ch, gancho: g, fotos };
+    return { ...base, fotos };
   } catch (e) { console.warn(`Chamada da IA: ${e.message}`); }
   return base;
 }
@@ -80,7 +92,7 @@ async function chamada(p) {
 function html(p, foto, txt) {
   const destaque = s => esc(s).replace(/\*([^*]+)\*/, '<em>$1</em>').replace(/\*/g, '');
   const n = txt.chamada.replace(/\*/g, '').length;
-  const fs_ = n > 60 ? 66 : n > 40 ? 78 : n > 26 ? 90 : 104;
+  const fs_ = n > 44 ? 68 : n > 26 ? 80 : 98;
   const sub = txt.gancho || '';
   const imagem = foto ? `<div class="foto" style="background-image:url(data:image/jpeg;base64,${foto.dados})"></div>`
     : `<div class="foto sem"><img src="${logo}" alt=""></div>`;
@@ -98,7 +110,7 @@ body{width:${W}px;height:${H}px;overflow:hidden;background:#fbf3ee;font-family:"
 .brilho{font-size:26px;color:${C.para};letter-spacing:.3em;text-transform:uppercase;font-weight:700;margin-bottom:22px}
 h1{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:${fs_}px;line-height:1.04;letter-spacing:-.01em}
 h1 em{font-style:italic;color:${C.para}}
-.sub{margin:26px auto 0;max-width:780px;font-size:30px;line-height:1.35;color:#6a5f6c;font-weight:500}
+.sub{margin:22px auto 0;max-width:800px;font-size:28px;line-height:1.35;color:#6a5f6c;font-weight:500;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .rodape{position:absolute;left:72px;right:72px;bottom:58px;display:flex;align-items:center;justify-content:space-between;border-top:2px solid #f0dfe4;padding-top:30px}
 .marca{display:flex;align-items:center;gap:14px;font-family:"DM Serif Display",Georgia,serif;font-size:36px}
 .marca img{width:50px;height:50px}
@@ -176,15 +188,15 @@ if (!PREVIA) { token = await tokenPinterest(); board = await quadro(token); }
 for (const p of fila) {
   // Só fixa artigo que já está no ar (o Pinterest visita o link).
   if (!PREVIA) { const r = await fetch(urlArtigo(p), { method: 'HEAD', signal: AbortSignal.timeout(20000) }).catch(() => null); if (!r?.ok) { console.log(`Ainda não está no ar, fica para a próxima: ${p.slug}`); continue; } }
-  const foto = await fotoPixabay(p);
   const txt = await chamada(p);
+  const foto = await fotoPixabay(p, txt.fotos || []);
   const { png, tmp } = fotografar(p, foto, txt);
   if (PREVIA) {
     const dest = path.join(process.env.PIN_PREVIA_DIR || os.tmpdir(), `pin-${p.slug}.png`);
     fs.copyFileSync(png, dest); fs.rmSync(tmp, { recursive: true, force: true });
     // Ficha do pin (para publicar à mão pelo navegador enquanto a API não é liberada)
     fs.writeFileSync(dest.replace(/\.png$/, '.json'), JSON.stringify({ slug: p.slug, titulo: p.title.slice(0, 100), descricao: descricao(p, txt), link: `${urlArtigo(p)}?utm_source=pinterest&utm_medium=social`, alt: (p.photo?.alt || p.title).slice(0, 500), chamada: txt.chamada, gancho: txt.gancho, foto: foto ? { id: foto.id, por: foto.por, pagina: foto.pagina } : null }, null, 2));
-    console.log(`Prévia: ${dest} — "${txt.chamada}"${foto ? ` (foto Pixabay de ${foto.por})` : ' (sem foto: fundo desenhado)'}`);
+    console.log(`Prévia: ${dest} — "${txt.chamada}"${foto ? ` (foto Pixabay de ${foto.por}, busca "${foto.busca}": ${foto.tags})` : ' (sem foto: fundo desenhado)'}`);
     continue;
   }
   try {
