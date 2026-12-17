@@ -5,6 +5,7 @@
 //   node scripts/generate.mjs        -> escreve um guia
 //   node scripts/generate.mjs --dry  -> só mostra o que escolheria
 import fs from 'node:fs';
+import { conformidade } from './conformidade.mjs';
 import path from 'node:path';
 import { ROOT, config, slugify, serializeFrontmatter, readPosts, brazilNowIso } from './lib.mjs';
 import { askAI, parseJson } from './ia.mjs';
@@ -202,6 +203,30 @@ async function seoCheck(a) {
   if (a.seoTitle && a.seoTitle.length > 60) a.seoTitle = a.seoTitle.slice(0, 60).replace(/\s+\S*$/, '');
 }
 
+
+// ---------------- revisão de conformidade (regras do programa de afiliados e de saúde) ----------------
+// Cada regra: nome legível + expressão. Se algo aparecer, a IA reescreve só o trecho; se continuar, o artigo NÃO é publicado.
+async function revisaConformidade(a) {
+  const partes = () => [
+    ...a.body.split(/\n{2,}/).map((t, i) => ({ t, set: v => { const ps = a.body.split(/\n{2,}/); ps[i] = v; a.body = ps.join('\n\n'); } })),
+    { t: a.title, set: v => { a.title = v; } }, { t: a.seoTitle || '', set: v => { a.seoTitle = v; } }, { t: a.description, set: v => { a.description = v; } },
+  ];
+  for (let rodada = 0; rodada < 2; rodada++) {
+    const ruins = partes().filter(x => x.t && conformidade(x.t).length);
+    if (!ruins.length) break;
+    console.log(`Revisão de conformidade: ${[...new Set(ruins.flatMap(x => conformidade(x.t)))].join(', ')} (${ruins.length} trecho(s))`);
+    const fix = parseJson(await ai(`${VOICE}\nVocê é revisora. Reescreva cada trecho mantendo o sentido e o formato markdown, mas removendo o problema indicado. Não cite preços, não compare produtos, não indique doses (diga "siga a recomendação do rótulo e converse com um nutricionista ou médico"), não prometa resultados. Mantenha marcadores [[produto:...]] intactos. Responda SOMENTE com JSON.`,
+      `Trechos:\n${ruins.map((x, i) => `#${i + 1} [problema: ${conformidade(x.t).join(', ')}]\n${x.t}`).join('\n\n')}\n\nJSON: {"trechos": ["texto corrigido do #1", "texto corrigido do #2", ...]}`, { temperature: 0.2 }));
+    (fix.trechos || []).forEach((v, i) => { if (ruins[i] && typeof v === 'string' && v.trim()) ruins[i].set(v.trim()); });
+  }
+  // Perguntas, respostas e resumo: o que ainda tiver problema é descartado.
+  a.faq = (a.faq || []).filter(f => !conformidade(`${f.q} ${f.a}`).length);
+  a.takeaways = (a.takeaways || []).filter(t => !conformidade(t).length);
+  const sobrou = conformidade([a.title, a.seoTitle, a.description, a.body].join('\n'));
+  if (sobrou.length) { console.warn(`Artigo bloqueado na revisão de conformidade: ${sobrou.join(', ')}. Nada publicado.`); return false; }
+  return true;
+}
+
 // ---------------- principal ----------------
 async function main() {
   const category = nextCategory();
@@ -228,6 +253,7 @@ ${relatedBlock(category)}`, { temperature: 0.6 }));
   a.body = a.body.replace(/\[([^\]]+)\]\((\/[^)\s]*|https?:\/\/[^)\s]+)\)/g, (m, t, u) => u.startsWith('/') && slugs.has(u.replace(/^\/|\/$/g, '')) ? m : t)
     .replace(/\[\[produto:([\w-]+)\]\]/g, (m, id) => produtos.some(x => x.id === id) ? m : '');
   await seoCheck(a);
+  if (!(await revisaConformidade(a))) return;
 
   const slug = slugify(a.keyword).slice(0, 60).replace(/-+$/, '');
   if (posts.some(x => x.slug === slug)) { console.warn(`Já existe um artigo com o endereço /${slug}/; nada publicado.`); return; }

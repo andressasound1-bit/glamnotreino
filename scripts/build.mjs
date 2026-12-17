@@ -141,7 +141,7 @@ const grid = (items, cls = '') => `<div class="grid ${cls}">${items.map(p => car
 // ---------- produtos ----------
 const ml = p => `<a class="btn btn-buy" href="${esc(p.url)}" target="_blank" rel="sponsored nofollow noopener">Ver oferta ${icon('arrow', 16)}</a><p class="buy-where">no Mercado Livre</p>`;
 function priceHtml(p) {
-  if (!p.price) return '<p class="price price-none">Confira o preço atual</p>';
+  if (!p.price || precoVencido(p)) return '<p class="price price-none">Confira o preço atual no anúncio</p>';
   const off = p.oldPrice > p.price ? Math.round((1 - p.price / p.oldPrice) * 100) : 0;
   return `<p class="price">${p.oldPrice > p.price ? `<s>${brl(p.oldPrice)}</s>` : ''}<strong>${brl(p.price)}</strong>${off >= 5 ? `<span class="off">${off}% OFF</span>` : ''}</p>${p.priceDate ? `<p class="price-date">Preço visto em ${fmtShort(p.priceDate)} · pode mudar</p>` : ''}`;
 }
@@ -189,6 +189,13 @@ ${guides.length > 2 ? `<section><h2 class="section-title">Guias mais completos</
     title: `${config.siteName}: treino, estilo e cuidados pra brilhar todo dia`, description: config.description, canonical: '/', body,
     jsonld: [{ '@type': 'WebSite', name: config.siteName, url: abs('/'), inLanguage: 'pt-BR', publisher }, publisher],
   }));
+}
+
+// Preço com prazo de validade: depois de PRECO_DIAS sem conferir, o site esconde o valor (regra 5.4 do programa de afiliados).
+const PRECO_DIAS = config.precoValidadeDias || 7;
+function precoVencido(p) {
+  if (!p.priceDate) return true;
+  return (Date.now() - new Date(`${p.priceDate}T12:00:00-03:00`).getTime()) / 864e5 > PRECO_DIAS;
 }
 
 // ---------- loja ----------

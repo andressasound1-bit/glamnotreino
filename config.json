@@ -106,5 +106,6 @@
     "de": "#ff7a8c",
     "para": "#c42d5b",
     "destaque": "#ffe3b0"
-  }
+  },
+  "precoValidadeDias": 7
 }
