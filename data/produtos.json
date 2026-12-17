@@ -1,1 +1,758 @@
-[]
+[
+  {
+    "id": "kit-halteres-barra-anilhas-15kg",
+    "name": "Kit Halteres, Barra e Anilhas Ajustáveis 15kg",
+    "url": "https://meli.la/18SxRY1",
+    "category": "treino",
+    "tags": [
+      "halteres",
+      "academia em casa",
+      "musculação"
+    ],
+    "highlights": [
+      "Ajustável: vira halteres, barra ou kettlebell",
+      "15 kg no total",
+      "Ideal para montar academia em casa"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_662357-MLA98274992604_112025-AB.webp",
+    "price": 279.99,
+    "oldPrice": 397.58,
+    "featured": true,
+    "badge": "Mais vendido",
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "par-halteres-hexagonal-2kg",
+    "name": "Par de Halteres Hexagonal RMG8 Fit 2kg",
+    "url": "https://meli.la/2wA7mLx",
+    "category": "treino",
+    "tags": [
+      "halteres",
+      "iniciantes",
+      "academia em casa"
+    ],
+    "highlights": [
+      "Par de 2 kg",
+      "Formato hexagonal que não rola",
+      "Revestimento emborrachado"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_795776-MLA96152982443_102025-AB.webp",
+    "price": 64.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "corda-de-pular-speed-rope",
+    "name": "Corda de Pular Speed Rope 3m com Rolamento",
+    "url": "https://meli.la/1RyJC8Z",
+    "category": "treino",
+    "tags": [
+      "corda de pular",
+      "cardio",
+      "treino em casa"
+    ],
+    "highlights": [
+      "Rolamento duplo e cabo de aço",
+      "Pegadores emborrachados",
+      "Comprimento ajustável (3 m)"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_867552-MLA112449086376_062026-AB.webp",
+    "price": 19.97,
+    "featured": true,
+    "badge": "Top vendas",
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "bicicleta-ergometrica-spinning-6kg",
+    "name": "Bicicleta Ergométrica Spinning 6kg Sevenfit",
+    "url": "https://meli.la/17tHMUT",
+    "category": "treino",
+    "tags": [
+      "bicicleta ergométrica",
+      "cardio",
+      "academia em casa"
+    ],
+    "highlights": [
+      "Roda de inércia de 6 kg",
+      "Estilo spinning",
+      "Para treino de cardio em casa"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_900031-MLA122490601711_112026-AB.webp",
+    "price": 449.99,
+    "oldPrice": 1094,
+    "featured": true,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "barra-fixa-de-parede",
+    "name": "Barra Fixa de Parede Pull-up",
+    "url": "https://meli.la/1XKBfrq",
+    "category": "treino",
+    "tags": [
+      "barra fixa",
+      "costas",
+      "academia em casa"
+    ],
+    "highlights": [
+      "Uso interno ou externo",
+      "Kit completo",
+      "Para treino de costas e braços"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_878351-MLB105353920277_012026-AB.webp",
+    "price": 119.9,
+    "oldPrice": 235.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "halter-sextavado-6kg",
+    "name": "Halter RMG8 Fit 6kg Sextavado Emborrachado",
+    "url": "https://meli.la/21faYMm",
+    "category": "treino",
+    "tags": [
+      "halteres",
+      "musculação"
+    ],
+    "highlights": [
+      "6 kg (unidade)",
+      "Formato sextavado",
+      "Emborrachado"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_964344-MLA99395901848_112025-AB.webp",
+    "price": 74.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "kit-5-mini-band",
+    "name": "Kit 5 Faixas Elásticas Mini Band",
+    "url": "https://meli.la/2dS8XNA",
+    "category": "treino",
+    "tags": [
+      "mini band",
+      "elástico",
+      "glúteos",
+      "pilates"
+    ],
+    "highlights": [
+      "5 faixas de resistências diferentes",
+      "Para treino funcional, pilates e yoga",
+      "Cabe em qualquer bolsa"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_864141-MLA120239869697_102026-AB.webp",
+    "price": 19.99,
+    "oldPrice": 24.9,
+    "featured": true,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "luva-academia-neoprene",
+    "name": "Luva de Academia TOPSAND em Neoprene",
+    "url": "https://meli.la/1QcDq9A",
+    "category": "treino",
+    "tags": [
+      "luva",
+      "musculação",
+      "acessórios"
+    ],
+    "highlights": [
+      "Neoprene",
+      "Antiderrapante",
+      "Modelo unissex"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_779603-MLA114031722530_072026-AB.webp",
+    "price": 21.97,
+    "oldPrice": 24.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "step-funcional-60x30",
+    "name": "Step para Treino Funcional 60x30x10cm",
+    "url": "https://meli.la/1Sr87hW",
+    "category": "treino",
+    "tags": [
+      "step",
+      "aeróbico",
+      "treino em casa"
+    ],
+    "highlights": [
+      "60 x 30 x 10 cm",
+      "Para ginástica e funcional",
+      "Bom para treino aeróbico em casa"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_713889-MLB103449272465_012026-AB.webp",
+    "price": 48.99,
+    "oldPrice": 69,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "tapete-yoga-eva-10mm",
+    "name": "Tapete Tatame de Yoga e Pilates EVA 10mm",
+    "url": "https://meli.la/2ysH4Vw",
+    "category": "treino",
+    "tags": [
+      "tapete de yoga",
+      "colchonete",
+      "pilates"
+    ],
+    "highlights": [
+      "10 mm de espessura",
+      "Antiderrapante",
+      "100 x 50 cm"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_932437-MLB118317438465_092026-AB.webp",
+    "price": 31.95,
+    "oldPrice": 35.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "mini-bola-overball-25cm",
+    "name": "Mini Bola Overball 25cm Vollo",
+    "url": "https://meli.la/2aYNjEZ",
+    "category": "treino",
+    "tags": [
+      "bola",
+      "pilates",
+      "yoga"
+    ],
+    "highlights": [
+      "25 cm",
+      "Para pilates, yoga e funcional",
+      "Feita de PVC"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_795542-MLA99841726357_112025-AB.webp",
+    "price": 25.36,
+    "oldPrice": 27.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "meia-bola-bosu",
+    "name": "Meia Bola de Equilíbrio (Bosu) Balance Dome",
+    "url": "https://meli.la/2pZHexr",
+    "category": "treino",
+    "tags": [
+      "bosu",
+      "equilíbrio",
+      "pilates"
+    ],
+    "highlights": [
+      "Treino de equilíbrio",
+      "Para pilates, yoga e funcional",
+      "Cor preta"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_872841-MLA99508077876_112025-AB.webp",
+    "price": 218,
+    "oldPrice": 349.99,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "creatina-growth-250g",
+    "name": "Creatina Monohidratada Growth 250g",
+    "url": "https://meli.la/1quETze",
+    "category": "treino",
+    "tags": [
+      "creatina",
+      "suplementos"
+    ],
+    "highlights": [
+      "Monohidratada",
+      "Em pó, sem sabor",
+      "250 g"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_662415-MLA97812910758_112025-AB.webp",
+    "price": 34.9,
+    "oldPrice": 64.9,
+    "featured": true,
+    "badge": "Mais vendido",
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "creatina-dark-lab-1kg",
+    "name": "Creatina Monohidratada Dark Lab 1kg",
+    "url": "https://meli.la/1S1BjTW",
+    "category": "treino",
+    "tags": [
+      "creatina",
+      "suplementos"
+    ],
+    "highlights": [
+      "Monohidratada",
+      "1 kg",
+      "Sem sabor"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_603981-MLA115262802698_082026-AB.webp",
+    "price": 78.9,
+    "oldPrice": 159.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "whey-max-titanium-morango",
+    "name": "Whey Pro Max Titanium Concentrado Morango 1kg",
+    "url": "https://meli.la/2iQm6WK",
+    "category": "treino",
+    "tags": [
+      "whey",
+      "proteína",
+      "suplementos"
+    ],
+    "highlights": [
+      "Whey concentrado",
+      "Sabor morango",
+      "1 kg"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_608162-MLA112813208483_062026-AB.webp",
+    "price": 99.9,
+    "oldPrice": 179.84,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "whey-black-skull-chocolate",
+    "name": "Whey 100% HD Black Skull Chocolate 900g",
+    "url": "https://meli.la/2RZAVDZ",
+    "category": "treino",
+    "tags": [
+      "whey",
+      "proteína",
+      "suplementos"
+    ],
+    "highlights": [
+      "Proteína em pó",
+      "Sabor chocolate",
+      "900 g"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_908090-MLB123467972053_122026-AB.webp",
+    "price": 98.99,
+    "oldPrice": 149.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "legging-trifil-lupo",
+    "name": "Calça Legging Trifil Lupo Fitness",
+    "url": "https://meli.la/17tVcMM",
+    "category": "estilo",
+    "tags": [
+      "legging",
+      "feminino"
+    ],
+    "highlights": [
+      "Marca Lupo/Trifil original",
+      "Para academia",
+      "Modelo feminino"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_981662-MLB120564782035_102026-AB.webp",
+    "price": 75.39,
+    "oldPrice": 119,
+    "featured": true,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "legging-lupo-compressao",
+    "name": "Calça Legging Lupo de Compressão",
+    "url": "https://meli.la/1E4fNSb",
+    "category": "estilo",
+    "tags": [
+      "legging",
+      "compressão",
+      "feminino"
+    ],
+    "highlights": [
+      "Não fica transparente",
+      "Tecido de compressão",
+      "Marca Lupo"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_971787-MLB119735418090_112026-AB.webp",
+    "price": 135.99,
+    "oldPrice": 228.43,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "legging-gkd-cintura-alta",
+    "name": "Calça Legging GKD Cintura Alta",
+    "url": "https://meli.la/1Rw3fao",
+    "category": "estilo",
+    "tags": [
+      "legging",
+      "cintura alta",
+      "feminino"
+    ],
+    "highlights": [
+      "Zero transparência",
+      "Cintura alta",
+      "Tecido grosso"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_679873-MLB108423104343_032026-AB.webp",
+    "price": 42.4,
+    "oldPrice": 59.99,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "top-puma-alta-sustentacao",
+    "name": "Top Puma Feminino Alta Sustentação",
+    "url": "https://meli.la/1vuo6KY",
+    "category": "estilo",
+    "tags": [
+      "top",
+      "alta sustentação",
+      "feminino"
+    ],
+    "highlights": [
+      "Alta sustentação",
+      "Puma original",
+      "Para academia"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_899152-MLB113410235826_072026-AB.webp",
+    "price": 45.99,
+    "oldPrice": 149,
+    "featured": true,
+    "badge": "Top vendas",
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "legging-flare",
+    "name": "Calça Legging Flare Zero Transparência",
+    "url": "https://meli.la/1AmGrbh",
+    "category": "estilo",
+    "tags": [
+      "legging",
+      "flare",
+      "feminino"
+    ],
+    "highlights": [
+      "Modelo flare",
+      "Zero transparência",
+      "Tecido grosso"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_658388-MLB90869609638_082025-AB.webp",
+    "price": 35.92,
+    "oldPrice": 59.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "conjunto-top-shorts-virginia",
+    "name": "Conjunto Fitness Top e Shorts Cintura Alta",
+    "url": "https://meli.la/1LGAbku",
+    "category": "estilo",
+    "tags": [
+      "conjunto",
+      "shorts",
+      "feminino"
+    ],
+    "highlights": [
+      "Top + shorts meia coxa",
+      "Cintura alta",
+      "Conjunto pronto para treinar"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_718401-MLB80817900517_112024-AB.webp",
+    "price": 29.99,
+    "oldPrice": 69,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "kit-4-blusas-dry-fit",
+    "name": "Kit 4 Blusas Dry Fit Femininas Tapa Bumbum",
+    "url": "https://meli.la/2xKzAxv",
+    "category": "estilo",
+    "tags": [
+      "dry fit",
+      "blusa",
+      "feminino"
+    ],
+    "highlights": [
+      "Kit com 4 blusas",
+      "Tecido dry fit",
+      "Modelo tapa bumbum"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_605358-MLB118302046475_092026-AB.webp",
+    "price": 69.9,
+    "oldPrice": 239.66,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "conjunto-bermuda-blackout",
+    "name": "Conjunto Bermuda Feminino Blackout",
+    "url": "https://meli.la/14tJoAn",
+    "category": "estilo",
+    "tags": [
+      "conjunto",
+      "bermuda",
+      "feminino"
+    ],
+    "highlights": [
+      "Tecido blackout",
+      "Zero transparência",
+      "Para academia"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_998593-MLB113674522519_062026-AB.webp",
+    "price": 64.99,
+    "oldPrice": 97.25,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "tenis-olympikus-delta-feminino",
+    "name": "Tênis Feminino Olympikus Delta",
+    "url": "https://meli.la/1JNqFB5",
+    "category": "estilo",
+    "tags": [
+      "tênis",
+      "caminhada",
+      "feminino"
+    ],
+    "highlights": [
+      "Modelo feminino",
+      "Olympikus",
+      "Para treino e dia a dia"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_945376-MLB85643015585_062025-AB.webp",
+    "price": 113.04,
+    "oldPrice": 229.99,
+    "featured": true,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "tenis-puma-flyer-runner",
+    "name": "Tênis Puma Flyer Runner Mesh",
+    "url": "https://meli.la/1zLMK9W",
+    "category": "estilo",
+    "tags": [
+      "tênis",
+      "corrida"
+    ],
+    "highlights": [
+      "Cabedal em mesh",
+      "Puma",
+      "Para corrida e caminhada"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_931746-MLB121990592509_112026-AB.webp",
+    "price": 199.99,
+    "oldPrice": 349.99,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "tenis-kappa-park",
+    "name": "Tênis Kappa Park 2.0 Unissex",
+    "url": "https://meli.la/2hJSKQJ",
+    "category": "estilo",
+    "tags": [
+      "tênis",
+      "caminhada",
+      "academia"
+    ],
+    "highlights": [
+      "Unissex",
+      "Para caminhada e academia",
+      "Kappa original"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_636204-MLB92283366432_092025-AB.webp",
+    "price": 99.9,
+    "oldPrice": 169.99,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "protetor-anthelios-fps80",
+    "name": "Protetor Solar Facial Anthelios FPS 80 La Roche-Posay",
+    "url": "https://meli.la/2ori1Sr",
+    "category": "cuidados",
+    "tags": [
+      "protetor solar",
+      "pele oleosa"
+    ],
+    "highlights": [
+      "FPS 80",
+      "Antioleosidade",
+      "40 g"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_752201-MLA113617929791_062026-AB.webp",
+    "price": 83.57,
+    "oldPrice": 120.9,
+    "featured": true,
+    "badge": "Queridinho",
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "locao-cerave-hidratante",
+    "name": "Loção Hidratante Corporal CeraVe 473ml",
+    "url": "https://meli.la/1Jp9fG5",
+    "category": "cuidados",
+    "tags": [
+      "hidratante",
+      "corpo"
+    ],
+    "highlights": [
+      "3 ceramidas",
+      "Hidratação de 120h (segundo a marca)",
+      "473 ml"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_721850-MLA120005044179_102026-AB.webp",
+    "price": 92.99,
+    "oldPrice": 143.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "cicaplast-baume-b5",
+    "name": "Creme Multirreparador Cicaplast Baume B5+",
+    "url": "https://meli.la/2QApPcJ",
+    "category": "cuidados",
+    "tags": [
+      "pele sensível",
+      "reparador"
+    ],
+    "highlights": [
+      "Para pele sensível",
+      "Multirreparador",
+      "40 ml"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_695558-MLA119937437423_102026-AB.webp",
+    "price": 71.09,
+    "oldPrice": 109.9,
+    "featured": true,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "gel-limpeza-cerave-oleosa",
+    "name": "Gel de Limpeza Facial CeraVe Pele Oleosa",
+    "url": "https://meli.la/2QNtd5W",
+    "category": "cuidados",
+    "tags": [
+      "limpeza facial",
+      "pele oleosa"
+    ],
+    "highlights": [
+      "Para pele oleosa",
+      "Ceramidas e niacinamida",
+      "454 g"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_774939-MLA118798395997_102026-AB.webp",
+    "price": 79.65,
+    "oldPrice": 126.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "kit-principia-pele-sensivel",
+    "name": "Kit Principia Skincare Pele Sensível com FPS 60",
+    "url": "https://meli.la/2yr3pcg",
+    "category": "cuidados",
+    "tags": [
+      "skincare",
+      "kit",
+      "protetor solar"
+    ],
+    "highlights": [
+      "Rotina de skincare em kit",
+      "Inclui protetor solar FPS 60",
+      "Para pele sensível"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_761257-MLA108807654621_032026-AB.webp",
+    "price": 98.14,
+    "oldPrice": 137,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "serum-principia-niacinamida",
+    "name": "Sérum Principia Niacinamida 10% + Zinco",
+    "url": "https://meli.la/23ri8oF",
+    "category": "cuidados",
+    "tags": [
+      "sérum",
+      "niacinamida"
+    ],
+    "highlights": [
+      "10% niacinamida",
+      "1% zinco PCA",
+      "30 ml"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_743512-MLA96768387527_102025-AB.webp",
+    "price": 28,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "oleo-elseve-extraordinario",
+    "name": "Óleo Elseve Extraordinário Anti-Frizz 100ml",
+    "url": "https://meli.la/2XmJVp3",
+    "category": "cuidados",
+    "tags": [
+      "cabelo",
+      "óleo capilar",
+      "frizz"
+    ],
+    "highlights": [
+      "Nutrição",
+      "Anti-frizz",
+      "100 ml"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_929506-MLA120019372290_112026-AB.webp",
+    "price": 35.16,
+    "oldPrice": 64.19,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "mascara-morte-subita-lola",
+    "name": "Máscara de Hidratação Morte Súbita Lola 450g",
+    "url": "https://meli.la/2VAgfyF",
+    "category": "cuidados",
+    "tags": [
+      "cabelo",
+      "máscara",
+      "hidratação"
+    ],
+    "highlights": [
+      "Máscara de hidratação",
+      "450 g",
+      "Lola Cosmetics"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_836728-MLA120855925392_112026-AB.webp",
+    "price": 35.05,
+    "oldPrice": 59.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "perspirex-roll-on",
+    "name": "Antitranspirante Roll-on Perspirex Original 20ml",
+    "url": "https://meli.la/2cRXU9D",
+    "category": "cuidados",
+    "tags": [
+      "antitranspirante",
+      "suor"
+    ],
+    "highlights": [
+      "Antitranspirante roll-on",
+      "20 ml",
+      "Perspirex Original"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_688228-MLA118144026323_092026-AB.webp",
+    "price": 53.69,
+    "priceDate": "2026-12-17",
+    "active": true
+  }
+]

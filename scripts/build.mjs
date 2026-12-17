@@ -260,7 +260,7 @@ ${tocHtml}
 <div class="content">${html}</div>
 ${prods.length ? `<section class="post-shelf"><h2 id="achados">${icon('sparkle', 20)} Achados pra você</h2><div class="prod-row prod-row-3">${prods.map(x => prodCard(x)).join('')}</div><p class="shelf-note">Preço e estoque podem mudar: confira sempre o valor atual no anúncio.</p></section>` : ''}
 ${faq.length ? `<section class="faq"><h2 id="perguntas">Perguntas frequentes</h2>${faq.map((f, i) => `<details${i === 0 ? ' open' : ''}><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}</section>` : ''}
-${c.slug !== 'estilo' ? `<p class="medical-note"><strong>Importante:</strong> este conteúdo é informativo e não substitui a orientação de um profissional de educação física, médico ou dermatologista. Se tiver alguma condição de saúde, estiver grávida ou sentir dor, procure um profissional antes de começar.</p>` : ''}
+${c.slug !== 'estilo' ? `<p class="medical-note"><strong>Importante:</strong> este conteúdo é informativo e não substitui a orientação de um profissional de educação física, nutricionista, médico ou dermatologista. Suplementos: siga a recomendação do rótulo e converse com um nutricionista ou médico antes de usar. Se tiver alguma condição de saúde, estiver grávida ou sentir dor, procure um profissional antes de começar.</p>` : ''}
 ${share}
 </div>
 </article>
