@@ -1,0 +1,1460 @@
+{
+  "geradoEm": "2026-12-17T16:50:03-03:00",
+  "pautas": [
+    {
+      "id": "como-acertar-o-tamanho-de-legging-comprando-online",
+      "keyword": "como acertar o tamanho de legging comprando online",
+      "titulo": null,
+      "status": "nova",
+      "categoria": "estilo",
+      "subcategoria": "leggings",
+      "cluster": "Estilo › Leggings",
+      "tipo": "informativo",
+      "intencao": "informacional",
+      "tendencia": "sem dado",
+      "concorrencia": "sem dado",
+      "monetizacao": "alta",
+      "nota": 81,
+      "confianca": 70,
+      "prioridade": "Alta",
+      "justificativa": "Forte em: potencial de monetização, especificidade (cauda longa), intenção de busca clara, adequação ao nicho. Sem dado: interesse e crescimento, concorrência estimada.",
+      "criterios": {
+        "interesse": {
+          "nome": "Interesse e crescimento",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: falta Trends ou volume"
+        },
+        "comercial": {
+          "nome": "Intenção comercial",
+          "pts": 6,
+          "max": 15,
+          "motivo": "intenção informacional, mas com produtos da loja ligados ao tema"
+        },
+        "monetizacao": {
+          "nome": "Potencial de monetização",
+          "pts": 15,
+          "max": 15,
+          "motivo": "14 produto(s) da loja ligados ao tema (ex.: legging-trifil-lupo, legging-lupo-compressao, legging-gkd-cintura-alta); comissão não conferida para todos"
+        },
+        "concorrencia": {
+          "nome": "Concorrência estimada",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: 1ª página do Google ainda não analisada"
+        },
+        "especificidade": {
+          "nome": "Especificidade (cauda longa)",
+          "pts": 10,
+          "max": 10,
+          "motivo": "5 palavra(s) com significado"
+        },
+        "clareza": {
+          "nome": "Intenção de busca clara",
+          "pts": 10,
+          "max": 10,
+          "motivo": "intenção informacional clara"
+        },
+        "nicho": {
+          "nome": "Adequação ao nicho",
+          "pts": 10,
+          "max": 10,
+          "motivo": "combina com Estilo › Leggings"
+        },
+        "originalidade": {
+          "nome": "Chance de conteúdo original",
+          "pts": 6,
+          "max": 10,
+          "motivo": "ângulo: tabela de medidas, como medir em casa e o que fazer se não servir (lacunas dos concorrentes ainda não analisadas)"
+        }
+      },
+      "canibaliza": [],
+      "proximoDe": [],
+      "complementa": [],
+      "linksInternos": [
+        {
+          "titulo": "Loja: Leggings",
+          "url": "/loja/estilo/#leggings"
+        }
+      ],
+      "produtosSugeridos": [
+        "legging-trifil-lupo",
+        "legging-lupo-compressao",
+        "legging-gkd-cintura-alta",
+        "legging-flare",
+        "kit-2-leggings-com-bolsos",
+        "kit-3-leggings-cos-alto"
+      ],
+      "fontes": [
+        "ideia editorial (sem dado de busca)"
+      ]
+    },
+    {
+      "id": "legging-que-nao-fica-transparente",
+      "keyword": "legging que não fica transparente",
+      "titulo": null,
+      "status": "nova",
+      "categoria": "estilo",
+      "subcategoria": "leggings",
+      "cluster": "Estilo › Leggings",
+      "tipo": "indefinido",
+      "intencao": "indefinida",
+      "tendencia": "sem dado",
+      "concorrencia": "sem dado",
+      "monetizacao": "alta",
+      "nota": 70,
+      "confianca": 70,
+      "prioridade": "Alta",
+      "justificativa": "Forte em: potencial de monetização, especificidade (cauda longa), adequação ao nicho. Fraco em: intenção comercial, intenção de busca clara. Sem dado: interesse e crescimento, concorrência estimada.",
+      "criterios": {
+        "interesse": {
+          "nome": "Interesse e crescimento",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: falta Trends ou volume"
+        },
+        "comercial": {
+          "nome": "Intenção comercial",
+          "pts": 5,
+          "max": 15,
+          "motivo": "intenção indefinida"
+        },
+        "monetizacao": {
+          "nome": "Potencial de monetização",
+          "pts": 15,
+          "max": 15,
+          "motivo": "14 produto(s) da loja ligados ao tema (ex.: legging-trifil-lupo, legging-lupo-compressao, legging-gkd-cintura-alta); comissão não conferida para todos"
+        },
+        "concorrencia": {
+          "nome": "Concorrência estimada",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: 1ª página do Google ainda não analisada"
+        },
+        "especificidade": {
+          "nome": "Especificidade (cauda longa)",
+          "pts": 10,
+          "max": 10,
+          "motivo": "4 palavra(s) com significado"
+        },
+        "clareza": {
+          "nome": "Intenção de busca clara",
+          "pts": 3,
+          "max": 10,
+          "motivo": "termo amplo: não dá pra saber o que a pessoa quer"
+        },
+        "nicho": {
+          "nome": "Adequação ao nicho",
+          "pts": 10,
+          "max": 10,
+          "motivo": "combina com Estilo › Leggings"
+        },
+        "originalidade": {
+          "nome": "Chance de conteúdo original",
+          "pts": 6,
+          "max": 10,
+          "motivo": "ângulo: teste do agachamento em casa, tipos de tecido e o que olhar no anúncio (lacunas dos concorrentes ainda não analisadas)"
+        }
+      },
+      "canibaliza": [],
+      "proximoDe": [],
+      "complementa": [],
+      "linksInternos": [
+        {
+          "titulo": "Loja: Leggings",
+          "url": "/loja/estilo/#leggings"
+        }
+      ],
+      "produtosSugeridos": [
+        "legging-trifil-lupo",
+        "legging-lupo-compressao",
+        "legging-gkd-cintura-alta",
+        "legging-flare",
+        "kit-2-leggings-com-bolsos",
+        "kit-3-leggings-cos-alto"
+      ],
+      "fontes": [
+        "ideia editorial (sem dado de busca)"
+      ]
+    },
+    {
+      "id": "protetor-solar-facial-com-cor-para-academia",
+      "keyword": "protetor solar facial com cor para academia",
+      "titulo": null,
+      "status": "nova",
+      "categoria": "cuidados",
+      "subcategoria": "protecao-solar",
+      "cluster": "Cuidados › Proteção solar",
+      "tipo": "indefinido",
+      "intencao": "indefinida",
+      "tendencia": "sem dado",
+      "concorrencia": "sem dado",
+      "monetizacao": "alta",
+      "nota": 72,
+      "confianca": 60,
+      "prioridade": "Alta (confirmar dados)",
+      "justificativa": "Complementa \"Protetor solar para treinar no verão: como escolher e usar sem derreter no suor\". Tema próximo de \"Protetor solar para treinar no verão: como escolher e usar sem derreter no suor\": precisa de ângulo diferente e link entre os dois. Forte em: potencial de monetização, especificidade (cauda longa), adequação ao nicho. Fraco em: intenção comercial, intenção de busca clara. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.",
+      "criterios": {
+        "interesse": {
+          "nome": "Interesse e crescimento",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: falta Trends ou volume"
+        },
+        "comercial": {
+          "nome": "Intenção comercial",
+          "pts": 5,
+          "max": 15,
+          "motivo": "intenção indefinida"
+        },
+        "monetizacao": {
+          "nome": "Potencial de monetização",
+          "pts": 15,
+          "max": 15,
+          "motivo": "12 produto(s) da loja ligados ao tema (ex.: protetor-anthelios-fps80, gel-limpeza-cerave-oleosa, kit-principia-pele-sensivel); comissão não conferida para todos"
+        },
+        "concorrencia": {
+          "nome": "Concorrência estimada",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: 1ª página do Google ainda não analisada"
+        },
+        "especificidade": {
+          "nome": "Especificidade (cauda longa)",
+          "pts": 10,
+          "max": 10,
+          "motivo": "5 palavra(s) com significado"
+        },
+        "clareza": {
+          "nome": "Intenção de busca clara",
+          "pts": 3,
+          "max": 10,
+          "motivo": "termo amplo: não dá pra saber o que a pessoa quer"
+        },
+        "nicho": {
+          "nome": "Adequação ao nicho",
+          "pts": 10,
+          "max": 10,
+          "motivo": "combina com Cuidados › Proteção solar"
+        },
+        "originalidade": {
+          "nome": "Chance de conteúdo original",
+          "pts": null,
+          "max": 10,
+          "motivo": "sem dado: falta definir o ângulo e analisar o que falta nos concorrentes"
+        }
+      },
+      "canibaliza": [],
+      "proximoDe": [
+        "protetor-solar-para-treinar-no-verao"
+      ],
+      "complementa": [
+        "protetor-solar-para-treinar-no-verao"
+      ],
+      "linksInternos": [
+        {
+          "titulo": "Protetor solar para treinar no verão: como escolher e usar sem derreter no suor",
+          "url": "/cuidados/protetor-solar-para-treinar-no-verao/"
+        },
+        {
+          "titulo": "Loja: Proteção solar",
+          "url": "/loja/cuidados/#protecao-solar"
+        }
+      ],
+      "produtosSugeridos": [
+        "protetor-anthelios-fps80",
+        "gel-limpeza-cerave-oleosa",
+        "kit-principia-pele-sensivel",
+        "protetor-bastao-sallve",
+        "hidrabene-fps70",
+        "viseira-4f-esportiva"
+      ],
+      "fontes": [
+        "ideia editorial (sem dado de busca)"
+      ]
+    },
+    {
+      "id": "como-escolher-top-de-academia-pelo-tipo-de-impacto",
+      "keyword": "como escolher top de academia pelo tipo de impacto",
+      "titulo": null,
+      "status": "nova",
+      "categoria": "estilo",
+      "subcategoria": "tops",
+      "cluster": "Estilo › Tops",
+      "tipo": "compra",
+      "intencao": "comercial",
+      "tendencia": "sem dado",
+      "concorrencia": "sem dado",
+      "monetizacao": "alta",
+      "nota": 97,
+      "confianca": 60,
+      "prioridade": "Alta (confirmar dados)",
+      "justificativa": "Forte em: intenção comercial, potencial de monetização, especificidade (cauda longa), intenção de busca clara, adequação ao nicho. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.",
+      "criterios": {
+        "interesse": {
+          "nome": "Interesse e crescimento",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: falta Trends ou volume"
+        },
+        "comercial": {
+          "nome": "Intenção comercial",
+          "pts": 13,
+          "max": 15,
+          "motivo": "intenção comercial"
+        },
+        "monetizacao": {
+          "nome": "Potencial de monetização",
+          "pts": 15,
+          "max": 15,
+          "motivo": "15 produto(s) da loja ligados ao tema (ex.: top-puma-alta-sustentacao, conjunto-top-shorts-virginia, top-lupo-loba); comissão não conferida para todos"
+        },
+        "concorrencia": {
+          "nome": "Concorrência estimada",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: 1ª página do Google ainda não analisada"
+        },
+        "especificidade": {
+          "nome": "Especificidade (cauda longa)",
+          "pts": 10,
+          "max": 10,
+          "motivo": "6 palavra(s) com significado"
+        },
+        "clareza": {
+          "nome": "Intenção de busca clara",
+          "pts": 10,
+          "max": 10,
+          "motivo": "intenção comercial clara"
+        },
+        "nicho": {
+          "nome": "Adequação ao nicho",
+          "pts": 10,
+          "max": 10,
+          "motivo": "combina com Estilo › Tops"
+        },
+        "originalidade": {
+          "nome": "Chance de conteúdo original",
+          "pts": null,
+          "max": 10,
+          "motivo": "sem dado: falta definir o ângulo e analisar o que falta nos concorrentes"
+        }
+      },
+      "canibaliza": [],
+      "proximoDe": [],
+      "complementa": [],
+      "linksInternos": [
+        {
+          "titulo": "Loja: Tops",
+          "url": "/loja/estilo/#tops"
+        }
+      ],
+      "produtosSugeridos": [
+        "top-puma-alta-sustentacao",
+        "conjunto-top-shorts-virginia",
+        "top-lupo-loba",
+        "kit-3-tops-com-bojo",
+        "top-froog-alta-sustentacao",
+        "kit-4-tops-bojo-sem-costura"
+      ],
+      "fontes": [
+        "ideia editorial (sem dado de busca)"
+      ]
+    },
+    {
+      "id": "depilador-eletrico-feminino-vale-a-pena",
+      "keyword": "depilador elétrico feminino vale a pena",
+      "titulo": null,
+      "status": "nova",
+      "categoria": "cuidados",
+      "subcategoria": "depilacao",
+      "cluster": "Cuidados › Depilação",
+      "tipo": "compra",
+      "intencao": "comercial",
+      "tendencia": "sem dado",
+      "concorrencia": "sem dado",
+      "monetizacao": "média",
+      "nota": 82,
+      "confianca": 60,
+      "prioridade": "Alta (confirmar dados)",
+      "justificativa": "Forte em: intenção comercial, intenção de busca clara, adequação ao nicho. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.",
+      "criterios": {
+        "interesse": {
+          "nome": "Interesse e crescimento",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: falta Trends ou volume"
+        },
+        "comercial": {
+          "nome": "Intenção comercial",
+          "pts": 13,
+          "max": 15,
+          "motivo": "intenção comercial"
+        },
+        "monetizacao": {
+          "nome": "Potencial de monetização",
+          "pts": 9,
+          "max": 15,
+          "motivo": "2 produto(s) da loja ligados ao tema (ex.: depilador-eletrico-4-em-1, depilador-philips-satinelli); comissão não conferida para todos"
+        },
+        "concorrencia": {
+          "nome": "Concorrência estimada",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: 1ª página do Google ainda não analisada"
+        },
+        "especificidade": {
+          "nome": "Especificidade (cauda longa)",
+          "pts": 7,
+          "max": 10,
+          "motivo": "3 palavra(s) com significado"
+        },
+        "clareza": {
+          "nome": "Intenção de busca clara",
+          "pts": 10,
+          "max": 10,
+          "motivo": "intenção comercial clara"
+        },
+        "nicho": {
+          "nome": "Adequação ao nicho",
+          "pts": 10,
+          "max": 10,
+          "motivo": "combina com Cuidados › Depilação"
+        },
+        "originalidade": {
+          "nome": "Chance de conteúdo original",
+          "pts": null,
+          "max": 10,
+          "motivo": "sem dado: falta definir o ângulo e analisar o que falta nos concorrentes"
+        }
+      },
+      "canibaliza": [],
+      "proximoDe": [],
+      "complementa": [],
+      "linksInternos": [
+        {
+          "titulo": "Protetor solar para treinar no verão: como escolher e usar sem derreter no suor",
+          "url": "/cuidados/protetor-solar-para-treinar-no-verao/"
+        },
+        {
+          "titulo": "Loja: Depilação",
+          "url": "/loja/cuidados/#depilacao"
+        }
+      ],
+      "produtosSugeridos": [
+        "depilador-eletrico-4-em-1",
+        "depilador-philips-satinelli"
+      ],
+      "fontes": [
+        "ideia editorial (sem dado de busca)"
+      ]
+    },
+    {
+      "id": "escova-secadora-vale-a-pena",
+      "keyword": "escova secadora vale a pena",
+      "titulo": null,
+      "status": "nova",
+      "categoria": "cuidados",
+      "subcategoria": "secadores-e-escovas",
+      "cluster": "Cuidados › Secadores, escovas e pranchas",
+      "tipo": "compra",
+      "intencao": "comercial",
+      "tendencia": "sem dado",
+      "concorrencia": "sem dado",
+      "monetizacao": "média",
+      "nota": 77,
+      "confianca": 60,
+      "prioridade": "Alta (confirmar dados)",
+      "justificativa": "Forte em: intenção comercial, intenção de busca clara, adequação ao nicho. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.",
+      "criterios": {
+        "interesse": {
+          "nome": "Interesse e crescimento",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: falta Trends ou volume"
+        },
+        "comercial": {
+          "nome": "Intenção comercial",
+          "pts": 13,
+          "max": 15,
+          "motivo": "intenção comercial"
+        },
+        "monetizacao": {
+          "nome": "Potencial de monetização",
+          "pts": 9,
+          "max": 15,
+          "motivo": "2 produto(s) da loja ligados ao tema (ex.: escova-secadora-britania-soft, escova-rotativa-mondial); comissão não conferida para todos"
+        },
+        "concorrencia": {
+          "nome": "Concorrência estimada",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: 1ª página do Google ainda não analisada"
+        },
+        "especificidade": {
+          "nome": "Especificidade (cauda longa)",
+          "pts": 4,
+          "max": 10,
+          "motivo": "2 palavra(s) com significado"
+        },
+        "clareza": {
+          "nome": "Intenção de busca clara",
+          "pts": 10,
+          "max": 10,
+          "motivo": "intenção comercial clara"
+        },
+        "nicho": {
+          "nome": "Adequação ao nicho",
+          "pts": 10,
+          "max": 10,
+          "motivo": "combina com Cuidados › Secadores, escovas e pranchas"
+        },
+        "originalidade": {
+          "nome": "Chance de conteúdo original",
+          "pts": null,
+          "max": 10,
+          "motivo": "sem dado: falta definir o ângulo e analisar o que falta nos concorrentes"
+        }
+      },
+      "canibaliza": [],
+      "proximoDe": [],
+      "complementa": [],
+      "linksInternos": [
+        {
+          "titulo": "Protetor solar para treinar no verão: como escolher e usar sem derreter no suor",
+          "url": "/cuidados/protetor-solar-para-treinar-no-verao/"
+        },
+        {
+          "titulo": "Loja: Secadores, escovas e pranchas",
+          "url": "/loja/cuidados/#secadores-e-escovas"
+        }
+      ],
+      "produtosSugeridos": [
+        "escova-secadora-britania-soft",
+        "escova-rotativa-mondial"
+      ],
+      "fontes": [
+        "ideia editorial (sem dado de busca)"
+      ]
+    },
+    {
+      "id": "top-com-bojo-ou-sem-bojo",
+      "keyword": "top com bojo ou sem bojo",
+      "titulo": null,
+      "status": "nova",
+      "categoria": "estilo",
+      "subcategoria": "tops",
+      "cluster": "Estilo › Tops",
+      "tipo": "indefinido",
+      "intencao": "indefinida",
+      "tendencia": "sem dado",
+      "concorrencia": "sem dado",
+      "monetizacao": "alta",
+      "nota": 61,
+      "confianca": 70,
+      "prioridade": "Média",
+      "justificativa": "Forte em: potencial de monetização, adequação ao nicho. Fraco em: intenção comercial, intenção de busca clara. Sem dado: interesse e crescimento, concorrência estimada.",
+      "criterios": {
+        "interesse": {
+          "nome": "Interesse e crescimento",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: falta Trends ou volume"
+        },
+        "comercial": {
+          "nome": "Intenção comercial",
+          "pts": 5,
+          "max": 15,
+          "motivo": "intenção indefinida"
+        },
+        "monetizacao": {
+          "nome": "Potencial de monetização",
+          "pts": 15,
+          "max": 15,
+          "motivo": "16 produto(s) da loja ligados ao tema (ex.: top-puma-alta-sustentacao, conjunto-top-shorts-virginia, top-lupo-loba); comissão não conferida para todos"
+        },
+        "concorrencia": {
+          "nome": "Concorrência estimada",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: 1ª página do Google ainda não analisada"
+        },
+        "especificidade": {
+          "nome": "Especificidade (cauda longa)",
+          "pts": 4,
+          "max": 10,
+          "motivo": "2 palavra(s) com significado"
+        },
+        "clareza": {
+          "nome": "Intenção de busca clara",
+          "pts": 3,
+          "max": 10,
+          "motivo": "termo amplo: não dá pra saber o que a pessoa quer"
+        },
+        "nicho": {
+          "nome": "Adequação ao nicho",
+          "pts": 10,
+          "max": 10,
+          "motivo": "combina com Estilo › Tops"
+        },
+        "originalidade": {
+          "nome": "Chance de conteúdo original",
+          "pts": 6,
+          "max": 10,
+          "motivo": "ângulo: diferenças práticas por tipo de treino e tamanho de busto (lacunas dos concorrentes ainda não analisadas)"
+        }
+      },
+      "canibaliza": [],
+      "proximoDe": [],
+      "complementa": [],
+      "linksInternos": [
+        {
+          "titulo": "Loja: Tops",
+          "url": "/loja/estilo/#tops"
+        }
+      ],
+      "produtosSugeridos": [
+        "top-puma-alta-sustentacao",
+        "conjunto-top-shorts-virginia",
+        "top-lupo-loba",
+        "kit-3-tops-com-bojo",
+        "top-froog-alta-sustentacao",
+        "kit-4-tops-bojo-sem-costura"
+      ],
+      "fontes": [
+        "ideia editorial (sem dado de busca)"
+      ]
+    },
+    {
+      "id": "creatina-engorda",
+      "keyword": "creatina engorda",
+      "titulo": null,
+      "status": "nova",
+      "categoria": "treino",
+      "subcategoria": "suplementos",
+      "cluster": "Treino › Suplementos",
+      "tipo": "indefinido",
+      "intencao": "indefinida",
+      "tendencia": "sem dado",
+      "concorrencia": "sem dado",
+      "monetizacao": "alta",
+      "nota": 57,
+      "confianca": 60,
+      "prioridade": "Média (confirmar dados)",
+      "justificativa": "Complementa \"Whey protein para iniciantes: como ler o rótulo e escolher o seu\". Tema próximo de \"Creatina: o que é, como escolher e os cuidados antes de começar\": precisa de ângulo diferente e link entre os dois. Forte em: potencial de monetização, adequação ao nicho. Fraco em: intenção comercial, intenção de busca clara. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.",
+      "criterios": {
+        "interesse": {
+          "nome": "Interesse e crescimento",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: falta Trends ou volume"
+        },
+        "comercial": {
+          "nome": "Intenção comercial",
+          "pts": 5,
+          "max": 15,
+          "motivo": "intenção indefinida"
+        },
+        "monetizacao": {
+          "nome": "Potencial de monetização",
+          "pts": 12,
+          "max": 15,
+          "motivo": "4 produto(s) da loja ligados ao tema (ex.: creatina-growth-250g, creatina-soldiers-1kg, creatina-ftw-300g); comissão não conferida para todos"
+        },
+        "concorrencia": {
+          "nome": "Concorrência estimada",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: 1ª página do Google ainda não analisada"
+        },
+        "especificidade": {
+          "nome": "Especificidade (cauda longa)",
+          "pts": 4,
+          "max": 10,
+          "motivo": "2 palavra(s) com significado"
+        },
+        "clareza": {
+          "nome": "Intenção de busca clara",
+          "pts": 3,
+          "max": 10,
+          "motivo": "termo amplo: não dá pra saber o que a pessoa quer"
+        },
+        "nicho": {
+          "nome": "Adequação ao nicho",
+          "pts": 10,
+          "max": 10,
+          "motivo": "combina com Treino › Suplementos"
+        },
+        "originalidade": {
+          "nome": "Chance de conteúdo original",
+          "pts": null,
+          "max": 10,
+          "motivo": "sem dado: falta definir o ângulo e analisar o que falta nos concorrentes"
+        }
+      },
+      "canibaliza": [],
+      "proximoDe": [
+        "creatina-como-escolher"
+      ],
+      "complementa": [
+        "whey-protein-para-iniciantes",
+        "creatina-como-escolher"
+      ],
+      "linksInternos": [
+        {
+          "titulo": "Creatina: o que é, como escolher e os cuidados antes de começar",
+          "url": "/treino/creatina-como-escolher/"
+        },
+        {
+          "titulo": "Whey protein para iniciantes: como ler o rótulo e escolher o seu",
+          "url": "/treino/whey-protein-para-iniciantes/"
+        },
+        {
+          "titulo": "Loja: Suplementos",
+          "url": "/loja/treino/#suplementos"
+        }
+      ],
+      "produtosSugeridos": [
+        "creatina-growth-250g",
+        "creatina-soldiers-1kg",
+        "creatina-ftw-300g",
+        "creatina-creapure-growth-100g"
+      ],
+      "fontes": [
+        "ideia editorial (sem dado de busca)"
+      ]
+    },
+    {
+      "id": "camiseta-com-protecao-uv-para-correr",
+      "keyword": "camiseta com proteção uv para correr",
+      "titulo": null,
+      "status": "nova",
+      "categoria": "estilo",
+      "subcategoria": "camisetas-e-blusas",
+      "cluster": "Estilo › Camisetas e blusas",
+      "tipo": "indefinido",
+      "intencao": "indefinida",
+      "tendencia": "sem dado",
+      "concorrencia": "sem dado",
+      "monetizacao": "alta",
+      "nota": 67,
+      "confianca": 60,
+      "prioridade": "Média (confirmar dados)",
+      "justificativa": "Forte em: potencial de monetização, adequação ao nicho. Fraco em: intenção comercial, intenção de busca clara. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.",
+      "criterios": {
+        "interesse": {
+          "nome": "Interesse e crescimento",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: falta Trends ou volume"
+        },
+        "comercial": {
+          "nome": "Intenção comercial",
+          "pts": 5,
+          "max": 15,
+          "motivo": "intenção indefinida"
+        },
+        "monetizacao": {
+          "nome": "Potencial de monetização",
+          "pts": 15,
+          "max": 15,
+          "motivo": "8 produto(s) da loja ligados ao tema (ex.: camiseta-raglan-uv-voker, camiseta-termica-uv-feminina, blusa-dry-fit-uv-feminina); comissão não conferida para todos"
+        },
+        "concorrencia": {
+          "nome": "Concorrência estimada",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: 1ª página do Google ainda não analisada"
+        },
+        "especificidade": {
+          "nome": "Especificidade (cauda longa)",
+          "pts": 7,
+          "max": 10,
+          "motivo": "3 palavra(s) com significado"
+        },
+        "clareza": {
+          "nome": "Intenção de busca clara",
+          "pts": 3,
+          "max": 10,
+          "motivo": "termo amplo: não dá pra saber o que a pessoa quer"
+        },
+        "nicho": {
+          "nome": "Adequação ao nicho",
+          "pts": 10,
+          "max": 10,
+          "motivo": "combina com Estilo › Camisetas e blusas"
+        },
+        "originalidade": {
+          "nome": "Chance de conteúdo original",
+          "pts": null,
+          "max": 10,
+          "motivo": "sem dado: falta definir o ângulo e analisar o que falta nos concorrentes"
+        }
+      },
+      "canibaliza": [],
+      "proximoDe": [],
+      "complementa": [],
+      "linksInternos": [
+        {
+          "titulo": "Loja: Camisetas e blusas",
+          "url": "/loja/estilo/#camisetas-e-blusas"
+        }
+      ],
+      "produtosSugeridos": [
+        "camiseta-raglan-uv-voker",
+        "camiseta-termica-uv-feminina",
+        "blusa-dry-fit-uv-feminina",
+        "jaqueta-ziper-uv",
+        "viseira-4f-esportiva",
+        "bone-dry-fit-uv"
+      ],
+      "fontes": [
+        "ideia editorial (sem dado de busca)"
+      ]
+    },
+    {
+      "id": "tenis-para-caminhada-feminino",
+      "keyword": "tênis para caminhada feminino",
+      "titulo": null,
+      "status": "nova",
+      "categoria": "estilo",
+      "subcategoria": "tenis",
+      "cluster": "Estilo › Tênis",
+      "tipo": "indefinido",
+      "intencao": "indefinida",
+      "tendencia": "sem dado",
+      "concorrencia": "sem dado",
+      "monetizacao": "alta",
+      "nota": 62,
+      "confianca": 60,
+      "prioridade": "Média (confirmar dados)",
+      "justificativa": "Forte em: potencial de monetização, adequação ao nicho. Fraco em: intenção comercial, intenção de busca clara. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.",
+      "criterios": {
+        "interesse": {
+          "nome": "Interesse e crescimento",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: falta Trends ou volume"
+        },
+        "comercial": {
+          "nome": "Intenção comercial",
+          "pts": 5,
+          "max": 15,
+          "motivo": "intenção indefinida"
+        },
+        "monetizacao": {
+          "nome": "Potencial de monetização",
+          "pts": 12,
+          "max": 15,
+          "motivo": "7 produto(s) da loja ligados ao tema (ex.: tenis-olympikus-delta-feminino, tenis-puma-flyer-runner, tenis-kappa-park); comissão não conferida para todos"
+        },
+        "concorrencia": {
+          "nome": "Concorrência estimada",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: 1ª página do Google ainda não analisada"
+        },
+        "especificidade": {
+          "nome": "Especificidade (cauda longa)",
+          "pts": 7,
+          "max": 10,
+          "motivo": "3 palavra(s) com significado"
+        },
+        "clareza": {
+          "nome": "Intenção de busca clara",
+          "pts": 3,
+          "max": 10,
+          "motivo": "termo amplo: não dá pra saber o que a pessoa quer"
+        },
+        "nicho": {
+          "nome": "Adequação ao nicho",
+          "pts": 10,
+          "max": 10,
+          "motivo": "combina com Estilo › Tênis"
+        },
+        "originalidade": {
+          "nome": "Chance de conteúdo original",
+          "pts": null,
+          "max": 10,
+          "motivo": "sem dado: falta definir o ângulo e analisar o que falta nos concorrentes"
+        }
+      },
+      "canibaliza": [],
+      "proximoDe": [],
+      "complementa": [],
+      "linksInternos": [
+        {
+          "titulo": "Loja: Tênis",
+          "url": "/loja/estilo/#tenis"
+        }
+      ],
+      "produtosSugeridos": [
+        "tenis-olympikus-delta-feminino",
+        "tenis-puma-flyer-runner",
+        "tenis-kappa-park",
+        "tenis-kappa-pulse-rx",
+        "tenis-kappa-run-200",
+        "tenis-sandrini-aero-spark"
+      ],
+      "fontes": [
+        "ideia editorial (sem dado de busca)"
+      ]
+    },
+    {
+      "id": "esmalte-em-gel-em-casa-para-iniciantes",
+      "keyword": "esmalte em gel em casa para iniciantes",
+      "titulo": null,
+      "status": "nova",
+      "categoria": "cuidados",
+      "subcategoria": "unhas",
+      "cluster": "Cuidados › Unhas",
+      "tipo": "indefinido",
+      "intencao": "indefinida",
+      "tendencia": "sem dado",
+      "concorrencia": "sem dado",
+      "monetizacao": "média",
+      "nota": 62,
+      "confianca": 60,
+      "prioridade": "Média (confirmar dados)",
+      "justificativa": "Forte em: especificidade (cauda longa), adequação ao nicho. Fraco em: intenção comercial, intenção de busca clara. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.",
+      "criterios": {
+        "interesse": {
+          "nome": "Interesse e crescimento",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: falta Trends ou volume"
+        },
+        "comercial": {
+          "nome": "Intenção comercial",
+          "pts": 5,
+          "max": 15,
+          "motivo": "intenção indefinida"
+        },
+        "monetizacao": {
+          "nome": "Potencial de monetização",
+          "pts": 9,
+          "max": 15,
+          "motivo": "3 produto(s) da loja ligados ao tema (ex.: par-halteres-hexagonal-2kg, esmalte-gel-mr-nail, kit-10-esmaltes-gel); comissão não conferida para todos"
+        },
+        "concorrencia": {
+          "nome": "Concorrência estimada",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: 1ª página do Google ainda não analisada"
+        },
+        "especificidade": {
+          "nome": "Especificidade (cauda longa)",
+          "pts": 10,
+          "max": 10,
+          "motivo": "4 palavra(s) com significado"
+        },
+        "clareza": {
+          "nome": "Intenção de busca clara",
+          "pts": 3,
+          "max": 10,
+          "motivo": "termo amplo: não dá pra saber o que a pessoa quer"
+        },
+        "nicho": {
+          "nome": "Adequação ao nicho",
+          "pts": 10,
+          "max": 10,
+          "motivo": "combina com Cuidados › Unhas"
+        },
+        "originalidade": {
+          "nome": "Chance de conteúdo original",
+          "pts": null,
+          "max": 10,
+          "motivo": "sem dado: falta definir o ângulo e analisar o que falta nos concorrentes"
+        }
+      },
+      "canibaliza": [],
+      "proximoDe": [],
+      "complementa": [],
+      "linksInternos": [
+        {
+          "titulo": "Whey protein para iniciantes: como ler o rótulo e escolher o seu",
+          "url": "/treino/whey-protein-para-iniciantes/"
+        },
+        {
+          "titulo": "Protetor solar para treinar no verão: como escolher e usar sem derreter no suor",
+          "url": "/cuidados/protetor-solar-para-treinar-no-verao/"
+        },
+        {
+          "titulo": "Loja: Unhas",
+          "url": "/loja/cuidados/#unhas"
+        }
+      ],
+      "produtosSugeridos": [
+        "par-halteres-hexagonal-2kg",
+        "esmalte-gel-mr-nail",
+        "kit-10-esmaltes-gel"
+      ],
+      "fontes": [
+        "ideia editorial (sem dado de busca)"
+      ]
+    },
+    {
+      "id": "legging-feminina",
+      "keyword": "legging feminina",
+      "titulo": null,
+      "status": "nova",
+      "categoria": "estilo",
+      "subcategoria": "leggings",
+      "cluster": "Estilo › Leggings",
+      "tipo": "indefinido",
+      "intencao": "indefinida",
+      "tendencia": "índice 10",
+      "concorrencia": "sem dado",
+      "monetizacao": "alta",
+      "nota": 56,
+      "confianca": 68,
+      "prioridade": "Média (confirmar dados)",
+      "justificativa": "Forte em: potencial de monetização, adequação ao nicho. Fraco em: interesse e crescimento, intenção comercial, intenção de busca clara. Sem dado: concorrência estimada, chance de conteúdo original.",
+      "criterios": {
+        "interesse": {
+          "nome": "Interesse e crescimento",
+          "pts": 1,
+          "max": 8,
+          "motivo": "índice 10/100 no Trends, comparado com: whey, protetor solar, creatina, legging, tênis de corrida (últimos 30 dias, Brasil) (falta crescimento)"
+        },
+        "comercial": {
+          "nome": "Intenção comercial",
+          "pts": 5,
+          "max": 15,
+          "motivo": "intenção indefinida"
+        },
+        "monetizacao": {
+          "nome": "Potencial de monetização",
+          "pts": 15,
+          "max": 15,
+          "motivo": "14 produto(s) da loja ligados ao tema (ex.: legging-trifil-lupo, legging-lupo-compressao, legging-gkd-cintura-alta); comissão não conferida para todos"
+        },
+        "concorrencia": {
+          "nome": "Concorrência estimada",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: 1ª página do Google ainda não analisada"
+        },
+        "especificidade": {
+          "nome": "Especificidade (cauda longa)",
+          "pts": 4,
+          "max": 10,
+          "motivo": "2 palavra(s) com significado"
+        },
+        "clareza": {
+          "nome": "Intenção de busca clara",
+          "pts": 3,
+          "max": 10,
+          "motivo": "termo amplo: não dá pra saber o que a pessoa quer"
+        },
+        "nicho": {
+          "nome": "Adequação ao nicho",
+          "pts": 10,
+          "max": 10,
+          "motivo": "combina com Estilo › Leggings"
+        },
+        "originalidade": {
+          "nome": "Chance de conteúdo original",
+          "pts": null,
+          "max": 10,
+          "motivo": "sem dado: falta definir o ângulo e analisar o que falta nos concorrentes"
+        }
+      },
+      "canibaliza": [],
+      "proximoDe": [],
+      "complementa": [],
+      "linksInternos": [
+        {
+          "titulo": "Loja: Leggings",
+          "url": "/loja/estilo/#leggings"
+        }
+      ],
+      "produtosSugeridos": [
+        "legging-trifil-lupo",
+        "legging-lupo-compressao",
+        "legging-gkd-cintura-alta",
+        "legging-flare",
+        "kit-2-leggings-com-bolsos",
+        "kit-3-leggings-cos-alto"
+      ],
+      "fontes": [
+        "Google Trends (comparação feita em 17/12/2026)"
+      ]
+    },
+    {
+      "id": "tenis-de-corrida",
+      "keyword": "tênis de corrida",
+      "titulo": null,
+      "status": "nova",
+      "categoria": "estilo",
+      "subcategoria": "tenis",
+      "cluster": "Estilo › Tênis",
+      "tipo": "indefinido",
+      "intencao": "indefinida",
+      "tendencia": "índice 3",
+      "concorrencia": "sem dado",
+      "monetizacao": "alta",
+      "nota": 54,
+      "confianca": 68,
+      "prioridade": "Baixa",
+      "justificativa": "Forte em: potencial de monetização, adequação ao nicho. Fraco em: interesse e crescimento, intenção comercial, intenção de busca clara. Sem dado: concorrência estimada, chance de conteúdo original.",
+      "criterios": {
+        "interesse": {
+          "nome": "Interesse e crescimento",
+          "pts": 0,
+          "max": 8,
+          "motivo": "índice 3/100 no Trends, comparado com: whey, protetor solar, creatina, legging, tênis de corrida (últimos 30 dias, Brasil) (falta crescimento)"
+        },
+        "comercial": {
+          "nome": "Intenção comercial",
+          "pts": 5,
+          "max": 15,
+          "motivo": "intenção indefinida"
+        },
+        "monetizacao": {
+          "nome": "Potencial de monetização",
+          "pts": 15,
+          "max": 15,
+          "motivo": "12 produto(s) da loja ligados ao tema (ex.: tenis-olympikus-delta-feminino, tenis-puma-flyer-runner, tenis-kappa-park); comissão não conferida para todos"
+        },
+        "concorrencia": {
+          "nome": "Concorrência estimada",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: 1ª página do Google ainda não analisada"
+        },
+        "especificidade": {
+          "nome": "Especificidade (cauda longa)",
+          "pts": 4,
+          "max": 10,
+          "motivo": "2 palavra(s) com significado"
+        },
+        "clareza": {
+          "nome": "Intenção de busca clara",
+          "pts": 3,
+          "max": 10,
+          "motivo": "termo amplo: não dá pra saber o que a pessoa quer"
+        },
+        "nicho": {
+          "nome": "Adequação ao nicho",
+          "pts": 10,
+          "max": 10,
+          "motivo": "combina com Estilo › Tênis"
+        },
+        "originalidade": {
+          "nome": "Chance de conteúdo original",
+          "pts": null,
+          "max": 10,
+          "motivo": "sem dado: falta definir o ângulo e analisar o que falta nos concorrentes"
+        }
+      },
+      "canibaliza": [],
+      "proximoDe": [],
+      "complementa": [],
+      "linksInternos": [
+        {
+          "titulo": "Loja: Tênis",
+          "url": "/loja/estilo/#tenis"
+        }
+      ],
+      "produtosSugeridos": [
+        "tenis-olympikus-delta-feminino",
+        "tenis-puma-flyer-runner",
+        "tenis-kappa-park",
+        "meias-corrida-lupo",
+        "meia-compressao-corrida",
+        "legging-selene-com-bolso"
+      ],
+      "fontes": [
+        "Google Trends (comparação feita em 17/12/2026)"
+      ]
+    },
+    {
+      "id": "termogenico-feminino",
+      "keyword": "termogênico feminino",
+      "titulo": null,
+      "status": "nova",
+      "categoria": null,
+      "subcategoria": null,
+      "cluster": "sem assunto definido",
+      "tipo": "indefinido",
+      "intencao": "indefinida",
+      "tendencia": "sem dado",
+      "concorrencia": "sem dado",
+      "monetizacao": "baixa",
+      "nota": 20,
+      "confianca": 60,
+      "prioridade": "Fora das regras",
+      "justificativa": "Fraco em: intenção comercial, potencial de monetização, intenção de busca clara, adequação ao nicho. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.",
+      "criterios": {
+        "interesse": {
+          "nome": "Interesse e crescimento",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: falta Trends ou volume"
+        },
+        "comercial": {
+          "nome": "Intenção comercial",
+          "pts": 5,
+          "max": 15,
+          "motivo": "intenção indefinida"
+        },
+        "monetizacao": {
+          "nome": "Potencial de monetização",
+          "pts": 0,
+          "max": 15,
+          "motivo": "0 produto(s) da loja ligados ao tema; comissão não conferida para todos"
+        },
+        "concorrencia": {
+          "nome": "Concorrência estimada",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: 1ª página do Google ainda não analisada"
+        },
+        "especificidade": {
+          "nome": "Especificidade (cauda longa)",
+          "pts": 4,
+          "max": 10,
+          "motivo": "2 palavra(s) com significado"
+        },
+        "clareza": {
+          "nome": "Intenção de busca clara",
+          "pts": 3,
+          "max": 10,
+          "motivo": "termo amplo: não dá pra saber o que a pessoa quer"
+        },
+        "nicho": {
+          "nome": "Adequação ao nicho",
+          "pts": 0,
+          "max": 10,
+          "motivo": "tema fora das regras do site (emagrecimento, remédio, estimulante etc.)"
+        },
+        "originalidade": {
+          "nome": "Chance de conteúdo original",
+          "pts": null,
+          "max": 10,
+          "motivo": "sem dado: falta definir o ângulo e analisar o que falta nos concorrentes"
+        }
+      },
+      "canibaliza": [],
+      "proximoDe": [],
+      "complementa": [],
+      "linksInternos": [],
+      "produtosSugeridos": [],
+      "fontes": [
+        "ideia editorial (sem dado de busca)"
+      ]
+    },
+    {
+      "id": "whey-isolado-ou-concentrado",
+      "keyword": "whey isolado ou concentrado",
+      "titulo": null,
+      "status": "nova",
+      "categoria": "treino",
+      "subcategoria": "suplementos",
+      "cluster": "Treino › Suplementos",
+      "tipo": "indefinido",
+      "intencao": "indefinida",
+      "tendencia": "sem dado",
+      "concorrencia": "sem dado",
+      "monetizacao": "média",
+      "nota": 57,
+      "confianca": 60,
+      "prioridade": "Não publicar: já existe artigo",
+      "justificativa": "Repetiria \"Whey protein para iniciantes: como ler o rótulo e escolher o seu\". Forte em: adequação ao nicho. Fraco em: intenção comercial, intenção de busca clara. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.",
+      "criterios": {
+        "interesse": {
+          "nome": "Interesse e crescimento",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: falta Trends ou volume"
+        },
+        "comercial": {
+          "nome": "Intenção comercial",
+          "pts": 5,
+          "max": 15,
+          "motivo": "intenção indefinida"
+        },
+        "monetizacao": {
+          "nome": "Potencial de monetização",
+          "pts": 9,
+          "max": 15,
+          "motivo": "3 produto(s) da loja ligados ao tema (ex.: whey-max-titanium-morango, whey-isolado-new-millen, basic-whey-growth-chocolate); comissão não conferida para todos"
+        },
+        "concorrencia": {
+          "nome": "Concorrência estimada",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: 1ª página do Google ainda não analisada"
+        },
+        "especificidade": {
+          "nome": "Especificidade (cauda longa)",
+          "pts": 7,
+          "max": 10,
+          "motivo": "3 palavra(s) com significado"
+        },
+        "clareza": {
+          "nome": "Intenção de busca clara",
+          "pts": 3,
+          "max": 10,
+          "motivo": "termo amplo: não dá pra saber o que a pessoa quer"
+        },
+        "nicho": {
+          "nome": "Adequação ao nicho",
+          "pts": 10,
+          "max": 10,
+          "motivo": "combina com Treino › Suplementos"
+        },
+        "originalidade": {
+          "nome": "Chance de conteúdo original",
+          "pts": null,
+          "max": 10,
+          "motivo": "sem dado: falta definir o ângulo e analisar o que falta nos concorrentes"
+        }
+      },
+      "canibaliza": [
+        "whey-protein-para-iniciantes"
+      ],
+      "proximoDe": [],
+      "complementa": [],
+      "linksInternos": [
+        {
+          "titulo": "Creatina: o que é, como escolher e os cuidados antes de começar",
+          "url": "/treino/creatina-como-escolher/"
+        },
+        {
+          "titulo": "Loja: Suplementos",
+          "url": "/loja/treino/#suplementos"
+        }
+      ],
+      "produtosSugeridos": [
+        "whey-max-titanium-morango",
+        "whey-isolado-new-millen",
+        "basic-whey-growth-chocolate"
+      ],
+      "fontes": [
+        "ideia editorial (sem dado de busca)"
+      ]
+    },
+    {
+      "id": "whey",
+      "keyword": "whey",
+      "titulo": null,
+      "status": "nova",
+      "categoria": "treino",
+      "subcategoria": "suplementos",
+      "cluster": "Treino › Suplementos",
+      "tipo": "indefinido",
+      "intencao": "indefinida",
+      "tendencia": "índice 66",
+      "concorrencia": "sem dado",
+      "monetizacao": "média",
+      "nota": 49,
+      "confianca": 68,
+      "prioridade": "Não publicar: já existe artigo",
+      "justificativa": "Repetiria \"Whey protein para iniciantes: como ler o rótulo e escolher o seu\". Forte em: adequação ao nicho. Fraco em: interesse e crescimento, intenção comercial, especificidade (cauda longa), intenção de busca clara. Sem dado: concorrência estimada, chance de conteúdo original.",
+      "criterios": {
+        "interesse": {
+          "nome": "Interesse e crescimento",
+          "pts": 5,
+          "max": 8,
+          "motivo": "índice 66/100 no Trends, comparado com: whey, protetor solar, creatina, legging, tênis de corrida (últimos 30 dias, Brasil) (falta crescimento)"
+        },
+        "comercial": {
+          "nome": "Intenção comercial",
+          "pts": 5,
+          "max": 15,
+          "motivo": "intenção indefinida"
+        },
+        "monetizacao": {
+          "nome": "Potencial de monetização",
+          "pts": 9,
+          "max": 15,
+          "motivo": "3 produto(s) da loja ligados ao tema (ex.: whey-max-titanium-morango, whey-isolado-new-millen, basic-whey-growth-chocolate); comissão não conferida para todos"
+        },
+        "concorrencia": {
+          "nome": "Concorrência estimada",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: 1ª página do Google ainda não analisada"
+        },
+        "especificidade": {
+          "nome": "Especificidade (cauda longa)",
+          "pts": 1,
+          "max": 10,
+          "motivo": "1 palavra(s) com significado"
+        },
+        "clareza": {
+          "nome": "Intenção de busca clara",
+          "pts": 3,
+          "max": 10,
+          "motivo": "termo amplo: não dá pra saber o que a pessoa quer"
+        },
+        "nicho": {
+          "nome": "Adequação ao nicho",
+          "pts": 10,
+          "max": 10,
+          "motivo": "combina com Treino › Suplementos"
+        },
+        "originalidade": {
+          "nome": "Chance de conteúdo original",
+          "pts": null,
+          "max": 10,
+          "motivo": "sem dado: falta definir o ângulo e analisar o que falta nos concorrentes"
+        }
+      },
+      "canibaliza": [
+        "whey-protein-para-iniciantes"
+      ],
+      "proximoDe": [],
+      "complementa": [],
+      "linksInternos": [
+        {
+          "titulo": "Creatina: o que é, como escolher e os cuidados antes de começar",
+          "url": "/treino/creatina-como-escolher/"
+        },
+        {
+          "titulo": "Loja: Suplementos",
+          "url": "/loja/treino/#suplementos"
+        }
+      ],
+      "produtosSugeridos": [
+        "whey-max-titanium-morango",
+        "whey-isolado-new-millen",
+        "basic-whey-growth-chocolate"
+      ],
+      "fontes": [
+        "Google Trends (comparação feita em 17/12/2026)"
+      ]
+    }
+  ],
+  "linksPublicados": [
+    {
+      "slug": "whey-protein-para-iniciantes",
+      "titulo": "Whey protein para iniciantes: como ler o rótulo e escolher o seu",
+      "deveLigarPara": [
+        {
+          "slug": "creatina-como-escolher",
+          "titulo": "Creatina: o que é, como escolher e os cuidados antes de começar",
+          "jaTemLink": true
+        }
+      ]
+    },
+    {
+      "slug": "creatina-como-escolher",
+      "titulo": "Creatina: o que é, como escolher e os cuidados antes de começar",
+      "deveLigarPara": [
+        {
+          "slug": "whey-protein-para-iniciantes",
+          "titulo": "Whey protein para iniciantes: como ler o rótulo e escolher o seu",
+          "jaTemLink": true
+        }
+      ]
+    },
+    {
+      "slug": "protetor-solar-para-treinar-no-verao",
+      "titulo": "Protetor solar para treinar no verão: como escolher e usar sem derreter no suor",
+      "deveLigarPara": []
+    }
+  ]
+}

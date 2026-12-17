@@ -1,0 +1,246 @@
+[
+  {
+    "id": "whey",
+    "keyword": "whey",
+    "fonte": [
+      "Google Trends (comparação feita em 17/12/2026)"
+    ],
+    "coletadoEm": "2026-12-17",
+    "trends": {
+      "indice": 66,
+      "crescimento": null,
+      "comparadoCom": [
+        "whey",
+        "protetor solar",
+        "creatina",
+        "legging",
+        "tênis de corrida"
+      ],
+      "periodo": "últimos 30 dias, Brasil",
+      "data": "2026-12-17"
+    },
+    "volume": null,
+    "serp": null,
+    "angulo": "",
+    "status": "nova"
+  },
+  {
+    "id": "legging-feminina",
+    "keyword": "legging feminina",
+    "fonte": [
+      "Google Trends (comparação feita em 17/12/2026)"
+    ],
+    "coletadoEm": "2026-12-17",
+    "trends": {
+      "indice": 10,
+      "crescimento": null,
+      "comparadoCom": [
+        "whey",
+        "protetor solar",
+        "creatina",
+        "legging",
+        "tênis de corrida"
+      ],
+      "periodo": "últimos 30 dias, Brasil",
+      "data": "2026-12-17"
+    },
+    "volume": null,
+    "serp": null,
+    "angulo": "",
+    "status": "nova"
+  },
+  {
+    "id": "tenis-de-corrida",
+    "keyword": "tênis de corrida",
+    "fonte": [
+      "Google Trends (comparação feita em 17/12/2026)"
+    ],
+    "coletadoEm": "2026-12-17",
+    "trends": {
+      "indice": 3,
+      "crescimento": null,
+      "comparadoCom": [
+        "whey",
+        "protetor solar",
+        "creatina",
+        "legging",
+        "tênis de corrida"
+      ],
+      "periodo": "últimos 30 dias, Brasil",
+      "data": "2026-12-17"
+    },
+    "volume": null,
+    "serp": null,
+    "angulo": "",
+    "status": "nova"
+  },
+  {
+    "id": "legging-que-nao-fica-transparente",
+    "keyword": "legging que não fica transparente",
+    "fonte": [
+      "ideia editorial (sem dado de busca)"
+    ],
+    "coletadoEm": "2026-12-17",
+    "trends": null,
+    "volume": null,
+    "serp": null,
+    "angulo": "teste do agachamento em casa, tipos de tecido e o que olhar no anúncio",
+    "status": "nova"
+  },
+  {
+    "id": "top-com-bojo-ou-sem-bojo",
+    "keyword": "top com bojo ou sem bojo",
+    "fonte": [
+      "ideia editorial (sem dado de busca)"
+    ],
+    "coletadoEm": "2026-12-17",
+    "trends": null,
+    "volume": null,
+    "serp": null,
+    "angulo": "diferenças práticas por tipo de treino e tamanho de busto",
+    "status": "nova"
+  },
+  {
+    "id": "como-escolher-top-de-academia-pelo-tipo-de-impacto",
+    "keyword": "como escolher top de academia pelo tipo de impacto",
+    "fonte": [
+      "ideia editorial (sem dado de busca)"
+    ],
+    "coletadoEm": "2026-12-17",
+    "trends": null,
+    "volume": null,
+    "serp": null,
+    "angulo": "",
+    "status": "nova"
+  },
+  {
+    "id": "tenis-para-caminhada-feminino",
+    "keyword": "tênis para caminhada feminino",
+    "fonte": [
+      "ideia editorial (sem dado de busca)"
+    ],
+    "coletadoEm": "2026-12-17",
+    "trends": null,
+    "volume": null,
+    "serp": null,
+    "angulo": "",
+    "status": "nova"
+  },
+  {
+    "id": "como-acertar-o-tamanho-de-legging-comprando-online",
+    "keyword": "como acertar o tamanho de legging comprando online",
+    "fonte": [
+      "ideia editorial (sem dado de busca)"
+    ],
+    "coletadoEm": "2026-12-17",
+    "trends": null,
+    "volume": null,
+    "serp": null,
+    "angulo": "tabela de medidas, como medir em casa e o que fazer se não servir",
+    "status": "nova"
+  },
+  {
+    "id": "escova-secadora-vale-a-pena",
+    "keyword": "escova secadora vale a pena",
+    "fonte": [
+      "ideia editorial (sem dado de busca)"
+    ],
+    "coletadoEm": "2026-12-17",
+    "trends": null,
+    "volume": null,
+    "serp": null,
+    "angulo": "",
+    "status": "nova"
+  },
+  {
+    "id": "protetor-solar-facial-com-cor-para-academia",
+    "keyword": "protetor solar facial com cor para academia",
+    "fonte": [
+      "ideia editorial (sem dado de busca)"
+    ],
+    "coletadoEm": "2026-12-17",
+    "trends": null,
+    "volume": null,
+    "serp": null,
+    "angulo": "",
+    "status": "nova"
+  },
+  {
+    "id": "esmalte-em-gel-em-casa-para-iniciantes",
+    "keyword": "esmalte em gel em casa para iniciantes",
+    "fonte": [
+      "ideia editorial (sem dado de busca)"
+    ],
+    "coletadoEm": "2026-12-17",
+    "trends": null,
+    "volume": null,
+    "serp": null,
+    "angulo": "",
+    "status": "nova"
+  },
+  {
+    "id": "depilador-eletrico-feminino-vale-a-pena",
+    "keyword": "depilador elétrico feminino vale a pena",
+    "fonte": [
+      "ideia editorial (sem dado de busca)"
+    ],
+    "coletadoEm": "2026-12-17",
+    "trends": null,
+    "volume": null,
+    "serp": null,
+    "angulo": "",
+    "status": "nova"
+  },
+  {
+    "id": "camiseta-com-protecao-uv-para-correr",
+    "keyword": "camiseta com proteção uv para correr",
+    "fonte": [
+      "ideia editorial (sem dado de busca)"
+    ],
+    "coletadoEm": "2026-12-17",
+    "trends": null,
+    "volume": null,
+    "serp": null,
+    "angulo": "",
+    "status": "nova"
+  },
+  {
+    "id": "whey-isolado-ou-concentrado",
+    "keyword": "whey isolado ou concentrado",
+    "fonte": [
+      "ideia editorial (sem dado de busca)"
+    ],
+    "coletadoEm": "2026-12-17",
+    "trends": null,
+    "volume": null,
+    "serp": null,
+    "angulo": "",
+    "status": "nova"
+  },
+  {
+    "id": "creatina-engorda",
+    "keyword": "creatina engorda",
+    "fonte": [
+      "ideia editorial (sem dado de busca)"
+    ],
+    "coletadoEm": "2026-12-17",
+    "trends": null,
+    "volume": null,
+    "serp": null,
+    "angulo": "",
+    "status": "nova"
+  },
+  {
+    "id": "termogenico-feminino",
+    "keyword": "termogênico feminino",
+    "fonte": [
+      "ideia editorial (sem dado de busca)"
+    ],
+    "coletadoEm": "2026-12-17",
+    "trends": null,
+    "volume": null,
+    "serp": null,
+    "angulo": "",
+    "status": "nova"
+  }
+]
