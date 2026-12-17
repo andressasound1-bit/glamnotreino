@@ -11,7 +11,7 @@ keywords: ["creatina monohidratada","qual creatina comprar","creatina em pó","c
 topic: "creatina: o que é e como escolher"
 takeaways: ["Creatina é um composto que o próprio corpo produz e que também está em alimentos como carnes e peixes.","A forma mais comum à venda é a monohidratada, em pó ou em cápsulas.","No rótulo, procure creatina como ingrediente principal e confira a porção e a lista de ingredientes.","A dose de uso deve seguir a recomendação do rótulo; a necessidade, um nutricionista ou médico.","Quem tem problema nos rins, está grávida ou toma remédios contínuos deve conversar com um profissional antes."]
 faq: [{"q":"Creatina engorda?","a":"Creatina não tem calorias relevantes por porção. Algumas pessoas notam variação no peso na balança, mas cada corpo reage de um jeito. Converse com um nutricionista se isso for uma preocupação."},{"q":"Mulher pode tomar creatina?","a":"Creatina não é um suplemento só para homens. Mulheres também usam, desde que com orientação de um nutricionista ou médico, como qualquer suplemento."},{"q":"Qual a dose de creatina por dia?","a":"Siga a recomendação do rótulo do produto e confirme com um nutricionista ou médico. Não aumente a quantidade por conta própria."},{"q":"Creatina em pó ou em cápsula?","a":"A diferença principal é a praticidade. O pó costuma render mais e se mistura em água ou suco; a cápsula é mais fácil de levar na bolsa. Compare a quantidade de creatina por porção no rótulo."},{"q":"Precisa tomar creatina só em dia de treino?","a":"Quem define a forma de uso é o profissional que acompanha você, junto com a orientação do rótulo."}]
-products: ["creatina-growth-250g","creatina-dark-lab-1kg","whey-max-titanium-morango"]
+products: ["creatina-growth-250g","creatina-soldiers-1kg","creatina-ftw-300g","whey-max-titanium-morango"]
 tags: ["creatina","suplementos","musculação"]
 trend: {"query":"creatina","source":"Google Trends","note":"Um dos suplementos mais buscados no Brasil nos últimos 30 dias."}
 ---
@@ -49,15 +49,19 @@ O rótulo mostra quanto de creatina tem em cada porção e qual é a recomendaç
 
 ## As mais vendidas
 
-Duas creatinas monohidratadas que estão no topo das vendas:
+Três creatinas em pó que estão entre as mais vendidas:
 
 [[produto:creatina-growth-250g]]
 
 A creatina da Growth Supplements é monohidratada, em pó e sem sabor, em pote de 250 g. Um tamanho bom para quem está começando.
 
-[[produto:creatina-dark-lab-1kg]]
+[[produto:creatina-soldiers-1kg]]
 
-A creatina da Dark Lab é monohidratada, sem sabor, em pote de 1 kg. Para quem já tem o hábito e prefere uma embalagem que dure mais.
+A creatina da Soldiers Nutrition vem em pó, sem sabor, em pote de 1 kg. Para quem já tem o hábito e prefere uma embalagem que dure mais.
+
+[[produto:creatina-ftw-300g]]
+
+A Creatina Ultra da FTW vem em pó, sem sabor, em pote de 300 g. Um tamanho intermediário para quem quer testar a rotina.
 
 Antes de comprar, abra o anúncio e confira a tabela nutricional, a validade e o preço do dia.
 

@@ -11,7 +11,7 @@ keywords: ["como escolher whey","whey concentrado","whey isolado","rótulo do wh
 topic: "whey protein para iniciantes: o que observar no rótulo"
 takeaways: ["Whey é proteína do soro do leite em pó: um alimento prático, não um remédio.","Concentrado, isolado e hidrolisado diferem no processamento e no teor de proteína por porção.","Leia a tabela nutricional: proteína por dose, açúcares, sódio e lista de ingredientes.","A quantidade certa para você deve vir de um nutricionista ou médico, e a dose de uso, do rótulo.","Grávidas, lactantes e pessoas com doença renal ou alergia ao leite precisam de orientação antes."]
 faq: [{"q":"Whey protein engorda?","a":"Whey é um alimento e tem calorias como qualquer outro. O que importa é o conjunto da sua alimentação. Um nutricionista consegue dizer se ele faz sentido na sua rotina."},{"q":"Grávida pode tomar whey?","a":"Essa decisão precisa ser tomada com o médico ou nutricionista que acompanha a gestação. Cada caso é diferente, então não use por conta própria."},{"q":"Qual a dose de whey por dia?","a":"Não existe uma dose única para todo mundo. Siga a recomendação do rótulo e ajuste apenas com orientação de um nutricionista ou médico."},{"q":"Posso tomar whey sem treinar?","a":"Whey é uma fonte de proteína, então pode fazer parte da alimentação mesmo sem treino, mas só faz sentido se a sua dieta precisar. Converse com um profissional antes."},{"q":"Whey concentrado ou isolado: qual escolher?","a":"O isolado passa por mais filtragem e costuma ter menos lactose e gordura por porção. O concentrado é o mais comum e costuma ser mais acessível. Quem tem intolerância à lactose deve conversar com um profissional sobre a melhor opção."}]
-products: ["whey-max-titanium-morango","whey-black-skull-chocolate","creatina-growth-250g"]
+products: ["whey-max-titanium-morango","whey-isolado-new-millen","creatina-growth-250g"]
 tags: ["whey","suplementos","proteína","iniciantes"]
 trend: {"query":"whey","source":"Google Trends","note":"Termo com o maior interesse entre os temas de suplementos e beleza pesquisados no Brasil nos últimos 30 dias."}
 ---
@@ -50,15 +50,15 @@ Também vale procurar o **modo de uso** e as **advertências** na embalagem. É 
 
 ## Os mais procurados por aqui
 
-Dois wheys concentrados que estão entre os mais vendidos e que aparecem bastante nas buscas:
+Um whey concentrado e um isolado, ambos bem avaliados e muito procurados:
 
 [[produto:whey-max-titanium-morango]]
 
 O Max Titanium Whey Pro é concentrado, no sabor morango e em pote de 1 kg. O sabor morango costuma agradar quem gosta de bater com leite ou fruta.
 
-[[produto:whey-black-skull-chocolate]]
+[[produto:whey-isolado-new-millen]]
 
-O Black Skull Whey 100% HD vem no sabor chocolate, em pote de 900 g. Chocolate é aquele sabor curinga que combina com quase tudo.
+O Isolate Protein da New Millen é um whey isolado, zero lactose, em pote de 900 g (sabor abacaxi com hortelã). Uma opção para quem procura um produto sem lactose, sempre com orientação de um profissional.
 
 Antes de comprar, abra o anúncio e confira a tabela nutricional, o sabor e a data de validade. O preço muda com frequência, então vale checar na hora.
 

@@ -277,22 +277,24 @@
     "active": true
   },
   {
-    "id": "creatina-dark-lab-1kg",
-    "name": "Creatina Monohidratada Dark Lab 1kg",
-    "url": "https://meli.la/1S1BjTW",
+    "id": "creatina-soldiers-1kg",
+    "name": "Creatina Soldiers Nutrition 1kg",
+    "url": "https://meli.la/1vo7hhp",
     "category": "treino",
     "tags": [
       "creatina",
       "suplementos"
     ],
     "highlights": [
-      "Monohidratada",
+      "Em pó, sem sabor",
       "1 kg",
-      "Sem sabor"
+      "Soldiers Nutrition"
     ],
-    "image": "https://http2.mlstatic.com/D_Q_NP_2X_603981-MLA115262802698_082026-AB.webp",
-    "price": 78.9,
-    "oldPrice": 159.9,
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_688379-MLB118205018580_102026-AB.webp",
+    "price": 68.9,
+    "oldPrice": 99.9,
+    "featured": true,
+    "badge": "Mais vendido",
     "priceDate": "2026-12-17",
     "active": true
   },
@@ -318,23 +320,24 @@
     "active": true
   },
   {
-    "id": "whey-black-skull-chocolate",
-    "name": "Whey 100% HD Black Skull Chocolate 900g",
-    "url": "https://meli.la/2RZAVDZ",
+    "id": "whey-isolado-new-millen",
+    "name": "Whey Isolado New Millen Zero Lactose 900g",
+    "url": "https://meli.la/2RtN6uu",
     "category": "treino",
     "tags": [
       "whey",
-      "proteína",
+      "whey isolado",
+      "zero lactose",
       "suplementos"
     ],
     "highlights": [
-      "Proteína em pó",
-      "Sabor chocolate",
-      "900 g"
+      "Proteína isolada",
+      "Zero lactose",
+      "900 g, sabor abacaxi com hortelã"
     ],
-    "image": "https://http2.mlstatic.com/D_Q_NP_2X_908090-MLB123467972053_122026-AB.webp",
-    "price": 98.99,
-    "oldPrice": 149.9,
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_880512-MLA112014045647_052026-AB.webp",
+    "price": 139.65,
+    "oldPrice": 147,
     "priceDate": "2026-12-17",
     "active": true
   },
@@ -900,22 +903,22 @@
     "active": true
   },
   {
-    "id": "creatina-capsulas-integralmedica",
-    "name": "Creatina 100% Pura 60 Cápsulas Integralmédica",
-    "url": "https://meli.la/2DF3Z1v",
+    "id": "creatina-ftw-300g",
+    "name": "Creatina Ultra FTW 300g",
+    "url": "https://meli.la/1ZjScQW",
     "category": "treino",
     "tags": [
       "creatina",
       "suplementos"
     ],
     "highlights": [
-      "Em cápsulas",
-      "60 cápsulas",
-      "Integralmédica"
+      "Em pó, sem sabor",
+      "Pote de 300 g",
+      "FTW"
     ],
-    "image": "https://http2.mlstatic.com/D_Q_NP_2X_782298-MLA100076194863_122025-AB.webp",
-    "price": 17.85,
-    "oldPrice": 32,
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_982197-MLA99599655222_122025-AB.webp",
+    "price": 24.99,
+    "oldPrice": 45,
     "priceDate": "2026-12-17",
     "active": true
   },
