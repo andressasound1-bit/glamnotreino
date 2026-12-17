@@ -6,14 +6,105 @@
   "contactEmail": "ammantrowrite@gmail.com",
   "googleVerification": "0mgMLfLsPxY510ALvDqqkajZWUm7INXS52Tz_AVpgrs",
   "adsenseClient": "",
-  "adSlots": { "top": "", "inArticle": "", "endArticle": "", "list": "" },
+  "adSlots": {
+    "top": "",
+    "inArticle": "",
+    "endArticle": "",
+    "list": ""
+  },
   "categories": [
-    { "slug": "treino", "name": "Treino", "color": "#ef4f6b", "short": "Treinos e equipamentos pra casa e academia", "description": "Treinos em casa e na academia, como montar seu espaço, escolher halteres, elásticos, esteira e bike, e treinar com segurança e constância." },
-    { "slug": "estilo", "name": "Estilo", "color": "#7a5af8", "short": "Looks de treino, tênis e acessórios", "description": "Leggings, tops, shorts, tênis de corrida e caminhada, bolsas e acessórios: como escolher, acertar o tamanho e montar looks de treino lindos e confortáveis." },
-    { "slug": "cuidados", "name": "Cuidados", "color": "#e0954a", "short": "Beleza e autocuidado pra quem se mexe", "description": "Skincare pra quem treina, protetor solar pra atividade ao ar livre, cabelo pós-treino, maquiagem que resiste ao suor e rotinas de autocuidado." }
+    {
+      "slug": "treino",
+      "name": "Treino",
+      "color": "#ef4f6b",
+      "short": "Treinos e equipamentos pra casa e academia",
+      "description": "Treinos em casa e na academia, como montar seu espaço, escolher halteres, elásticos, esteira e bike, e treinar com segurança e constância.",
+      "subs": [
+        {
+          "slug": "musculacao",
+          "name": "Musculação"
+        },
+        {
+          "slug": "cardio-e-funcional",
+          "name": "Cardio e funcional"
+        },
+        {
+          "slug": "yoga-e-pilates",
+          "name": "Yoga e pilates"
+        },
+        {
+          "slug": "suplementos",
+          "name": "Suplementos"
+        }
+      ]
+    },
+    {
+      "slug": "estilo",
+      "name": "Estilo",
+      "color": "#7a5af8",
+      "short": "Looks de treino, tênis e acessórios",
+      "description": "Leggings, tops, shorts, tênis de corrida e caminhada, bolsas e acessórios: como escolher, acertar o tamanho e montar looks de treino lindos e confortáveis.",
+      "subs": [
+        {
+          "slug": "leggings",
+          "name": "Leggings"
+        },
+        {
+          "slug": "tops",
+          "name": "Tops"
+        },
+        {
+          "slug": "shorts-e-conjuntos",
+          "name": "Shorts, conjuntos e blusas"
+        },
+        {
+          "slug": "tenis",
+          "name": "Tênis"
+        },
+        {
+          "slug": "bolsas-e-meias",
+          "name": "Bolsas e meias"
+        }
+      ]
+    },
+    {
+      "slug": "cuidados",
+      "name": "Cuidados",
+      "color": "#e0954a",
+      "short": "Beleza e autocuidado pra quem se mexe",
+      "description": "Skincare pra quem treina, protetor solar pra atividade ao ar livre, cabelo pós-treino, maquiagem que resiste ao suor e rotinas de autocuidado.",
+      "subs": [
+        {
+          "slug": "protecao-solar",
+          "name": "Proteção solar"
+        },
+        {
+          "slug": "pele",
+          "name": "Pele: rosto e corpo"
+        },
+        {
+          "slug": "cabelo",
+          "name": "Cabelo"
+        },
+        {
+          "slug": "maquiagem",
+          "name": "Maquiagem"
+        },
+        {
+          "slug": "perfumes",
+          "name": "Perfumes e desodorantes"
+        }
+      ]
+    }
   ],
   "postsPerPage": 18,
-  "ai": { "geminiModel": "gemini-flash-latest" },
+  "ai": {
+    "geminiModel": "gemini-flash-latest"
+  },
   "indexNowKey": "8c1f4e2a9b7d4c63a5e0f9d2b6c4a871",
-  "capa": { "de": "#ff7a8c", "para": "#c42d5b", "destaque": "#ffe3b0" }
+  "capa": {
+    "de": "#ff7a8c",
+    "para": "#c42d5b",
+    "destaque": "#ffe3b0"
+  }
 }

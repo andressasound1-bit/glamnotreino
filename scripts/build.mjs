@@ -192,18 +192,45 @@ ${guides.length > 2 ? `<section><h2 class="section-title">Guias mais completos</
 }
 
 // ---------- loja ----------
+const lojaUrl = c => c ? `/loja/${c.slug || c}/` : '/loja/';
+const subsDe = c => (c.subs || []).filter(s => produtos.some(p => p.category === c.slug && p.sub === s.slug));
+const semSub = c => produtos.filter(p => p.category === c.slug && !(c.subs || []).some(s => s.slug === p.sub));
+const catsComProduto = () => CATS.filter(c => produtos.some(p => p.category === c.slug));
+const ordem = list => [...list].sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0));
+const shopTabs = cur => `<nav class="filters shop-tabs" aria-label="Categorias da loja"><a href="${url(lojaUrl())}"${!cur ? ' class="is-on" aria-current="page"' : ''}>Tudo</a>${catsComProduto().map(c => `<a href="${url(lojaUrl(c))}" style="--c:${c.color}"${cur === c.slug ? ' class="is-on" aria-current="page"' : ''}>${icon(c.slug, 16)} ${esc(c.name)}</a>`).join('')}</nav>`;
+const subNav = c => { const ss = subsDe(c); return ss.length > 1 ? `<nav class="sub-nav" aria-label="Subcategorias de ${esc(c.name)}">${ss.map(s => `<a href="#${s.slug}" style="--c:${c.color}">${esc(s.name)} <small>${produtos.filter(p => p.category === c.slug && p.sub === s.slug).length}</small></a>`).join('')}</nav>` : ''; };
+// Todas as subcategorias de uma categoria, cada uma com a sua vitrine.
+function shopSections(c, { limit = 0, hTag = 'h2' } = {}) {
+  const blocos = subsDe(c).map(s => ({ id: s.slug, name: s.name, items: ordem(produtos.filter(p => p.category === c.slug && p.sub === s.slug)) }));
+  const resto = semSub(c); if (resto.length) blocos.push({ id: 'outros', name: 'Outros achados', items: ordem(resto) });
+  return blocos.map(b => `<section class="sub-sec" id="${b.id}" style="--c:${c.color}"><div class="row-head"><${hTag} class="sub-title">${esc(b.name)}</${hTag}><span class="sub-count">${b.items.length} ${b.items.length === 1 ? 'produto' : 'produtos'}</span></div><div class="prod-grid">${(limit ? b.items.slice(0, limit) : b.items).map(p => prodCard(p)).join('')}</div></section>`).join('');
+}
 function loja() {
   const crumbs = [{ name: 'Início', path: '/' }, { name: 'Loja', path: '/loja/' }];
-  const cats = CATS.filter(c => produtos.some(p => p.category === c.slug));
-  const body = `${crumbsHtml(crumbs)}<header class="page-head shop-head"><p class="eyebrow">${icon('loja', 16)} Loja Glam no Treino</p><h1>Achados de treino, estilo e beleza</h1><p>Produtos selecionados pra treinar, se vestir e se cuidar. Clique em "Ver oferta" pra conferir o preço atual, o frete e as avaliações.</p></header>
-${produtos.length ? `<div class="filters" role="group" aria-label="Filtrar por categoria"><button type="button" class="is-on" data-f="">Tudo</button>${cats.map(c => `<button type="button" data-f="${c.slug}" style="--c:${c.color}">${esc(c.name)}</button>`).join('')}</div>
-<div class="prod-grid" id="prods">${produtos.map(p => prodCard(p)).join('')}</div>
-<script>document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.filters button').forEach(x=>x.classList.toggle('is-on',x===b));document.querySelectorAll('#prods .prod').forEach(p=>p.hidden=!!b.dataset.f&&p.dataset.cat!==b.dataset.f)})</script>` : '<div class="empty"><p>Os achados estão chegando. ✨</p></div>'}
+  const cats = catsComProduto();
+  const body = `${crumbsHtml(crumbs)}<header class="page-head shop-head"><p class="eyebrow">${icon('loja', 16)} Loja Glam no Treino</p><h1>Achados de treino, estilo e beleza</h1><p>Produtos selecionados pra treinar, se vestir e se cuidar. Escolha uma categoria ou clique em "Ver oferta" pra conferir o preço atual, o frete e as avaliações.</p></header>
+${produtos.length ? `${shopTabs('')}
+<div class="shop-cats">${cats.map(c => `<a class="shop-cat" style="--c:${c.color}" href="${url(lojaUrl(c))}"><span class="hero-cat-ico">${icon(c.slug, 26)}</span><strong>${esc(c.name)}</strong><small>${subsDe(c).map(s => esc(s.name)).join(' · ')}</small><span class="shop-cat-n">${produtos.filter(p => p.category === c.slug).length} produtos ${icon('arrow', 15)}</span></a>`).join('')}</div>
+${cats.map(c => `<section class="shelf shop-shelf" style="--c:${c.color}"><div class="row-head"><h2 class="section-title" style="color:${c.color}">${esc(c.name)}</h2><a href="${url(lojaUrl(c))}">Ver todos de ${esc(c.name)} →</a></div>${subNav(c).replaceAll('href="#', `href="${url(lojaUrl(c))}#`)}<div class="prod-row">${ordem(produtos.filter(p => p.category === c.slug)).slice(0, 4).map(p => prodCard(p)).join('')}</div></section>`).join('')}` : '<div class="empty"><p>Os achados estão chegando. ✨</p></div>'}
 <p class="shop-note">${AVISO} Os preços mostrados são os que vimos no anúncio na data indicada; o valor final, o frete e o estoque são definidos pelo vendedor e podem mudar.</p>`;
   write('loja/index.html', layout({
     title: 'Loja: achados de treino, roupas fitness e beleza', description: 'Achados selecionados: equipamentos de treino em casa, leggings, tops, tênis e cuidados de beleza pra quem treina.',
     canonical: '/loja/', body, current: 'loja', jsonld: [crumbsLd(crumbs)], robots: produtos.length ? undefined : 'noindex,follow',
   }));
+  for (const c of cats) {
+    const cr = [...crumbs, { name: c.name, path: lojaUrl(c) }];
+    const n = produtos.filter(p => p.category === c.slug).length;
+    const guias = posts.filter(p => p.category === c.slug).slice(0, 3);
+    const b = `${crumbsHtml(cr)}<header class="page-head shop-head" style="--c:${c.color}"><p class="eyebrow">${icon(c.slug, 16)} Loja · ${n} produtos</p><h1>${esc(c.name)}</h1><p>${esc(c.description)}</p></header>
+${shopTabs(c.slug)}${subNav(c)}
+${shopSections(c)}
+${guias.length ? `<section class="cat-row"><div class="row-head"><h2 class="section-title" style="--c:${c.color}">Guias de ${esc(c.name)}</h2><a href="${url(catUrl(c))}">Ver todos →</a></div>${grid(guias)}</section>` : ''}
+<p class="shop-note">${AVISO} Os preços mostrados são os que vimos no anúncio na data indicada; o valor final, o frete e o estoque são definidos pelo vendedor e podem mudar.</p>`;
+    write(path.join('loja', c.slug, 'index.html'), layout({
+      title: `Loja de ${c.name}: ${c.short}`, description: `${c.name}: ${subsDe(c).map(s => s.name.toLowerCase()).join(', ')}. Achados mais vendidos e bem avaliados, selecionados pelo ${config.siteName}.`,
+      canonical: lojaUrl(c), body: b, current: c.slug, jsonld: [crumbsLd(cr)],
+    }));
+  }
 }
 
 // ---------- listas ----------
@@ -213,12 +240,12 @@ function listPage({ heading, intro, items, basePath, title, description, crumbs,
     const slice = items.slice((n - 1) * per, n * per);
     const canonical = n === 1 ? basePath : `${basePath}page/${n}/`;
     const pager = pages > 1 ? `<nav class="pager">${n > 1 ? `<a href="${url(n === 2 ? basePath : `${basePath}page/${n - 1}/`)}">← Mais recentes</a>` : '<span></span>'}<span>Página ${n} de ${pages}</span>${n < pages ? `<a href="${url(`${basePath}page/${n + 1}/`)}">Anteriores →</a>` : '<span></span>'}</nav>` : '';
-    const shelf = n === 1 && current && catBySlug[current] ? produtos.filter(p => p.category === current).slice(0, 4) : [];
+    const cat = n === 1 && current && catBySlug[current] && produtos.some(p => p.category === current) ? catBySlug[current] : null;
     const body = `${crumbsHtml(crumbs)}<header class="page-head" style="--c:${color || 'var(--brand)'}"><h1>${esc(heading)}</h1><p>${esc(intro)}</p></header>
-${slice.length ? grid(slice) : '<div class="empty"><p>Novos guias chegando em breve. ✨</p></div>'}
-${shelf.length ? `<section class="shelf"><div class="row-head"><h2 class="section-title">Achados de ${esc(heading)}</h2><a href="${url('/loja/')}">Ver a loja →</a></div><div class="prod-row">${shelf.map(p => prodCard(p)).join('')}</div><p class="shelf-note">${AVISO}</p></section>` : ''}
+${cat ? `<section class="shelf cat-shop" id="loja"><div class="row-head"><h2 class="section-title">${icon('loja', 22)} Loja de ${esc(heading)}</h2><a href="${url(lojaUrl(cat))}">Abrir na loja →</a></div>${subNav(cat)}${shopSections(cat, { hTag: 'h3' })}<p class="shelf-note">${AVISO}</p></section>` : ''}
+${slice.length ? `${cat ? `<h2 class="section-title guides-title">Guias de ${esc(heading)}</h2>` : ''}${grid(slice)}` : cat ? '' : '<div class="empty"><p>Novos guias chegando em breve. ✨</p></div>'}
 ${n === 1 ? ad('list') : ''}${pager}`;
-    write(path.join(canonical, 'index.html'), layout({ title: n > 1 ? `${title} – Página ${n}` : title, description, canonical, body, current, robots: items.length ? undefined : 'noindex,follow', jsonld: [crumbsLd(crumbs)] }));
+    write(path.join(canonical, 'index.html'), layout({ title: n > 1 ? `${title} – Página ${n}` : title, description, canonical, body, current, robots: items.length || cat ? undefined : 'noindex,follow', jsonld: [crumbsLd(crumbs)] }));
   }
 }
 
@@ -292,7 +319,7 @@ function staticPages() {
 
 function feeds() {
   const x = s => esc(s).replace(/'/g, '&apos;');
-  const urls = [{ loc: '/', lastmod: posts[0]?.date }, ...(produtos.length ? [{ loc: '/loja/' }] : []), ...(posts.some(isGuide) ? [{ loc: '/guias/', lastmod: posts.find(isGuide)?.date }] : []),
+  const urls = [{ loc: '/', lastmod: posts[0]?.date }, ...(produtos.length ? [{ loc: '/loja/' }, ...catsComProduto().map(c => ({ loc: lojaUrl(c) }))] : []), ...(posts.some(isGuide) ? [{ loc: '/guias/', lastmod: posts.find(isGuide)?.date }] : []),
     ...CATS.filter(c => posts.some(p => p.category === c.slug)).map(c => ({ loc: catUrl(c), lastmod: posts.find(p => p.category === c.slug).date })),
     ...posts.map(p => ({ loc: postUrl(p), lastmod: p.updated || p.date })), ...PAGES.map(p => ({ loc: `/${p.slug}/` }))];
   write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `<url><loc>${abs(u.loc)}</loc>${u.lastmod ? `<lastmod>${u.lastmod}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>`);

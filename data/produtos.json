@@ -20,7 +20,8 @@
     "featured": true,
     "badge": "Mais vendido",
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "musculacao"
   },
   {
     "id": "par-halteres-hexagonal-2kg",
@@ -40,7 +41,8 @@
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_795776-MLA96152982443_102025-AB.webp",
     "price": 64.9,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "musculacao"
   },
   {
     "id": "corda-de-pular-speed-rope",
@@ -62,7 +64,8 @@
     "featured": true,
     "badge": "Top vendas",
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "cardio-e-funcional"
   },
   {
     "id": "bicicleta-ergometrica-spinning-6kg",
@@ -84,7 +87,8 @@
     "oldPrice": 1094,
     "featured": true,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "cardio-e-funcional"
   },
   {
     "id": "barra-fixa-de-parede",
@@ -105,7 +109,8 @@
     "price": 119.9,
     "oldPrice": 235.9,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "musculacao"
   },
   {
     "id": "halter-sextavado-6kg",
@@ -124,7 +129,8 @@
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_964344-MLA99395901848_112025-AB.webp",
     "price": 74.9,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "musculacao"
   },
   {
     "id": "kit-5-mini-band",
@@ -147,7 +153,8 @@
     "oldPrice": 24.9,
     "featured": true,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "cardio-e-funcional"
   },
   {
     "id": "luva-academia-neoprene",
@@ -168,7 +175,8 @@
     "price": 21.97,
     "oldPrice": 24.9,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "musculacao"
   },
   {
     "id": "step-funcional-60x30",
@@ -189,7 +197,8 @@
     "price": 48.99,
     "oldPrice": 69,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "cardio-e-funcional"
   },
   {
     "id": "tapete-yoga-eva-10mm",
@@ -210,7 +219,8 @@
     "price": 31.95,
     "oldPrice": 35.9,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "yoga-e-pilates"
   },
   {
     "id": "mini-bola-overball-25cm",
@@ -231,7 +241,8 @@
     "price": 25.36,
     "oldPrice": 27.9,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "yoga-e-pilates"
   },
   {
     "id": "meia-bola-bosu",
@@ -252,7 +263,8 @@
     "price": 218,
     "oldPrice": 349.99,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "yoga-e-pilates"
   },
   {
     "id": "creatina-growth-250g",
@@ -274,7 +286,8 @@
     "featured": true,
     "badge": "Mais vendido",
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "suplementos"
   },
   {
     "id": "creatina-soldiers-1kg",
@@ -296,7 +309,8 @@
     "featured": true,
     "badge": "Mais vendido",
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "suplementos"
   },
   {
     "id": "whey-max-titanium-morango",
@@ -317,7 +331,8 @@
     "price": 99.9,
     "oldPrice": 179.84,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "suplementos"
   },
   {
     "id": "whey-isolado-new-millen",
@@ -339,7 +354,8 @@
     "price": 139.65,
     "oldPrice": 147,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "suplementos"
   },
   {
     "id": "legging-trifil-lupo",
@@ -360,7 +376,8 @@
     "oldPrice": 119,
     "featured": true,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "leggings"
   },
   {
     "id": "legging-lupo-compressao",
@@ -381,7 +398,8 @@
     "price": 135.99,
     "oldPrice": 228.43,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "leggings"
   },
   {
     "id": "legging-gkd-cintura-alta",
@@ -402,7 +420,8 @@
     "price": 42.4,
     "oldPrice": 59.99,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "leggings"
   },
   {
     "id": "top-puma-alta-sustentacao",
@@ -425,7 +444,8 @@
     "featured": true,
     "badge": "Top vendas",
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "tops"
   },
   {
     "id": "legging-flare",
@@ -446,7 +466,8 @@
     "price": 35.92,
     "oldPrice": 59.9,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "leggings"
   },
   {
     "id": "conjunto-top-shorts-virginia",
@@ -467,7 +488,8 @@
     "price": 29.99,
     "oldPrice": 69,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "shorts-e-conjuntos"
   },
   {
     "id": "kit-4-blusas-dry-fit",
@@ -488,7 +510,8 @@
     "price": 69.9,
     "oldPrice": 239.66,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "shorts-e-conjuntos"
   },
   {
     "id": "conjunto-bermuda-blackout",
@@ -509,7 +532,8 @@
     "price": 64.99,
     "oldPrice": 97.25,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "shorts-e-conjuntos"
   },
   {
     "id": "tenis-olympikus-delta-feminino",
@@ -531,7 +555,8 @@
     "oldPrice": 229.99,
     "featured": true,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "tenis"
   },
   {
     "id": "tenis-puma-flyer-runner",
@@ -551,7 +576,8 @@
     "price": 199.99,
     "oldPrice": 349.99,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "tenis"
   },
   {
     "id": "tenis-kappa-park",
@@ -572,7 +598,8 @@
     "price": 99.9,
     "oldPrice": 169.99,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "tenis"
   },
   {
     "id": "protetor-anthelios-fps80",
@@ -594,7 +621,8 @@
     "featured": true,
     "badge": "Queridinho",
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "protecao-solar"
   },
   {
     "id": "locao-cerave-hidratante",
@@ -614,7 +642,8 @@
     "price": 92.99,
     "oldPrice": 143.9,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "pele"
   },
   {
     "id": "cicaplast-baume-b5",
@@ -635,7 +664,8 @@
     "oldPrice": 109.9,
     "featured": true,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "pele"
   },
   {
     "id": "gel-limpeza-cerave-oleosa",
@@ -655,7 +685,8 @@
     "price": 79.65,
     "oldPrice": 126.9,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "pele"
   },
   {
     "id": "kit-principia-pele-sensivel",
@@ -676,7 +707,8 @@
     "price": 98.14,
     "oldPrice": 137,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "pele"
   },
   {
     "id": "serum-principia-niacinamida",
@@ -695,7 +727,8 @@
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_743512-MLA96768387527_102025-AB.webp",
     "price": 28,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "pele"
   },
   {
     "id": "oleo-elseve-extraordinario",
@@ -716,7 +749,8 @@
     "price": 35.16,
     "oldPrice": 64.19,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "cabelo"
   },
   {
     "id": "mascara-morte-subita-lola",
@@ -737,7 +771,8 @@
     "price": 35.05,
     "oldPrice": 59.9,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "cabelo"
   },
   {
     "id": "perspirex-roll-on",
@@ -756,7 +791,8 @@
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_688228-MLA118144026323_092026-AB.webp",
     "price": 53.69,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "perfumes"
   },
   {
     "id": "kit-18-itens-treino-em-casa",
@@ -778,7 +814,8 @@
     "oldPrice": 47.9,
     "featured": true,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "cardio-e-funcional"
   },
   {
     "id": "colchonete-90x40",
@@ -798,7 +835,8 @@
     "price": 29.9,
     "oldPrice": 33.98,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "yoga-e-pilates"
   },
   {
     "id": "tala-strap-algodao",
@@ -819,7 +857,8 @@
     "price": 19.32,
     "oldPrice": 24.9,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "musculacao"
   },
   {
     "id": "barra-fixa-de-porta",
@@ -838,7 +877,8 @@
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_639613-MLA99630648582_122025-AB.webp",
     "price": 58.29,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "musculacao"
   },
   {
     "id": "apoio-abdominal-suporte-pe",
@@ -858,7 +898,8 @@
     "price": 54.99,
     "oldPrice": 68.99,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "musculacao"
   },
   {
     "id": "estacao-musculacao-45kg",
@@ -879,7 +920,8 @@
     "oldPrice": 3000,
     "featured": true,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "musculacao"
   },
   {
     "id": "banco-supino-wct",
@@ -900,7 +942,8 @@
     "price": 759.12,
     "oldPrice": 1522,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "musculacao"
   },
   {
     "id": "creatina-ftw-300g",
@@ -920,7 +963,8 @@
     "price": 24.99,
     "oldPrice": 45,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "suplementos"
   },
   {
     "id": "basic-whey-growth-chocolate",
@@ -941,7 +985,8 @@
     "price": 74.9,
     "oldPrice": 104.9,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "suplementos"
   },
   {
     "id": "creatina-creapure-growth-100g",
@@ -961,7 +1006,8 @@
     "price": 69.9,
     "oldPrice": 109.9,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "suplementos"
   },
   {
     "id": "top-lupo-loba",
@@ -982,7 +1028,8 @@
     "oldPrice": 149.98,
     "featured": true,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "tops"
   },
   {
     "id": "kit-3-tops-com-bojo",
@@ -1003,7 +1050,8 @@
     "price": 43.15,
     "oldPrice": 49.9,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "tops"
   },
   {
     "id": "top-froog-alta-sustentacao",
@@ -1024,7 +1072,8 @@
     "price": 31.99,
     "oldPrice": 78.99,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "tops"
   },
   {
     "id": "bolsa-grande-trabalho-academia",
@@ -1044,7 +1093,8 @@
     "price": 60.97,
     "oldPrice": 74.99,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "bolsas-e-meias"
   },
   {
     "id": "gocase-bolsa-moove",
@@ -1066,7 +1116,8 @@
     "oldPrice": 249.9,
     "featured": true,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "bolsas-e-meias"
   },
   {
     "id": "mochila-saco-impermeavel",
@@ -1086,7 +1137,8 @@
     "price": 54.99,
     "oldPrice": 67.9,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "bolsas-e-meias"
   },
   {
     "id": "short-gkd-zero-transparencia",
@@ -1106,7 +1158,8 @@
     "price": 32.99,
     "oldPrice": 39.9,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "shorts-e-conjuntos"
   },
   {
     "id": "short-saia-cintura-alta",
@@ -1126,7 +1179,8 @@
     "price": 29.9,
     "oldPrice": 79.99,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "shorts-e-conjuntos"
   },
   {
     "id": "meias-corrida-lupo",
@@ -1146,7 +1200,8 @@
     "price": 49.93,
     "oldPrice": 57.49,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "bolsas-e-meias"
   },
   {
     "id": "meia-compressao-corrida",
@@ -1167,7 +1222,8 @@
     "price": 19.99,
     "oldPrice": 39.98,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "bolsas-e-meias"
   },
   {
     "id": "kit-2-leggings-com-bolsos",
@@ -1188,7 +1244,8 @@
     "price": 74.9,
     "oldPrice": 129.8,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "leggings"
   },
   {
     "id": "protetor-bastao-sallve",
@@ -1209,7 +1266,8 @@
     "oldPrice": 79.9,
     "featured": true,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "protecao-solar"
   },
   {
     "id": "hidrabene-fps70",
@@ -1229,7 +1287,8 @@
     "price": 28.11,
     "oldPrice": 59.9,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "protecao-solar"
   },
   {
     "id": "serum-corporal-dove-niacinamida",
@@ -1249,7 +1308,8 @@
     "price": 33.99,
     "oldPrice": 40.5,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "pele"
   },
   {
     "id": "mascara-amend-acidificante",
@@ -1268,7 +1328,8 @@
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_838212-MLA122186900438_122026-AB.webp",
     "price": 37.9,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "cabelo"
   },
   {
     "id": "revlon-uniq-one-leave-in",
@@ -1288,7 +1349,8 @@
     "price": 59.06,
     "oldPrice": 127.09,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "cabelo"
   },
   {
     "id": "gloss-fran-liphoney",
@@ -1309,7 +1371,8 @@
     "oldPrice": 69.99,
     "featured": true,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "maquiagem"
   },
   {
     "id": "mascara-cilios-colossal",
@@ -1329,7 +1392,8 @@
     "price": 43.9,
     "oldPrice": 79.17,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "maquiagem"
   },
   {
     "id": "floratta-flores-secretas",
@@ -1349,7 +1413,8 @@
     "price": 114.9,
     "oldPrice": 174.9,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "perfumes"
   },
   {
     "id": "liz-flora-colonia",
@@ -1369,6 +1434,7 @@
     "price": 107,
     "oldPrice": 115,
     "priceDate": "2026-12-17",
-    "active": true
+    "active": true,
+    "sub": "perfumes"
   }
 ]
