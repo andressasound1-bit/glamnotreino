@@ -119,6 +119,10 @@
           "name": "Perfumes e desodorantes"
         },
         {
+          "slug": "body-splash",
+          "name": "Body splash"
+        },
+        {
           "slug": "unhas",
           "name": "Unhas"
         },

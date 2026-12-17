@@ -3216,5 +3216,154 @@
     "featured": true,
     "priceDate": "2026-12-17",
     "active": true
+  },
+  {
+    "id": "body-splash-nativa-spa-ameixa",
+    "name": "Body Splash Nativa Spa Ameixa Negra O Boticário 200ml",
+    "url": "https://meli.la/1BZHgXF",
+    "tags": [
+      "body splash",
+      "ameixa",
+      "o boticário"
+    ],
+    "highlights": [
+      "O Boticário",
+      "200 ml",
+      "Spray"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_835948-MLA84539070336_052025-E.webp",
+    "price": 87.9,
+    "oldPrice": 109.9,
+    "featured": true,
+    "category": "cuidados",
+    "sub": "body-splash",
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "body-splash-wepink-vf-golden",
+    "name": "Body Splash Wepink VF Golden 200ml",
+    "url": "https://meli.la/2nQ8AuS",
+    "tags": [
+      "body splash",
+      "wepink"
+    ],
+    "highlights": [
+      "Wepink",
+      "200 ml",
+      "Spray"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_860110-MLA119593794436_112026-E.webp",
+    "price": 52.53,
+    "featured": true,
+    "category": "cuidados",
+    "sub": "body-splash",
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "body-splash-tododia-ameixa-baunilha",
+    "name": "Body Splash Natura Tododia Ameixa e Flor de Baunilha 200ml",
+    "url": "https://meli.la/2VNhRZz",
+    "tags": [
+      "body splash",
+      "natura",
+      "baunilha"
+    ],
+    "highlights": [
+      "Natura",
+      "200 ml",
+      "Ameixa e baunilha"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_862396-MLA84558551064_052025-E.webp",
+    "price": 59.9,
+    "oldPrice": 78.8,
+    "category": "cuidados",
+    "sub": "body-splash",
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "body-splash-ciclo-kiss",
+    "name": "Body Splash Kiss Ciclo 200ml",
+    "url": "https://meli.la/2pcBUMf",
+    "tags": [
+      "body splash",
+      "ciclo"
+    ],
+    "highlights": [
+      "Ciclo",
+      "200 ml",
+      "Vegano"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_918519-MLA81939939619_012025-E.webp",
+    "price": 37,
+    "category": "cuidados",
+    "sub": "body-splash",
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "body-splash-cuide-se-bem-nuvem",
+    "name": "Body Splash Cuide-se Bem Nuvem O Boticário 200ml",
+    "url": "https://meli.la/1ZKtrWW",
+    "tags": [
+      "body splash",
+      "o boticário",
+      "cuide-se bem"
+    ],
+    "highlights": [
+      "O Boticário",
+      "200 ml",
+      "Spray"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_799211-MLA123560824053_122026-E.webp",
+    "price": 69.9,
+    "category": "cuidados",
+    "sub": "body-splash",
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "body-splash-victorias-secret-bare-vanilla",
+    "name": "Body Splash Victoria's Secret Bare Vanilla 250ml",
+    "url": "https://meli.la/1R4WgCc",
+    "tags": [
+      "body splash",
+      "victorias secret",
+      "baunilha"
+    ],
+    "highlights": [
+      "Victoria's Secret",
+      "250 ml",
+      "Baunilha"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_917731-MLA107002515347_022026-E.webp",
+    "price": 149,
+    "category": "cuidados",
+    "sub": "body-splash",
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "body-splash-barbours-very-sexy",
+    "name": "Body Splash Barbour's Beauty Very Sexy 200ml",
+    "url": "https://meli.la/28FVyvG",
+    "tags": [
+      "body splash",
+      "barbours beauty"
+    ],
+    "highlights": [
+      "Barbour's Beauty",
+      "200 ml",
+      "Floral gourmand"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_891509-MLA118002280381_092026-E.webp",
+    "price": 44.4,
+    "oldPrice": 54.9,
+    "category": "cuidados",
+    "sub": "body-splash",
+    "priceDate": "2026-12-17",
+    "active": true
   }
 ]
