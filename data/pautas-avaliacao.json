@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-17T16:50:03-03:00",
+  "geradoEm": "2026-12-17T16:57:33-03:00",
   "pautas": [
     {
       "id": "como-acertar-o-tamanho-de-legging-comprando-online",
@@ -12,6 +12,7 @@
       "tipo": "informativo",
       "intencao": "informacional",
       "tendencia": "sem dado",
+      "volume": "sem dado",
       "concorrencia": "sem dado",
       "monetizacao": "alta",
       "nota": 81,
@@ -23,7 +24,7 @@
           "nome": "Interesse e crescimento",
           "pts": null,
           "max": 15,
-          "motivo": "sem dado: falta Trends ou volume"
+          "motivo": "sem dado: falta Trends, volume ou Search Console"
         },
         "comercial": {
           "nome": "Intenção comercial",
@@ -100,6 +101,7 @@
       "tipo": "indefinido",
       "intencao": "indefinida",
       "tendencia": "sem dado",
+      "volume": "sem dado",
       "concorrencia": "sem dado",
       "monetizacao": "alta",
       "nota": 70,
@@ -111,7 +113,7 @@
           "nome": "Interesse e crescimento",
           "pts": null,
           "max": 15,
-          "motivo": "sem dado: falta Trends ou volume"
+          "motivo": "sem dado: falta Trends, volume ou Search Console"
         },
         "comercial": {
           "nome": "Intenção comercial",
@@ -188,6 +190,7 @@
       "tipo": "indefinido",
       "intencao": "indefinida",
       "tendencia": "sem dado",
+      "volume": "sem dado",
       "concorrencia": "sem dado",
       "monetizacao": "alta",
       "nota": 72,
@@ -199,7 +202,7 @@
           "nome": "Interesse e crescimento",
           "pts": null,
           "max": 15,
-          "motivo": "sem dado: falta Trends ou volume"
+          "motivo": "sem dado: falta Trends, volume ou Search Console"
         },
         "comercial": {
           "nome": "Intenção comercial",
@@ -284,6 +287,7 @@
       "tipo": "compra",
       "intencao": "comercial",
       "tendencia": "sem dado",
+      "volume": "sem dado",
       "concorrencia": "sem dado",
       "monetizacao": "alta",
       "nota": 97,
@@ -295,7 +299,7 @@
           "nome": "Interesse e crescimento",
           "pts": null,
           "max": 15,
-          "motivo": "sem dado: falta Trends ou volume"
+          "motivo": "sem dado: falta Trends, volume ou Search Console"
         },
         "comercial": {
           "nome": "Intenção comercial",
@@ -372,6 +376,7 @@
       "tipo": "compra",
       "intencao": "comercial",
       "tendencia": "sem dado",
+      "volume": "sem dado",
       "concorrencia": "sem dado",
       "monetizacao": "média",
       "nota": 82,
@@ -383,7 +388,7 @@
           "nome": "Interesse e crescimento",
           "pts": null,
           "max": 15,
-          "motivo": "sem dado: falta Trends ou volume"
+          "motivo": "sem dado: falta Trends, volume ou Search Console"
         },
         "comercial": {
           "nome": "Intenção comercial",
@@ -460,6 +465,7 @@
       "tipo": "compra",
       "intencao": "comercial",
       "tendencia": "sem dado",
+      "volume": "sem dado",
       "concorrencia": "sem dado",
       "monetizacao": "média",
       "nota": 77,
@@ -471,7 +477,7 @@
           "nome": "Interesse e crescimento",
           "pts": null,
           "max": 15,
-          "motivo": "sem dado: falta Trends ou volume"
+          "motivo": "sem dado: falta Trends, volume ou Search Console"
         },
         "comercial": {
           "nome": "Intenção comercial",
@@ -548,6 +554,7 @@
       "tipo": "indefinido",
       "intencao": "indefinida",
       "tendencia": "sem dado",
+      "volume": "sem dado",
       "concorrencia": "sem dado",
       "monetizacao": "alta",
       "nota": 61,
@@ -559,7 +566,7 @@
           "nome": "Interesse e crescimento",
           "pts": null,
           "max": 15,
-          "motivo": "sem dado: falta Trends ou volume"
+          "motivo": "sem dado: falta Trends, volume ou Search Console"
         },
         "comercial": {
           "nome": "Intenção comercial",
@@ -636,6 +643,7 @@
       "tipo": "indefinido",
       "intencao": "indefinida",
       "tendencia": "sem dado",
+      "volume": "sem dado",
       "concorrencia": "sem dado",
       "monetizacao": "alta",
       "nota": 57,
@@ -647,7 +655,7 @@
           "nome": "Interesse e crescimento",
           "pts": null,
           "max": 15,
-          "motivo": "sem dado: falta Trends ou volume"
+          "motivo": "sem dado: falta Trends, volume ou Search Console"
         },
         "comercial": {
           "nome": "Intenção comercial",
@@ -735,6 +743,7 @@
       "tipo": "indefinido",
       "intencao": "indefinida",
       "tendencia": "sem dado",
+      "volume": "sem dado",
       "concorrencia": "sem dado",
       "monetizacao": "alta",
       "nota": 67,
@@ -746,7 +755,7 @@
           "nome": "Interesse e crescimento",
           "pts": null,
           "max": 15,
-          "motivo": "sem dado: falta Trends ou volume"
+          "motivo": "sem dado: falta Trends, volume ou Search Console"
         },
         "comercial": {
           "nome": "Intenção comercial",
@@ -823,6 +832,7 @@
       "tipo": "indefinido",
       "intencao": "indefinida",
       "tendencia": "sem dado",
+      "volume": "sem dado",
       "concorrencia": "sem dado",
       "monetizacao": "alta",
       "nota": 62,
@@ -834,7 +844,7 @@
           "nome": "Interesse e crescimento",
           "pts": null,
           "max": 15,
-          "motivo": "sem dado: falta Trends ou volume"
+          "motivo": "sem dado: falta Trends, volume ou Search Console"
         },
         "comercial": {
           "nome": "Intenção comercial",
@@ -911,6 +921,7 @@
       "tipo": "indefinido",
       "intencao": "indefinida",
       "tendencia": "sem dado",
+      "volume": "sem dado",
       "concorrencia": "sem dado",
       "monetizacao": "média",
       "nota": 62,
@@ -922,7 +933,7 @@
           "nome": "Interesse e crescimento",
           "pts": null,
           "max": 15,
-          "motivo": "sem dado: falta Trends ou volume"
+          "motivo": "sem dado: falta Trends, volume ou Search Console"
         },
         "comercial": {
           "nome": "Intenção comercial",
@@ -1004,6 +1015,7 @@
       "tipo": "indefinido",
       "intencao": "indefinida",
       "tendencia": "índice 10",
+      "volume": "sem dado",
       "concorrencia": "sem dado",
       "monetizacao": "alta",
       "nota": 56,
@@ -1092,6 +1104,7 @@
       "tipo": "indefinido",
       "intencao": "indefinida",
       "tendencia": "índice 3",
+      "volume": "sem dado",
       "concorrencia": "sem dado",
       "monetizacao": "alta",
       "nota": 54,
@@ -1180,6 +1193,7 @@
       "tipo": "indefinido",
       "intencao": "indefinida",
       "tendencia": "sem dado",
+      "volume": "sem dado",
       "concorrencia": "sem dado",
       "monetizacao": "baixa",
       "nota": 20,
@@ -1191,7 +1205,7 @@
           "nome": "Interesse e crescimento",
           "pts": null,
           "max": 15,
-          "motivo": "sem dado: falta Trends ou volume"
+          "motivo": "sem dado: falta Trends, volume ou Search Console"
         },
         "comercial": {
           "nome": "Intenção comercial",
@@ -1256,6 +1270,7 @@
       "tipo": "indefinido",
       "intencao": "indefinida",
       "tendencia": "sem dado",
+      "volume": "sem dado",
       "concorrencia": "sem dado",
       "monetizacao": "média",
       "nota": 57,
@@ -1267,7 +1282,7 @@
           "nome": "Interesse e crescimento",
           "pts": null,
           "max": 15,
-          "motivo": "sem dado: falta Trends ou volume"
+          "motivo": "sem dado: falta Trends, volume ou Search Console"
         },
         "comercial": {
           "nome": "Intenção comercial",
@@ -1347,6 +1362,7 @@
       "tipo": "indefinido",
       "intencao": "indefinida",
       "tendencia": "índice 66",
+      "volume": "sem dado",
       "concorrencia": "sem dado",
       "monetizacao": "média",
       "nota": 49,

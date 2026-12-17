@@ -1,0 +1,45 @@
+name: Pautas (coleta semanal)
+
+# Só pesquisa e avalia pautas. NÃO escreve nem publica artigo.
+on:
+  schedule:
+    - cron: '0 10 * * 1' # segunda-feira, 7h de Brasília (antes do relatório semanal)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pautas
+  cancel-in-progress: false
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+
+      - name: Coletar dados das fontes
+        env:
+          ML_CLIENT_ID: ${{ secrets.ML_CLIENT_ID }}
+          ML_CLIENT_SECRET: ${{ secrets.ML_CLIENT_SECRET }}
+          GSC_SERVICE_ACCOUNT: ${{ secrets.GSC_SERVICE_ACCOUNT }}
+          BING_WEBMASTER_KEY: ${{ secrets.BING_WEBMASTER_KEY }}
+        run: node scripts/coletar-pautas.mjs
+
+      - name: Avaliar as pautas
+        run: node scripts/pautas.mjs
+
+      - name: Salvar no repositório
+        run: |
+          git config user.name "glam-bot"
+          git config user.email "glam-bot@users.noreply.github.com"
+          git add data/pautas.json data/pautas-avaliacao.json data/coleta.json pautas
+          [ -f data/search-console.json ] && git add data/search-console.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Pautas: coleta semanal"
+          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 10; done
+          exit 1

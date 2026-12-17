@@ -57,3 +57,21 @@ Para adicionar uma pauta: `node scripts/pautas.mjs adicionar "palavra-chave" --a
   "status": "nova"
 }
 ```
+
+## Etapa 2: coleta automática (toda segunda, 7h)
+
+O robô `Pautas (coleta semanal)` roda `scripts/coletar-pautas.mjs` e depois `scripts/pautas.mjs`. Ele só pesquisa e avalia: **não escreve nem publica artigo**. Cada fonte sem chave é pulada; a situação de cada uma aparece no topo de `avaliacao.md`.
+
+| Fonte | Segredo no GitHub | O que traz | Limitação |
+|---|---|---|---|
+| Google Trends, em alta hoje (RSS público) | nenhum | Buscas que dispararam hoje no Brasil; só entram as que casam com a loja | Traz mais futebol e famosos que o nicho; quase sempre 0 pautas |
+| Mercado Livre, mais buscados (API oficial) | `ML_CLIENT_ID`, `ML_CLIENT_SECRET` | As buscas mais feitas em 10 categorias da loja, com posição | Mostra a posição, não o número de buscas |
+| Google Search Console (API oficial) | `GSC_SERVICE_ACCOUNT` | Buscas em que o site já aparece: impressões, cliques, posição | Site novo tem pouco dado no início; atraso de 2 a 3 dias |
+| Bing Webmaster (API oficial) | `BING_WEBMASTER_KEY` | Número de buscas no Bing Brasil em 30 dias e buscas relacionadas | É o Bing, não o Google: serve para comparar pautas entre si |
+
+**Limites por coleta:**
+- no máximo 8 pautas novas por fonte;
+- uma busca já coberta por artigo publicado não vira pauta;
+- tema proibido não entra.
+
+**Buscas do Search Console entre a posição 8 e 30:** aparecem em "Artigos publicados que podem subir no Google". Nesses casos, vale reforçar o artigo que já existe, sem criar outro.

@@ -2,24 +2,26 @@
 
 Gerado por `node scripts/pautas.mjs`. **Nota** = pontos obtidos ÷ pontos dos critérios que têm dado. **Confiança** = quanto dos 100 pontos tinha dado de verdade. O Google Trends é relativo (0–100 dentro do grupo comparado), não é volume de buscas. Critérios explicados em [pautas/COMO-FUNCIONA.md](COMO-FUNCIONA.md).
 
-| Prioridade | Nota | Confiança | Palavra-chave | Assunto | Tipo | Tendência | Concorrência | Monetização |
-|---|---|---|---|---|---|---|---|---|
-| Alta | 81 | 70% | como acertar o tamanho de legging comprando online | Estilo › Leggings | informativo | sem dado | sem dado | alta |
-| Alta | 70 | 70% | legging que não fica transparente | Estilo › Leggings | indefinido | sem dado | sem dado | alta |
-| Alta (confirmar dados) | 72 | 60% | protetor solar facial com cor para academia | Cuidados › Proteção solar | indefinido | sem dado | sem dado | alta |
-| Alta (confirmar dados) | 97 | 60% | como escolher top de academia pelo tipo de impacto | Estilo › Tops | compra | sem dado | sem dado | alta |
-| Alta (confirmar dados) | 82 | 60% | depilador elétrico feminino vale a pena | Cuidados › Depilação | compra | sem dado | sem dado | média |
-| Alta (confirmar dados) | 77 | 60% | escova secadora vale a pena | Cuidados › Secadores, escovas e pranchas | compra | sem dado | sem dado | média |
-| Média | 61 | 70% | top com bojo ou sem bojo | Estilo › Tops | indefinido | sem dado | sem dado | alta |
-| Média (confirmar dados) | 57 | 60% | creatina engorda | Treino › Suplementos | indefinido | sem dado | sem dado | alta |
-| Média (confirmar dados) | 67 | 60% | camiseta com proteção uv para correr | Estilo › Camisetas e blusas | indefinido | sem dado | sem dado | alta |
-| Média (confirmar dados) | 62 | 60% | tênis para caminhada feminino | Estilo › Tênis | indefinido | sem dado | sem dado | alta |
-| Média (confirmar dados) | 62 | 60% | esmalte em gel em casa para iniciantes | Cuidados › Unhas | indefinido | sem dado | sem dado | média |
-| Média (confirmar dados) | 56 | 68% | legging feminina | Estilo › Leggings | indefinido | índice 10 | sem dado | alta |
-| Baixa | 54 | 68% | tênis de corrida | Estilo › Tênis | indefinido | índice 3 | sem dado | alta |
-| Fora das regras | 20 | 60% | termogênico feminino | sem assunto definido | indefinido | sem dado | sem dado | baixa |
-| Não publicar: já existe artigo | 57 | 60% | whey isolado ou concentrado | Treino › Suplementos | indefinido | sem dado | sem dado | média |
-| Não publicar: já existe artigo | 49 | 68% | whey | Treino › Suplementos | indefinido | índice 66 | sem dado | média |
+**Última coleta (2026-12-17):** Google Trends (em alta hoje): ok: 10 buscas em alta, 0 do nicho · Mercado Livre (mais buscados): sem chave · Google Search Console: sem chave · Bing Webmaster: sem chave
+
+| Prioridade | Nota | Confiança | Palavra-chave | Assunto | Tipo | Tendência | Volume | Concorrência | Monetização |
+|---|---|---|---|---|---|---|---|---|---|
+| Alta | 81 | 70% | como acertar o tamanho de legging comprando online | Estilo › Leggings | informativo | sem dado | sem dado | sem dado | alta |
+| Alta | 70 | 70% | legging que não fica transparente | Estilo › Leggings | indefinido | sem dado | sem dado | sem dado | alta |
+| Alta (confirmar dados) | 72 | 60% | protetor solar facial com cor para academia | Cuidados › Proteção solar | indefinido | sem dado | sem dado | sem dado | alta |
+| Alta (confirmar dados) | 97 | 60% | como escolher top de academia pelo tipo de impacto | Estilo › Tops | compra | sem dado | sem dado | sem dado | alta |
+| Alta (confirmar dados) | 82 | 60% | depilador elétrico feminino vale a pena | Cuidados › Depilação | compra | sem dado | sem dado | sem dado | média |
+| Alta (confirmar dados) | 77 | 60% | escova secadora vale a pena | Cuidados › Secadores, escovas e pranchas | compra | sem dado | sem dado | sem dado | média |
+| Média | 61 | 70% | top com bojo ou sem bojo | Estilo › Tops | indefinido | sem dado | sem dado | sem dado | alta |
+| Média (confirmar dados) | 57 | 60% | creatina engorda | Treino › Suplementos | indefinido | sem dado | sem dado | sem dado | alta |
+| Média (confirmar dados) | 67 | 60% | camiseta com proteção uv para correr | Estilo › Camisetas e blusas | indefinido | sem dado | sem dado | sem dado | alta |
+| Média (confirmar dados) | 62 | 60% | tênis para caminhada feminino | Estilo › Tênis | indefinido | sem dado | sem dado | sem dado | alta |
+| Média (confirmar dados) | 62 | 60% | esmalte em gel em casa para iniciantes | Cuidados › Unhas | indefinido | sem dado | sem dado | sem dado | média |
+| Média (confirmar dados) | 56 | 68% | legging feminina | Estilo › Leggings | indefinido | índice 10 | sem dado | sem dado | alta |
+| Baixa | 54 | 68% | tênis de corrida | Estilo › Tênis | indefinido | índice 3 | sem dado | sem dado | alta |
+| Fora das regras | 20 | 60% | termogênico feminino | sem assunto definido | indefinido | sem dado | sem dado | sem dado | baixa |
+| Não publicar: já existe artigo | 57 | 60% | whey isolado ou concentrado | Treino › Suplementos | indefinido | sem dado | sem dado | sem dado | média |
+| Não publicar: já existe artigo | 49 | 68% | whey | Treino › Suplementos | indefinido | índice 66 | sem dado | sem dado | média |
 
 ## Detalhe de cada pauta
 
@@ -29,7 +31,7 @@ Gerado por `node scripts/pautas.mjs`. **Nota** = pontos obtidos ÷ pontos dos cr
 
 Forte em: potencial de monetização, especificidade (cauda longa), intenção de busca clara, adequação ao nicho. Sem dado: interesse e crescimento, concorrência estimada.
 
-- Interesse e crescimento: — — sem dado: falta Trends ou volume
+- Interesse e crescimento: — — sem dado: falta Trends, volume ou Search Console
 - Intenção comercial: 6/15 — intenção informacional, mas com produtos da loja ligados ao tema
 - Potencial de monetização: 15/15 — 14 produto(s) da loja ligados ao tema (ex.: legging-trifil-lupo, legging-lupo-compressao, legging-gkd-cintura-alta); comissão não conferida para todos
 - Concorrência estimada: — — sem dado: 1ª página do Google ainda não analisada
@@ -48,7 +50,7 @@ Produtos da loja: legging-trifil-lupo, legging-lupo-compressao, legging-gkd-cint
 
 Forte em: potencial de monetização, especificidade (cauda longa), adequação ao nicho. Fraco em: intenção comercial, intenção de busca clara. Sem dado: interesse e crescimento, concorrência estimada.
 
-- Interesse e crescimento: — — sem dado: falta Trends ou volume
+- Interesse e crescimento: — — sem dado: falta Trends, volume ou Search Console
 - Intenção comercial: 5/15 — intenção indefinida
 - Potencial de monetização: 15/15 — 14 produto(s) da loja ligados ao tema (ex.: legging-trifil-lupo, legging-lupo-compressao, legging-gkd-cintura-alta); comissão não conferida para todos
 - Concorrência estimada: — — sem dado: 1ª página do Google ainda não analisada
@@ -67,7 +69,7 @@ Produtos da loja: legging-trifil-lupo, legging-lupo-compressao, legging-gkd-cint
 
 Complementa "Protetor solar para treinar no verão: como escolher e usar sem derreter no suor". Tema próximo de "Protetor solar para treinar no verão: como escolher e usar sem derreter no suor": precisa de ângulo diferente e link entre os dois. Forte em: potencial de monetização, especificidade (cauda longa), adequação ao nicho. Fraco em: intenção comercial, intenção de busca clara. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.
 
-- Interesse e crescimento: — — sem dado: falta Trends ou volume
+- Interesse e crescimento: — — sem dado: falta Trends, volume ou Search Console
 - Intenção comercial: 5/15 — intenção indefinida
 - Potencial de monetização: 15/15 — 12 produto(s) da loja ligados ao tema (ex.: protetor-anthelios-fps80, gel-limpeza-cerave-oleosa, kit-principia-pele-sensivel); comissão não conferida para todos
 - Concorrência estimada: — — sem dado: 1ª página do Google ainda não analisada
@@ -86,7 +88,7 @@ Produtos da loja: protetor-anthelios-fps80, gel-limpeza-cerave-oleosa, kit-princ
 
 Forte em: intenção comercial, potencial de monetização, especificidade (cauda longa), intenção de busca clara, adequação ao nicho. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.
 
-- Interesse e crescimento: — — sem dado: falta Trends ou volume
+- Interesse e crescimento: — — sem dado: falta Trends, volume ou Search Console
 - Intenção comercial: 13/15 — intenção comercial
 - Potencial de monetização: 15/15 — 15 produto(s) da loja ligados ao tema (ex.: top-puma-alta-sustentacao, conjunto-top-shorts-virginia, top-lupo-loba); comissão não conferida para todos
 - Concorrência estimada: — — sem dado: 1ª página do Google ainda não analisada
@@ -105,7 +107,7 @@ Produtos da loja: top-puma-alta-sustentacao, conjunto-top-shorts-virginia, top-l
 
 Forte em: intenção comercial, intenção de busca clara, adequação ao nicho. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.
 
-- Interesse e crescimento: — — sem dado: falta Trends ou volume
+- Interesse e crescimento: — — sem dado: falta Trends, volume ou Search Console
 - Intenção comercial: 13/15 — intenção comercial
 - Potencial de monetização: 9/15 — 2 produto(s) da loja ligados ao tema (ex.: depilador-eletrico-4-em-1, depilador-philips-satinelli); comissão não conferida para todos
 - Concorrência estimada: — — sem dado: 1ª página do Google ainda não analisada
@@ -124,7 +126,7 @@ Produtos da loja: depilador-eletrico-4-em-1, depilador-philips-satinelli
 
 Forte em: intenção comercial, intenção de busca clara, adequação ao nicho. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.
 
-- Interesse e crescimento: — — sem dado: falta Trends ou volume
+- Interesse e crescimento: — — sem dado: falta Trends, volume ou Search Console
 - Intenção comercial: 13/15 — intenção comercial
 - Potencial de monetização: 9/15 — 2 produto(s) da loja ligados ao tema (ex.: escova-secadora-britania-soft, escova-rotativa-mondial); comissão não conferida para todos
 - Concorrência estimada: — — sem dado: 1ª página do Google ainda não analisada
@@ -143,7 +145,7 @@ Produtos da loja: escova-secadora-britania-soft, escova-rotativa-mondial
 
 Forte em: potencial de monetização, adequação ao nicho. Fraco em: intenção comercial, intenção de busca clara. Sem dado: interesse e crescimento, concorrência estimada.
 
-- Interesse e crescimento: — — sem dado: falta Trends ou volume
+- Interesse e crescimento: — — sem dado: falta Trends, volume ou Search Console
 - Intenção comercial: 5/15 — intenção indefinida
 - Potencial de monetização: 15/15 — 16 produto(s) da loja ligados ao tema (ex.: top-puma-alta-sustentacao, conjunto-top-shorts-virginia, top-lupo-loba); comissão não conferida para todos
 - Concorrência estimada: — — sem dado: 1ª página do Google ainda não analisada
@@ -162,7 +164,7 @@ Produtos da loja: top-puma-alta-sustentacao, conjunto-top-shorts-virginia, top-l
 
 Complementa "Whey protein para iniciantes: como ler o rótulo e escolher o seu". Tema próximo de "Creatina: o que é, como escolher e os cuidados antes de começar": precisa de ângulo diferente e link entre os dois. Forte em: potencial de monetização, adequação ao nicho. Fraco em: intenção comercial, intenção de busca clara. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.
 
-- Interesse e crescimento: — — sem dado: falta Trends ou volume
+- Interesse e crescimento: — — sem dado: falta Trends, volume ou Search Console
 - Intenção comercial: 5/15 — intenção indefinida
 - Potencial de monetização: 12/15 — 4 produto(s) da loja ligados ao tema (ex.: creatina-growth-250g, creatina-soldiers-1kg, creatina-ftw-300g); comissão não conferida para todos
 - Concorrência estimada: — — sem dado: 1ª página do Google ainda não analisada
@@ -181,7 +183,7 @@ Produtos da loja: creatina-growth-250g, creatina-soldiers-1kg, creatina-ftw-300g
 
 Forte em: potencial de monetização, adequação ao nicho. Fraco em: intenção comercial, intenção de busca clara. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.
 
-- Interesse e crescimento: — — sem dado: falta Trends ou volume
+- Interesse e crescimento: — — sem dado: falta Trends, volume ou Search Console
 - Intenção comercial: 5/15 — intenção indefinida
 - Potencial de monetização: 15/15 — 8 produto(s) da loja ligados ao tema (ex.: camiseta-raglan-uv-voker, camiseta-termica-uv-feminina, blusa-dry-fit-uv-feminina); comissão não conferida para todos
 - Concorrência estimada: — — sem dado: 1ª página do Google ainda não analisada
@@ -200,7 +202,7 @@ Produtos da loja: camiseta-raglan-uv-voker, camiseta-termica-uv-feminina, blusa-
 
 Forte em: potencial de monetização, adequação ao nicho. Fraco em: intenção comercial, intenção de busca clara. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.
 
-- Interesse e crescimento: — — sem dado: falta Trends ou volume
+- Interesse e crescimento: — — sem dado: falta Trends, volume ou Search Console
 - Intenção comercial: 5/15 — intenção indefinida
 - Potencial de monetização: 12/15 — 7 produto(s) da loja ligados ao tema (ex.: tenis-olympikus-delta-feminino, tenis-puma-flyer-runner, tenis-kappa-park); comissão não conferida para todos
 - Concorrência estimada: — — sem dado: 1ª página do Google ainda não analisada
@@ -219,7 +221,7 @@ Produtos da loja: tenis-olympikus-delta-feminino, tenis-puma-flyer-runner, tenis
 
 Forte em: especificidade (cauda longa), adequação ao nicho. Fraco em: intenção comercial, intenção de busca clara. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.
 
-- Interesse e crescimento: — — sem dado: falta Trends ou volume
+- Interesse e crescimento: — — sem dado: falta Trends, volume ou Search Console
 - Intenção comercial: 5/15 — intenção indefinida
 - Potencial de monetização: 9/15 — 3 produto(s) da loja ligados ao tema (ex.: par-halteres-hexagonal-2kg, esmalte-gel-mr-nail, kit-10-esmaltes-gel); comissão não conferida para todos
 - Concorrência estimada: — — sem dado: 1ª página do Google ainda não analisada
@@ -276,7 +278,7 @@ Produtos da loja: tenis-olympikus-delta-feminino, tenis-puma-flyer-runner, tenis
 
 Fraco em: intenção comercial, potencial de monetização, intenção de busca clara, adequação ao nicho. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.
 
-- Interesse e crescimento: — — sem dado: falta Trends ou volume
+- Interesse e crescimento: — — sem dado: falta Trends, volume ou Search Console
 - Intenção comercial: 5/15 — intenção indefinida
 - Potencial de monetização: 0/15 — 0 produto(s) da loja ligados ao tema; comissão não conferida para todos
 - Concorrência estimada: — — sem dado: 1ª página do Google ainda não analisada
@@ -291,7 +293,7 @@ Fraco em: intenção comercial, potencial de monetização, intenção de busca 
 
 Repetiria "Whey protein para iniciantes: como ler o rótulo e escolher o seu". Forte em: adequação ao nicho. Fraco em: intenção comercial, intenção de busca clara. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.
 
-- Interesse e crescimento: — — sem dado: falta Trends ou volume
+- Interesse e crescimento: — — sem dado: falta Trends, volume ou Search Console
 - Intenção comercial: 5/15 — intenção indefinida
 - Potencial de monetização: 9/15 — 3 produto(s) da loja ligados ao tema (ex.: whey-max-titanium-morango, whey-isolado-new-millen, basic-whey-growth-chocolate); comissão não conferida para todos
 - Concorrência estimada: — — sem dado: 1ª página do Google ainda não analisada

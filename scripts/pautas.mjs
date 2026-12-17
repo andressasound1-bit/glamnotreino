@@ -52,7 +52,7 @@ function cluster(texto) {
     const pts = T.reduce((n, w) => n + (v.get(w) || 0), 0);
     if (pts > bestPts) { best = s; bestPts = pts; }
   }
-  return bestPts >= 1 ? best : null;
+  return bestPts >= 1 ? { ...best, pts: bestPts } : null;
 }
 
 function produtosLigados(texto) {
@@ -96,13 +96,17 @@ function avaliar(p) {
   {
     const t = p.trends || {}, partes = [], motivos = [];
     if (typeof t.indice === 'number') { partes.push([Math.round(Math.min(t.indice, 100) / 100 * 8), 8]); motivos.push(`índice ${t.indice}/100 no Trends, comparado com: ${(t.comparadoCom || []).join(', ') || 'não informado'} (${t.periodo || 'período não informado'})`); }
+    else if (typeof p.volume?.valor === 'number') { const v = p.volume.valor; partes.push([v >= 1000 ? 8 : v >= 200 ? 6 : v >= 50 ? 4 : v > 0 ? 2 : 1, 8]); motivos.push(`${v} buscas (${p.volume.fonte || 'fonte não informada'})`); }
+    else if (typeof p.gsc?.impressoes === 'number') { const v = p.gsc.impressoes; partes.push([v >= 1000 ? 8 : v >= 100 ? 6 : v >= 20 ? 4 : 2, 8]); motivos.push(`${v} impressões do site no Google em ${p.gsc.dias || 28} dias (é o que o site já aparece, não o volume total)`); }
     else if (p.volume?.faixa) { const f = norm(p.volume.faixa); const v = /100 ?mil|1 ?mi/.test(f) ? 8 : /10 ?mil/.test(f) ? 7 : /1 ?mil/.test(f) ? 5 : /100/.test(f) ? 3 : 1; partes.push([v, 8]); motivos.push(`volume ${p.volume.faixa} (${p.volume.fonte || 'fonte não informada'})`); }
+    if (typeof t.crescimento !== 'number' && t.emAltaHoje) { partes.push([7, 7]); motivos.push(`em alta hoje no Google Brasil (${t.emAltaHoje}${t.trafego ? ', ~' + t.trafego + ' buscas' : ''})`); }
     if (typeof t.crescimento === 'number') { const g = t.crescimento; partes.push([g >= 50 ? 7 : g >= 20 ? 5 : g >= 0 ? 3 : 0, 7]); motivos.push(`variação de ${g > 0 ? '+' : ''}${g}% no período`); }
-    c.interesse = partes.length ? { pts: partes.reduce((n, x) => n + x[0], 0), max: partes.reduce((n, x) => n + x[1], 0), motivo: motivos.join('; ') + (partes.length < 2 ? ' (falta ' + (typeof t.crescimento === 'number' ? 'nível de interesse' : 'crescimento') + ')' : '') }
-      : { pts: null, max: 15, motivo: 'sem dado: falta Trends ou volume' };
+    c.interesse = partes.length ? { pts: partes.reduce((n, x) => n + x[0], 0), max: partes.reduce((n, x) => n + x[1], 0), motivo: motivos.join('; ') + (partes.length < 2 ? ' (falta ' + (typeof t.crescimento === 'number' || t.emAltaHoje ? 'nível de interesse' : 'crescimento') + ')' : '') }
+      : { pts: null, max: 15, motivo: 'sem dado: falta Trends, volume ou Search Console' };
   }
   // Intenção comercial (15)
   c.comercial = { pts: { transacional: 15, comercial: 13, informacional: ligados.length ? 6 : 3, indefinida: 5 }[int], max: 15, motivo: `intenção ${int}${int === 'informacional' ? (ligados.length ? ', mas com produtos da loja ligados ao tema' : ', sem produto ligado') : ''}` };
+  if (p.ml && c.comercial.pts < 13) c.comercial = { pts: 13, max: 15, motivo: `está entre as mais buscadas do Mercado Livre em ${p.ml.categoria} (posição ${p.ml.posicao}): quem busca lá quer comprar` };
   // Monetização (15): quantos produtos da loja casam com o tema. A comissão só é conhecida dos suplementos.
   { const n = ligados.length; c.monetizacao = { pts: n >= 8 ? 15 : n >= 4 ? 12 : n >= 2 ? 9 : n === 1 ? 5 : 0, max: 15, motivo: `${n} produto(s) da loja ligados ao tema${n ? ' (ex.: ' + ligados.slice(0, 3).map(x => x.id).join(', ') + ')' : ''}; comissão não conferida para todos` }; }
   // Concorrência (15): só com análise da 1ª página do Google registrada em p.serp.
@@ -169,8 +173,9 @@ function avaliar(p) {
     id: p.id, keyword: kw, titulo: p.titulo || null, status: p.status || 'nova',
     categoria: cl ? cl.cat : (p.categoria || null), subcategoria: cl ? cl.slug : null,
     cluster: cl ? `${cl.catName} › ${cl.name}` : 'sem assunto definido',
-    tipo: ['transacional', 'comercial'].includes(int) ? 'compra' : int === 'informacional' ? 'informativo' : 'indefinido',
-    intencao: int, tendencia: p.trends ? (typeof p.trends.crescimento === 'number' ? `${p.trends.crescimento > 0 ? '+' : ''}${p.trends.crescimento}%` : `índice ${p.trends.indice}`) : 'sem dado',
+    tipo: ['transacional', 'comercial'].includes(int) || p.ml ? 'compra' : int === 'informacional' ? 'informativo' : 'indefinido',
+    intencao: int, tendencia: p.trends?.emAltaHoje ? 'em alta hoje' : typeof p.trends?.crescimento === 'number' ? `${p.trends.crescimento > 0 ? '+' : ''}${p.trends.crescimento}%` : typeof p.trends?.indice === 'number' ? `índice ${p.trends.indice}` : p.ml ? `ML #${p.ml.posicao}` : 'sem dado',
+    volume: typeof p.volume?.valor === 'number' ? `${p.volume.valor} (Bing)` : p.volume?.faixa || (typeof p.gsc?.impressoes === 'number' ? `${p.gsc.impressoes} impr. do site` : 'sem dado'),
     concorrencia: c.concorrencia.pts === null ? 'sem dado' : c.concorrencia.pts >= 10 ? 'baixa' : c.concorrencia.pts >= 6 ? 'média' : 'alta',
     monetizacao: c.monetizacao.pts >= 12 ? 'alta' : c.monetizacao.pts >= 5 ? 'média' : 'baixa',
     nota, confianca, prioridade, justificativa: just.join(' '),
@@ -201,6 +206,13 @@ function mapaPublicados() {
 
 const ORDEM = { 'Alta': 0, 'Alta (confirmar dados)': 1, 'Média': 2, 'Média (confirmar dados)': 3, 'Baixa': 4, 'Fora das regras': 5, 'Duplicada': 6, 'Não publicar: já existe artigo': 7 };
 
+const lerJson = n => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'data', n), 'utf8')); } catch { return null; } };
+function fontesResumo() {
+  const c = lerJson('coleta.json');
+  if (!c) return ['Fontes: ainda não houve coleta automática.', ''];
+  return [`**Última coleta (${c.data}):** ` + Object.entries(c.fontes).map(([n, f]) => `${n}: ${f.status}${f.novas ? ` (+${f.novas} pautas)` : ''}`).join(' · '), ''];
+}
+
 function relatorio(av, mapa) {
   const t = s => String(s ?? '').replace(/\|/g, '/');
   const linhas = [
@@ -208,9 +220,10 @@ function relatorio(av, mapa) {
     '',
     `Gerado por \`node scripts/pautas.mjs\`. **Nota** = pontos obtidos ÷ pontos dos critérios que têm dado. **Confiança** = quanto dos 100 pontos tinha dado de verdade. O Google Trends é relativo (0–100 dentro do grupo comparado), não é volume de buscas. Critérios explicados em [pautas/COMO-FUNCIONA.md](COMO-FUNCIONA.md).`,
     '',
-    '| Prioridade | Nota | Confiança | Palavra-chave | Assunto | Tipo | Tendência | Concorrência | Monetização |',
-    '|---|---|---|---|---|---|---|---|---|',
-    ...av.map(a => `| ${t(a.prioridade)} | ${a.nota} | ${a.confianca}% | ${t(a.keyword)} | ${t(a.cluster)} | ${a.tipo} | ${t(a.tendencia)} | ${a.concorrencia} | ${a.monetizacao} |`),
+    ...fontesResumo(),
+    '| Prioridade | Nota | Confiança | Palavra-chave | Assunto | Tipo | Tendência | Volume | Concorrência | Monetização |',
+    '|---|---|---|---|---|---|---|---|---|---|',
+    ...av.map(a => `| ${t(a.prioridade)} | ${a.nota} | ${a.confianca}% | ${t(a.keyword)} | ${t(a.cluster)} | ${a.tipo} | ${t(a.tendencia)} | ${t(a.volume)} | ${a.concorrencia} | ${a.monetizacao} |`),
     '',
     '## Detalhe de cada pauta',
   ];
@@ -220,13 +233,17 @@ function relatorio(av, mapa) {
     if (a.linksInternos.length) linhas.push('', 'Links internos: ' + a.linksInternos.map(l => `[${t(l.titulo)}](${l.url})`).join(' · '));
     if (a.produtosSugeridos.length) linhas.push('', 'Produtos da loja: ' + a.produtosSugeridos.join(', '));
   }
+  const gsc = lerJson('search-console.json');
+  if (gsc?.melhorar?.length) { linhas.push('', '## Artigos publicados que podem subir no Google', '', 'Buscas em que o site já aparece entre a posição 8 e 30: vale reforçar o artigo, sem criar outro.', '', '| Busca | Página | Impressões | Posição média |', '|---|---|---|---|'); for (const r of gsc.melhorar) linhas.push(`| ${t(r.busca)} | ${t(r.pagina)} | ${r.impressoes} | ${r.posicao} |`); }
   linhas.push('', '## Links entre os artigos publicados', '');
   for (const m of mapa) linhas.push(`- **${m.titulo}** → ${m.deveLigarPara.length ? m.deveLigarPara.map(x => `${x.titulo} ${x.jaTemLink ? '(já tem link)' : '(**falta link**)'}`).join('; ') : 'nenhum artigo relacionado ainda'}`);
   return linhas.join('\n') + '\n';
 }
 
 // ---------- comandos ----------
-const [cmd, ...args] = process.argv.slice(2);
+export { norm, tWords, similar, igual, cluster, PROIBIDO, lerPautas, salvarPautas, hoje, posts };
+const principal = process.argv[1] && path.resolve(process.argv[1]) === path.resolve(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1'));
+const [cmd, ...args] = principal ? process.argv.slice(2) : ['--lib'];
 if (cmd === 'adicionar') {
   const kw = args.find(a => !a.startsWith('--'));
   if (!kw) { console.error('Uso: node scripts/pautas.mjs adicionar "palavra-chave" [--fonte "..."] [--angulo "..."]'); process.exit(1); }
@@ -237,7 +254,7 @@ if (cmd === 'adicionar') {
   all.push({ id, keyword: kw, fonte: [opt('fonte') || 'ideia editorial (sem dado de busca)'], coletadoEm: hoje(), trends: null, volume: null, serp: null, angulo: opt('angulo') || '', status: 'nova' });
   salvarPautas(all);
   console.log(`Pauta adicionada: ${kw}`);
-} else {
+} else if (cmd !== '--lib') {
   const av = marcaDuplicadas(lerPautas().filter(p => p.status !== 'rejeitada').map(avaliar))
     .sort((a, b) => (ORDEM[a.prioridade] ?? 9) - (ORDEM[b.prioridade] ?? 9) || (b.complementa.length > 0) - (a.complementa.length > 0) || b.nota - a.nota);
   const mapa = mapaPublicados();
