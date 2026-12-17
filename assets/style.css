@@ -236,7 +236,8 @@ tr:last-child td { border-bottom: 0; }
 .filters a { display: inline-flex; align-items: center; gap: 7px; font: 700 14.5px var(--sans); padding: 9px 18px; border-radius: 999px; border: 1.5px solid var(--line); background: #fff; color: var(--text); text-decoration: none; }
 .filters a:hover { border-color: var(--c, var(--brand)); color: var(--c, var(--brand)); }
 .filters a.is-on { background: var(--ink); border-color: var(--ink); color: #fff; }
-.sub-nav { display: flex; gap: 8px; overflow-x: auto; padding: 2px 0 10px; margin: 0 0 18px; scrollbar-width: thin; }
+.sub-nav { display: flex; flex-wrap: wrap; gap: 8px; padding: 2px 0 10px; margin: 0 0 18px; }
+@media (max-width: 760px) { .sub-nav { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: thin; } }
 .sub-nav a { flex: 0 0 auto; font: 700 13.5px var(--sans); padding: 7px 14px; border-radius: 999px; text-decoration: none; color: var(--c, var(--brand)); background: color-mix(in srgb, var(--c, var(--brand)) 10%, #fff); border: 1px solid color-mix(in srgb, var(--c, var(--brand)) 25%, #fff); }
 .sub-nav a:hover { background: var(--c, var(--brand)); color: #fff; }
 .sub-nav small { font-weight: 600; opacity: .7; margin-left: 2px; }

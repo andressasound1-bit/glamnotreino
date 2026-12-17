@@ -489,7 +489,7 @@
     "oldPrice": 69,
     "priceDate": "2026-12-17",
     "active": true,
-    "sub": "shorts-e-conjuntos"
+    "sub": "conjuntos"
   },
   {
     "id": "kit-4-blusas-dry-fit",
@@ -511,7 +511,7 @@
     "oldPrice": 239.66,
     "priceDate": "2026-12-17",
     "active": true,
-    "sub": "shorts-e-conjuntos"
+    "sub": "camisetas-e-blusas"
   },
   {
     "id": "conjunto-bermuda-blackout",
@@ -533,7 +533,7 @@
     "oldPrice": 97.25,
     "priceDate": "2026-12-17",
     "active": true,
-    "sub": "shorts-e-conjuntos"
+    "sub": "conjuntos"
   },
   {
     "id": "tenis-olympikus-delta-feminino",
@@ -1094,7 +1094,7 @@
     "oldPrice": 74.99,
     "priceDate": "2026-12-17",
     "active": true,
-    "sub": "bolsas-e-meias"
+    "sub": "bolsas"
   },
   {
     "id": "gocase-bolsa-moove",
@@ -1117,7 +1117,7 @@
     "featured": true,
     "priceDate": "2026-12-17",
     "active": true,
-    "sub": "bolsas-e-meias"
+    "sub": "bolsas"
   },
   {
     "id": "mochila-saco-impermeavel",
@@ -1138,7 +1138,7 @@
     "oldPrice": 67.9,
     "priceDate": "2026-12-17",
     "active": true,
-    "sub": "bolsas-e-meias"
+    "sub": "bolsas"
   },
   {
     "id": "short-gkd-zero-transparencia",
@@ -1159,7 +1159,7 @@
     "oldPrice": 39.9,
     "priceDate": "2026-12-17",
     "active": true,
-    "sub": "shorts-e-conjuntos"
+    "sub": "conjuntos"
   },
   {
     "id": "short-saia-cintura-alta",
@@ -1180,7 +1180,7 @@
     "oldPrice": 79.99,
     "priceDate": "2026-12-17",
     "active": true,
-    "sub": "shorts-e-conjuntos"
+    "sub": "conjuntos"
   },
   {
     "id": "meias-corrida-lupo",
@@ -1201,7 +1201,7 @@
     "oldPrice": 57.49,
     "priceDate": "2026-12-17",
     "active": true,
-    "sub": "bolsas-e-meias"
+    "sub": "meias"
   },
   {
     "id": "meia-compressao-corrida",
@@ -1223,7 +1223,7 @@
     "oldPrice": 39.98,
     "priceDate": "2026-12-17",
     "active": true,
-    "sub": "bolsas-e-meias"
+    "sub": "meias"
   },
   {
     "id": "kit-2-leggings-com-bolsos",
@@ -1436,5 +1436,1785 @@
     "priceDate": "2026-12-17",
     "active": true,
     "sub": "perfumes"
+  },
+  {
+    "id": "kit-3-leggings-cos-alto",
+    "name": "Kit 3 Leggings Grossas Cós Alto",
+    "url": "https://meli.la/1DHB8u6",
+    "category": "estilo",
+    "sub": "leggings",
+    "tags": [
+      "legging",
+      "kit",
+      "feminino"
+    ],
+    "highlights": [
+      "Kit com 3 calças",
+      "Tecido grosso",
+      "Cós alto"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_883331-MLB83550069065_042025-AB.webp",
+    "price": 59.99,
+    "oldPrice": 69.99,
+    "featured": true,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "legging-zero-transparencia-cintura-alta",
+    "name": "Legging Zero Transparência Cintura Alta",
+    "url": "https://meli.la/2H5PP1m",
+    "category": "estilo",
+    "sub": "leggings",
+    "tags": [
+      "legging",
+      "feminino"
+    ],
+    "highlights": [
+      "Zero transparência",
+      "Cintura alta",
+      "Para academia"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_939486-MLB90652136179_082025-AB.webp",
+    "price": 34.9,
+    "oldPrice": 49.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "legging-lupo-texturizada-sem-costura",
+    "name": "Legging Lupo Poliamida Texturizada Sem Costura",
+    "url": "https://meli.la/347hkcc",
+    "category": "estilo",
+    "sub": "leggings",
+    "tags": [
+      "legging",
+      "lupo",
+      "feminino"
+    ],
+    "highlights": [
+      "Lupo original",
+      "Poliamida texturizada",
+      "Sem costura"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_785886-MLB112801450448_072026-AB.webp",
+    "price": 128.94,
+    "oldPrice": 415.39,
+    "featured": true,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "legging-canelada-sem-costura",
+    "name": "Legging Canelada Sem Costura",
+    "url": "https://meli.la/1RJHVhR",
+    "category": "estilo",
+    "sub": "leggings",
+    "tags": [
+      "legging",
+      "canelada",
+      "feminino"
+    ],
+    "highlights": [
+      "Tecido canelado",
+      "Sem costura",
+      "Modelo feminino"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_824474-MLB115546952038_082026-AB.webp",
+    "price": 59,
+    "oldPrice": 89.99,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "legging-gkd-cos-alto",
+    "name": "Legging GKD Cós Alto",
+    "url": "https://meli.la/2QNU1ZQ",
+    "category": "estilo",
+    "sub": "leggings",
+    "tags": [
+      "legging",
+      "cintura alta",
+      "feminino"
+    ],
+    "highlights": [
+      "Cós alto",
+      "Cintura alta",
+      "GKD"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_929845-MLB121851503897_112026-AB.webp",
+    "price": 39.99,
+    "oldPrice": 59.98,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "legging-selene-com-bolso",
+    "name": "Legging Selene com Bolso",
+    "url": "https://meli.la/1v9gfHc",
+    "category": "estilo",
+    "sub": "leggings",
+    "tags": [
+      "legging",
+      "bolso",
+      "corrida"
+    ],
+    "highlights": [
+      "Com bolso",
+      "Zero transparência",
+      "Para academia e corrida"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_892011-MLB122198656033_112026-AB.webp",
+    "price": 78.99,
+    "oldPrice": 180.61,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "legging-capri-modeladora-bruvi",
+    "name": "Legging Capri Modeladora Bruvi",
+    "url": "https://meli.la/1XeyXhv",
+    "category": "estilo",
+    "sub": "leggings",
+    "tags": [
+      "legging",
+      "capri",
+      "modeladora"
+    ],
+    "highlights": [
+      "Modelo capri",
+      "Segunda pele",
+      "Microfibra"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_768237-MLB90717328215_082025-AB.webp",
+    "price": 49.51,
+    "oldPrice": 58.25,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "legging-plus-size-suplex",
+    "name": "Legging Plus Size em Suplex",
+    "url": "https://meli.la/1wPhUtA",
+    "category": "estilo",
+    "sub": "leggings",
+    "tags": [
+      "legging",
+      "plus size"
+    ],
+    "highlights": [
+      "Plus size",
+      "Suplex",
+      "Costura reforçada"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_726021-MLB98299280694_112025-AB.webp",
+    "price": 28.99,
+    "oldPrice": 42.99,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "kit-4-tops-bojo-sem-costura",
+    "name": "Kit 4 Tops com Bojo Sem Costura",
+    "url": "https://meli.la/19CU6PB",
+    "category": "estilo",
+    "sub": "tops",
+    "tags": [
+      "top",
+      "kit"
+    ],
+    "highlights": [
+      "Kit com 4 tops",
+      "Com bojo",
+      "Sem costura, em poliamida"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_753979-MLB118024141683_092026-AB.webp",
+    "price": 52.1,
+    "oldPrice": 78.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "kit-2-tops-puma-algodao",
+    "name": "Kit 2 Tops Puma em Algodão",
+    "url": "https://meli.la/2y2oNkt",
+    "category": "estilo",
+    "sub": "tops",
+    "tags": [
+      "top",
+      "puma"
+    ],
+    "highlights": [
+      "Kit com 2 tops",
+      "Puma",
+      "Algodão"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_908189-MLB81180363836_122024-AB.webp",
+    "price": 77.99,
+    "oldPrice": 163.3,
+    "featured": true,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "kit-2-tops-lupo-loba",
+    "name": "Kit 2 Tops Lupo Loba",
+    "url": "https://meli.la/32XNtEh",
+    "category": "estilo",
+    "sub": "tops",
+    "tags": [
+      "top",
+      "lupo"
+    ],
+    "highlights": [
+      "Kit com 2 tops",
+      "Ótima sustentação (segundo a marca)",
+      "Lupo"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_931853-MLB120433488191_102026-AB.webp",
+    "price": 77.86,
+    "oldPrice": 156.7,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "kit-2-tops-alcinha-fina",
+    "name": "Kit 2 Tops Alcinha Fina com Bojo",
+    "url": "https://meli.la/1EgtwX3",
+    "category": "estilo",
+    "sub": "tops",
+    "tags": [
+      "top",
+      "alcinha"
+    ],
+    "highlights": [
+      "Kit com 2 tops",
+      "Alcinha fina",
+      "Com bojo, em suplex"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_759544-MLB104791093599_012026-AB.webp",
+    "price": 33.8,
+    "oldPrice": 38.5,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "kit-3-tops-canelados",
+    "name": "Kit 3 Tops Canelados Alça Regulável",
+    "url": "https://meli.la/1wf7jvv",
+    "category": "estilo",
+    "sub": "tops",
+    "tags": [
+      "top",
+      "canelado"
+    ],
+    "highlights": [
+      "Kit com 3 tops",
+      "Alça regulável",
+      "Bojo removível"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_616529-MLB110942827398_052026-AB.webp",
+    "price": 42.8,
+    "oldPrice": 59.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "kit-3-tops-plus-size",
+    "name": "Kit 3 Tops Plus Size Nadador",
+    "url": "https://meli.la/2SnWmbv",
+    "category": "estilo",
+    "sub": "tops",
+    "tags": [
+      "top",
+      "plus size"
+    ],
+    "highlights": [
+      "Kit com 3 tops",
+      "Plus size, do G1 ao G5",
+      "Modelo cropped nadador"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_747345-MLB120141047368_112026-AB.webp",
+    "price": 47.49,
+    "oldPrice": 110,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "conjunto-short-top-alcinha",
+    "name": "Conjunto Short e Top Alcinha",
+    "url": "https://meli.la/14x7v3t",
+    "category": "estilo",
+    "sub": "conjuntos",
+    "tags": [
+      "conjunto",
+      "feminino"
+    ],
+    "highlights": [
+      "Short + top",
+      "Top de alcinha",
+      "Para academia"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_782792-MLB118222469140_102026-AB.webp",
+    "price": 65.43,
+    "oldPrice": 96.6,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "conjunto-canelado-top-bojo",
+    "name": "Conjunto Fitness Canelado com Bojo",
+    "url": "https://meli.la/1Lx7ub7",
+    "category": "estilo",
+    "sub": "conjuntos",
+    "tags": [
+      "conjunto",
+      "canelado"
+    ],
+    "highlights": [
+      "Tecido canelado",
+      "Sem transparência",
+      "Top com bojo"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_623165-MLB117572382779_092026-AB.webp",
+    "price": 99.99,
+    "oldPrice": 209.9,
+    "featured": true,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "conjunto-bicolor-suplex",
+    "name": "Conjunto Fitness Bicolor em Suplex",
+    "url": "https://meli.la/25vYJma",
+    "category": "estilo",
+    "sub": "conjuntos",
+    "tags": [
+      "conjunto",
+      "suplex"
+    ],
+    "highlights": [
+      "Bicolor",
+      "Suplex",
+      "Modelo feminino"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_937356-MLB105238435700_012026-AB.webp",
+    "price": 66.25,
+    "oldPrice": 149.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "conjunto-compact-top-short",
+    "name": "Conjunto Compact Top e Short",
+    "url": "https://meli.la/1aL7d9P",
+    "category": "estilo",
+    "sub": "conjuntos",
+    "tags": [
+      "conjunto",
+      "feminino"
+    ],
+    "highlights": [
+      "Top + short",
+      "Tecido compact",
+      "Para academia"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_699252-MLB104697307394_012026-AB.webp",
+    "price": 74,
+    "oldPrice": 149.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "conjunto-legging-cropped-blackout",
+    "name": "Conjunto Legging e Cropped Blackout",
+    "url": "https://meli.la/2EH6LL3",
+    "category": "estilo",
+    "sub": "conjuntos",
+    "tags": [
+      "conjunto",
+      "legging",
+      "cropped"
+    ],
+    "highlights": [
+      "Legging + cropped",
+      "Suplex blackout",
+      "Zero transparência"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_684787-MLB119251729134_112026-AB.webp",
+    "price": 69.46,
+    "oldPrice": 133.75,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "conjunto-top-short-treino",
+    "name": "Conjunto Top e Short para Treino",
+    "url": "https://meli.la/2hRbsXi",
+    "category": "estilo",
+    "sub": "conjuntos",
+    "tags": [
+      "conjunto",
+      "feminino"
+    ],
+    "highlights": [
+      "Top + short",
+      "Modelo feminino",
+      "Para treino"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_825610-MLB89580016885_082025-AB.webp",
+    "price": 76.9,
+    "oldPrice": 115.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "camiseta-raglan-uv-voker",
+    "name": "Camiseta Raglan Dry Fit com Proteção UV Voker",
+    "url": "https://meli.la/13eRpWU",
+    "category": "estilo",
+    "sub": "camisetas-e-blusas",
+    "tags": [
+      "camiseta",
+      "proteção uv"
+    ],
+    "highlights": [
+      "Proteção UV",
+      "Dry fit térmica",
+      "Modelo raglan"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_981723-MLB93844749907_092025-AB.webp",
+    "price": 38.9,
+    "oldPrice": 52.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "kit-3-regatas-femininas-dry",
+    "name": "Kit 3 Regatas Femininas Dry",
+    "url": "https://meli.la/1neny1G",
+    "category": "estilo",
+    "sub": "camisetas-e-blusas",
+    "tags": [
+      "regata",
+      "kit",
+      "feminino"
+    ],
+    "highlights": [
+      "Kit com 3 regatas",
+      "Dry fit",
+      "Para academia"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_600075-MLB101184733520_122025-AB.webp",
+    "price": 38.9,
+    "oldPrice": 78.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "camiseta-termica-uv-feminina",
+    "name": "Camiseta Feminina Térmica com Proteção UV",
+    "url": "https://meli.la/1LB5EkS",
+    "category": "estilo",
+    "sub": "camisetas-e-blusas",
+    "tags": [
+      "camiseta",
+      "proteção uv",
+      "feminino"
+    ],
+    "highlights": [
+      "Proteção solar UV",
+      "Segunda pele",
+      "Térmica"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_779906-MLB96081460773_102025-AB.webp",
+    "price": 26.99,
+    "oldPrice": 49.9,
+    "featured": true,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "blusa-dry-fit-uv-feminina",
+    "name": "Blusa Feminina Dry Fit com Proteção UV",
+    "url": "https://meli.la/2GVVf2r",
+    "category": "estilo",
+    "sub": "camisetas-e-blusas",
+    "tags": [
+      "blusa",
+      "proteção uv",
+      "feminino"
+    ],
+    "highlights": [
+      "Dry fit",
+      "Proteção UV",
+      "Para academia"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_700901-MLB112906290584_072026-AB.webp",
+    "price": 39.88,
+    "oldPrice": 89.99,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "blusa-tule-fitness",
+    "name": "Blusa de Tule Fitness",
+    "url": "https://meli.la/1dvLTGH",
+    "category": "estilo",
+    "sub": "camisetas-e-blusas",
+    "tags": [
+      "blusa",
+      "tule"
+    ],
+    "highlights": [
+      "Tule transparente",
+      "Para sobrepor ao top",
+      "Modelo fitness"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_783884-MLA115479662568_082026-AB.webp",
+    "price": 17.49,
+    "oldPrice": 29.99,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "jaqueta-esportiva-capuz",
+    "name": "Jaqueta Esportiva Dry Fit com Capuz",
+    "url": "https://meli.la/2v77M9d",
+    "category": "estilo",
+    "sub": "jaquetas",
+    "tags": [
+      "jaqueta"
+    ],
+    "highlights": [
+      "Com capuz",
+      "Dry fit",
+      "Para academia"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_631229-MLB106613314319_022026-AB.webp",
+    "price": 34.5,
+    "oldPrice": 36.4,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "jaqueta-dry-feminina-bolso",
+    "name": "Jaqueta Dry Feminina com Bolso e Capuz",
+    "url": "https://meli.la/18X7QkK",
+    "category": "estilo",
+    "sub": "jaquetas",
+    "tags": [
+      "jaqueta",
+      "feminino"
+    ],
+    "highlights": [
+      "Leve",
+      "Com bolso e capuz",
+      "Modelo feminino"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_800933-MLB110124364655_042026-AB.webp",
+    "price": 34.9,
+    "oldPrice": 44.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "jaqueta-ziper-uv",
+    "name": "Jaqueta Feminina com Zíper e Proteção UV",
+    "url": "https://meli.la/2ZUfbvy",
+    "category": "estilo",
+    "sub": "jaquetas",
+    "tags": [
+      "jaqueta",
+      "proteção uv",
+      "corrida"
+    ],
+    "highlights": [
+      "Proteção UV",
+      "Com zíper",
+      "Para academia e corrida"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_655855-MLB86832552772_072025-AB.webp",
+    "price": 32.1,
+    "oldPrice": 66,
+    "featured": true,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "jaqueta-corta-vento-impermeavel",
+    "name": "Jaqueta Corta-Vento Impermeável Feminina",
+    "url": "https://meli.la/2FE3mDo",
+    "category": "estilo",
+    "sub": "jaquetas",
+    "tags": [
+      "jaqueta",
+      "corta-vento"
+    ],
+    "highlights": [
+      "Impermeável",
+      "Com capuz e bolso",
+      "Para treino ao ar livre"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_717939-MLB117667307781_092026-AB.webp",
+    "price": 54.32,
+    "oldPrice": 67.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "tenis-kappa-pulse-rx",
+    "name": "Tênis Kappa Pulse Rx Unissex",
+    "url": "https://meli.la/1Hsuf2o",
+    "category": "estilo",
+    "sub": "tenis",
+    "tags": [
+      "tênis",
+      "corrida"
+    ],
+    "highlights": [
+      "Unissex",
+      "Para corrida",
+      "Kappa"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_698189-MLB117166353073_092026-AB.webp",
+    "price": 119.99,
+    "oldPrice": 289.99,
+    "featured": true,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "tenis-kappa-run-200",
+    "name": "Tênis Kappa Run 200",
+    "url": "https://meli.la/2heWMy5",
+    "category": "estilo",
+    "sub": "tenis",
+    "tags": [
+      "tênis",
+      "caminhada"
+    ],
+    "highlights": [
+      "Kappa original",
+      "Para caminhada e academia",
+      "Modelo unissex"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_723918-MLB85408173696_062025-AB.webp",
+    "price": 96.7,
+    "oldPrice": 169.99,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "tenis-sandrini-aero-spark",
+    "name": "Tênis Sandrini Aero Spark",
+    "url": "https://meli.la/1u98W2b",
+    "category": "estilo",
+    "sub": "tenis",
+    "tags": [
+      "tênis",
+      "corrida"
+    ],
+    "highlights": [
+      "Leve",
+      "Para corrida, academia e caminhada",
+      "Sandrini"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_867286-MLB109373136106_042026-AB.webp",
+    "price": 149.99,
+    "oldPrice": 271.56,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "tenis-kappa-pulse",
+    "name": "Tênis Kappa Pulse Unissex",
+    "url": "https://meli.la/2a2j5DY",
+    "category": "estilo",
+    "sub": "tenis",
+    "tags": [
+      "tênis",
+      "academia"
+    ],
+    "highlights": [
+      "Unissex",
+      "Para academia e caminhada",
+      "Kappa"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_932856-MLB113427111477_062026-AB.webp",
+    "price": 108.6,
+    "oldPrice": 229.99,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "havaianas-slim-feminina",
+    "name": "Chinelo Havaianas Slim Feminino",
+    "url": "https://meli.la/1PHrrY4",
+    "category": "estilo",
+    "sub": "chinelos",
+    "tags": [
+      "chinelo",
+      "havaianas"
+    ],
+    "highlights": [
+      "Modelo slim",
+      "Feminino",
+      "Havaianas"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_671885-MLA81672743644_012025-AB.webp",
+    "price": 41.98,
+    "oldPrice": 49.98,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "havaianas-brasil-light",
+    "name": "Chinelo Havaianas Brasil Light",
+    "url": "https://meli.la/1ZKE1xr",
+    "category": "estilo",
+    "sub": "chinelos",
+    "tags": [
+      "chinelo",
+      "havaianas"
+    ],
+    "highlights": [
+      "Havaianas original",
+      "Modelo Brasil Light",
+      "Várias cores"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_876107-MLB80631871223_112024-AB.webp",
+    "price": 48.99,
+    "oldPrice": 78.99,
+    "featured": true,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "havaianas-top-branca",
+    "name": "Chinelo Havaianas Top Branco",
+    "url": "https://meli.la/1DBWvSu",
+    "category": "estilo",
+    "sub": "chinelos",
+    "tags": [
+      "chinelo",
+      "havaianas"
+    ],
+    "highlights": [
+      "Havaianas original",
+      "Modelo Top",
+      "Cor branca"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_988567-MLB72406048595_102023-AB.webp",
+    "price": 33.89,
+    "oldPrice": 64.99,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "viseira-4f-esportiva",
+    "name": "Viseira Feminina Esportiva 4F",
+    "url": "https://meli.la/2ZzNb7g",
+    "category": "estilo",
+    "sub": "bones-e-viseiras",
+    "tags": [
+      "viseira",
+      "proteção solar"
+    ],
+    "highlights": [
+      "Ajustável",
+      "Para sol e praia",
+      "Modelo feminino"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_817154-MLA95837317007_102025-AB.webp",
+    "price": 21.9,
+    "oldPrice": 27.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "bone-dry-fit-uv",
+    "name": "Boné Esportivo Dry Fit com Proteção UV",
+    "url": "https://meli.la/2N1VqDX",
+    "category": "estilo",
+    "sub": "bones-e-viseiras",
+    "tags": [
+      "boné",
+      "corrida"
+    ],
+    "highlights": [
+      "Dry fit",
+      "Proteção solar UV",
+      "Para academia e corrida"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_755305-MLB97102914141_112025-AB.webp",
+    "price": 39.75,
+    "oldPrice": 53,
+    "featured": true,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "viseira-chapeu-uv-lemon-shark",
+    "name": "Viseira Chapéu com Proteção UV Lemon Shark",
+    "url": "https://meli.la/2xzmVqf",
+    "category": "estilo",
+    "sub": "bones-e-viseiras",
+    "tags": [
+      "viseira",
+      "praia"
+    ],
+    "highlights": [
+      "Proteção solar UV",
+      "Para praia e piscina",
+      "Cor bege"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_975657-MLA119725777307_102026-AB.webp",
+    "price": 19.99,
+    "oldPrice": 25.99,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "bolsa-sport-premium",
+    "name": "Bolsa Sport Premium",
+    "url": "https://meli.la/1296Ezp",
+    "category": "estilo",
+    "sub": "bolsas",
+    "tags": [
+      "bolsa",
+      "academia"
+    ],
+    "highlights": [
+      "4 cores",
+      "Para academia, treino e viagem",
+      "Bolsa esportiva"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_839796-MLB71503266501_092023-AB.webp",
+    "price": 42.65,
+    "oldPrice": 59.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "meia-puma-compressao-3-4",
+    "name": "Meia 3/4 Puma de Alta Compressão",
+    "url": "https://meli.la/1A1vWzU",
+    "category": "estilo",
+    "sub": "meias",
+    "tags": [
+      "meia",
+      "compressão"
+    ],
+    "highlights": [
+      "Alta compressão",
+      "Cano longo",
+      "Puma original"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_875009-MLB115436398592_082026-AB.webp",
+    "price": 29.47,
+    "oldPrice": 78.99,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "kit-3-meias-esportivas-poliamida",
+    "name": "Kit 3 Pares de Meias Esportivas",
+    "url": "https://meli.la/2MP6FAN",
+    "category": "estilo",
+    "sub": "meias",
+    "tags": [
+      "meia",
+      "kit"
+    ],
+    "highlights": [
+      "3 pares",
+      "Poliamida",
+      "Para corrida, bike e academia"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_717314-MLB123556390015_122026-AB.webp",
+    "price": 29.99,
+    "oldPrice": 69.99,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "protetor-loreal-cor-fps70",
+    "name": "Protetor Solar Facial com Cor L'Oréal FPS 70",
+    "url": "https://meli.la/2im3iCg",
+    "category": "cuidados",
+    "sub": "protecao-solar",
+    "tags": [
+      "protetor solar",
+      "com cor"
+    ],
+    "highlights": [
+      "FPS 70",
+      "Com cor, alta cobertura",
+      "Efeito make"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_785129-MLA99450932534_112025-AB.webp",
+    "price": 46.52,
+    "oldPrice": 70.76,
+    "featured": true,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "kit-principia-ps01-fps60",
+    "name": "Kit Protetor Solar Facial Principia PS-01 FPS 60",
+    "url": "https://meli.la/1fQjrov",
+    "category": "cuidados",
+    "sub": "protecao-solar",
+    "tags": [
+      "protetor solar",
+      "principia"
+    ],
+    "highlights": [
+      "FPS 60",
+      "Kit Principia",
+      "Protetor facial"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_690342-MLA120266304738_112026-AB.webp",
+    "price": 80.99,
+    "oldPrice": 98,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "eucerin-protetor-antimanchas-fps70",
+    "name": "Protetor Facial Eucerin Antimanchas FPS 70 Cor Média",
+    "url": "https://meli.la/2px1kHH",
+    "category": "cuidados",
+    "sub": "protecao-solar",
+    "tags": [
+      "protetor solar",
+      "antimanchas"
+    ],
+    "highlights": [
+      "FPS 70",
+      "Antimanchas, cor média",
+      "50 ml"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_823309-MLA105573152087_012026-AB.webp",
+    "price": 69.03,
+    "oldPrice": 129.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "cetaphil-creme-corporal",
+    "name": "Creme Hidratante Corporal Cetaphil 453g",
+    "url": "https://meli.la/1bRdZQ7",
+    "category": "cuidados",
+    "sub": "pele",
+    "tags": [
+      "hidratante",
+      "corpo"
+    ],
+    "highlights": [
+      "Para pele seca e sensível",
+      "Hidratação 48h (segundo a marca)",
+      "453 g"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_614856-MLA120686087680_112026-AB.webp",
+    "price": 67.04,
+    "oldPrice": 134.9,
+    "featured": true,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "kit-kokeshi-3-passos",
+    "name": "Kit Facial Kokeshi 3 Passos",
+    "url": "https://meli.la/1p726Ra",
+    "category": "cuidados",
+    "sub": "pele",
+    "tags": [
+      "skincare",
+      "kit"
+    ],
+    "highlights": [
+      "Kit completo de 3 passos",
+      "Olhos de Gueixa, Pele de Porcelana e Gota de Colágeno",
+      "Skincare facial"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_980292-MLA115592849216_092026-AB.webp",
+    "price": 65.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "eucerin-dual-serum",
+    "name": "Sérum Facial Eucerin Dual Antimanchas",
+    "url": "https://meli.la/11Ha4wY",
+    "category": "cuidados",
+    "sub": "pele",
+    "tags": [
+      "sérum",
+      "antimanchas"
+    ],
+    "highlights": [
+      "Antimanchas e anti-idade",
+      "Com Thiamidol",
+      "30 ml"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_771909-MLA103879690815_012026-AB.webp",
+    "price": 213.75,
+    "oldPrice": 225,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "epidrat-calm-b5",
+    "name": "Hidratante Facial Epidrat Calm B5",
+    "url": "https://meli.la/2g4UfcQ",
+    "category": "cuidados",
+    "sub": "pele",
+    "tags": [
+      "hidratante",
+      "pele sensível"
+    ],
+    "highlights": [
+      "Para pele sensível",
+      "Hidratante facial",
+      "50 ml"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_670612-MLB74162425659_012024-AB.webp",
+    "price": 71.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "kit-principia-hidratacao-protecao",
+    "name": "Kit Principia Hidratação e Proteção FPS 40",
+    "url": "https://meli.la/1zLE7qu",
+    "category": "cuidados",
+    "sub": "pele",
+    "tags": [
+      "skincare",
+      "kit"
+    ],
+    "highlights": [
+      "Hidratante + protetor FPS 40",
+      "Para todo tipo de pele",
+      "Uso dia e noite"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_694892-MLA91869923337_092025-AB.webp",
+    "price": 68.89,
+    "oldPrice": 83,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "refil-cerave-hidratante",
+    "name": "Refil Loção Hidratante CeraVe 237ml",
+    "url": "https://meli.la/27rSdqP",
+    "category": "cuidados",
+    "sub": "pele",
+    "tags": [
+      "hidratante",
+      "corpo"
+    ],
+    "highlights": [
+      "Refil",
+      "3 ceramidas",
+      "237 ml"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_840775-MLA120003995227_102026-AB.webp",
+    "price": 51.95,
+    "oldPrice": 74.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "nivea-labial-amora-shine",
+    "name": "Hidratante Labial Nivea Amora Shine",
+    "url": "https://meli.la/11vweFU",
+    "category": "cuidados",
+    "sub": "pele",
+    "tags": [
+      "lábios",
+      "hidratante"
+    ],
+    "highlights": [
+      "Hidrata por 24h (segundo a marca)",
+      "Brilho delicado",
+      "4,8 g"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_828977-MLA119817568197_102026-AB.webp",
+    "price": 21,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "nivea-hidratante-beleza-radiante",
+    "name": "Hidratante Corporal Nivea Beleza Radiante 400ml",
+    "url": "https://meli.la/2BfWVm1",
+    "category": "cuidados",
+    "sub": "pele",
+    "tags": [
+      "hidratante",
+      "corpo"
+    ],
+    "highlights": [
+      "Cuidado intenso",
+      "Hidratação de 48h (segundo a marca)",
+      "400 ml"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_959443-MLA93494140268_102025-AB.webp",
+    "price": 29.99,
+    "oldPrice": 49.99,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "dove-oleo-de-banho",
+    "name": "Sabonete Líquido Dove Óleo de Banho 240ml",
+    "url": "https://meli.la/2kTHF7G",
+    "category": "cuidados",
+    "sub": "pele",
+    "tags": [
+      "banho",
+      "sabonete"
+    ],
+    "highlights": [
+      "Óleo de banho",
+      "Glicerinado",
+      "240 ml"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_988069-MLA119662065580_112026-AB.webp",
+    "price": 30.79,
+    "oldPrice": 41.75,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "mascara-kerastase-resistance",
+    "name": "Máscara de Reconstrução Kérastase Résistance",
+    "url": "https://meli.la/1p5f6Va",
+    "category": "cuidados",
+    "sub": "cabelo",
+    "tags": [
+      "cabelo",
+      "máscara"
+    ],
+    "highlights": [
+      "Reconstrução profunda",
+      "Para cabelos danificados",
+      "Kérastase"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_753132-MLA99450295832_112025-AB.webp",
+    "price": 239.9,
+    "oldPrice": 399.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "oleo-wella-oil-reflections-30ml",
+    "name": "Óleo Capilar Wella Oil Reflections 30ml",
+    "url": "https://meli.la/1MtXrXz",
+    "category": "cuidados",
+    "sub": "cabelo",
+    "tags": [
+      "cabelo",
+      "óleo"
+    ],
+    "highlights": [
+      "Óleo capilar",
+      "30 ml",
+      "Wella"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_690433-MLA116380162305_082026-AB.webp",
+    "price": 30.81,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "shampoo-dercos-energy",
+    "name": "Shampoo Dercos Energy+ Vichy 400g",
+    "url": "https://meli.la/26kKgD5",
+    "category": "cuidados",
+    "sub": "cabelo",
+    "tags": [
+      "cabelo",
+      "shampoo"
+    ],
+    "highlights": [
+      "Com Aminexil",
+      "Shampoo antiqueda (segundo a marca)",
+      "400 g"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_681583-MLA117488015255_092026-AB.webp",
+    "price": 121.32,
+    "oldPrice": 186.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "oleo-pantene-queratina",
+    "name": "Óleo Capilar Pantene Pro-V 95ml",
+    "url": "https://meli.la/183KHpj",
+    "category": "cuidados",
+    "sub": "cabelo",
+    "tags": [
+      "cabelo",
+      "óleo"
+    ],
+    "highlights": [
+      "Finalizador",
+      "Com queratina",
+      "95 ml"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_956773-MLA118115522181_092026-AB.webp",
+    "price": 34.66,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "mascara-wella-invigo",
+    "name": "Máscara Wella Invigo Nutri-Enrich 500ml",
+    "url": "https://meli.la/1wrdX2Y",
+    "category": "cuidados",
+    "sub": "cabelo",
+    "tags": [
+      "cabelo",
+      "máscara"
+    ],
+    "highlights": [
+      "Nutrição e hidratação",
+      "Wella Professionals",
+      "500 ml"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_652186-MLA99351096240_112025-AB.webp",
+    "price": 161.68,
+    "oldPrice": 264.9,
+    "featured": true,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "kit-amend-sem-frizz",
+    "name": "Kit Amend Seca Sem Frizz + Acidificante",
+    "url": "https://meli.la/1R9gqJS",
+    "category": "cuidados",
+    "sub": "cabelo",
+    "tags": [
+      "cabelo",
+      "kit"
+    ],
+    "highlights": [
+      "Kit com 2 produtos",
+      "Sem frizz",
+      "Acidificante"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_692277-MLA97684426532_112025-AB.webp",
+    "price": 55.38,
+    "oldPrice": 58.3,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "leave-in-elseve-collagen",
+    "name": "Leave-in Elseve Collagen Lifter",
+    "url": "https://meli.la/1FHgDY1",
+    "category": "cuidados",
+    "sub": "cabelo",
+    "tags": [
+      "cabelo",
+      "leave-in"
+    ],
+    "highlights": [
+      "Sérum leave-in",
+      "Para cabelos finos",
+      "L'Oréal Paris"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_683166-MLA103936334574_012026-AB.webp",
+    "price": 31.8,
+    "oldPrice": 65.09,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "lola-densidade-acidificante",
+    "name": "Acidificante Capilar Lola Densidade 250g",
+    "url": "https://meli.la/1ywhT6F",
+    "category": "cuidados",
+    "sub": "cabelo",
+    "tags": [
+      "cabelo",
+      "acidificante"
+    ],
+    "highlights": [
+      "Acidificante capilar",
+      "250 g",
+      "Lola From Rio"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_851848-MLA113756397509_062026-AB.webp",
+    "price": 34.28,
+    "oldPrice": 49.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "escova-secadora-britania-soft",
+    "name": "Escova Secadora Britânia Soft 4 em 1",
+    "url": "https://meli.la/1vgyhYC",
+    "category": "cuidados",
+    "sub": "secadores-e-escovas",
+    "tags": [
+      "escova secadora",
+      "cabelo"
+    ],
+    "highlights": [
+      "4 em 1",
+      "1300 W",
+      "Bivolt"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_878925-MLA121532297759_112026-AB.webp",
+    "price": 106.32,
+    "oldPrice": 139.9,
+    "featured": true,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "prancha-taiff-ceramica",
+    "name": "Prancha Taiff Profissional de Cerâmica",
+    "url": "https://meli.la/1WTFMg8",
+    "category": "cuidados",
+    "sub": "secadores-e-escovas",
+    "tags": [
+      "prancha",
+      "cabelo"
+    ],
+    "highlights": [
+      "Cerâmica",
+      "Até 180 °C",
+      "Taiff"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_815162-MLA99896276503_112025-AB.webp",
+    "price": 116.25,
+    "oldPrice": 169.99,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "secador-taiff-style-pro",
+    "name": "Secador de Cabelo Taiff Style Pro 2000W",
+    "url": "https://meli.la/1wqgXU2",
+    "category": "cuidados",
+    "sub": "secadores-e-escovas",
+    "tags": [
+      "secador",
+      "cabelo"
+    ],
+    "highlights": [
+      "2000 W",
+      "Taiff",
+      "Secador profissional"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_889216-MLA99506441392_112025-AB.webp",
+    "price": 271.27,
+    "oldPrice": 460.71,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "secador-philco-4-em-1",
+    "name": "Secador Philco 4 em 1 Dobrável",
+    "url": "https://meli.la/2qRMkLW",
+    "category": "cuidados",
+    "sub": "secadores-e-escovas",
+    "tags": [
+      "secador",
+      "cabelo"
+    ],
+    "highlights": [
+      "4 em 1",
+      "Dobrável",
+      "Motor BLDC"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_875331-MLA117081876247_092026-AB.webp",
+    "price": 459.48,
+    "oldPrice": 799.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "escova-rotativa-mondial",
+    "name": "Escova Rotativa Mondial Cerâmica Tourmaline",
+    "url": "https://meli.la/1gdHCr4",
+    "category": "cuidados",
+    "sub": "secadores-e-escovas",
+    "tags": [
+      "escova",
+      "cabelo"
+    ],
+    "highlights": [
+      "Rotativa",
+      "Cerâmica e turmalina",
+      "3 em 1"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_842831-MLA99963285219_112025-AB.webp",
+    "price": 139.99,
+    "oldPrice": 299,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "corretivo-natura-una",
+    "name": "Corretivo Natura Una Cobertura Extrema",
+    "url": "https://meli.la/1eF261J",
+    "category": "cuidados",
+    "sub": "maquiagem",
+    "tags": [
+      "corretivo",
+      "maquiagem"
+    ],
+    "highlights": [
+      "Alta cobertura",
+      "Natura Una",
+      "Corretivo"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_737709-MLU74482834658_022024-AB.webp",
+    "price": 48.99,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "mascara-cilios-boca-rosa",
+    "name": "Máscara de Cílios Payot Boca Rosa",
+    "url": "https://meli.la/1VuT6as",
+    "category": "cuidados",
+    "sub": "maquiagem",
+    "tags": [
+      "cílios",
+      "maquiagem"
+    ],
+    "highlights": [
+      "Volume instantâneo",
+      "Cor preta",
+      "Payot Boca Rosa"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_775812-MLA97120768966_112025-AB.webp",
+    "price": 19,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "kit-4-gloss-chillicake",
+    "name": "Kit 4 Gloss Plump ChilliCake Fran",
+    "url": "https://meli.la/1X6rS76",
+    "category": "cuidados",
+    "sub": "maquiagem",
+    "tags": [
+      "gloss",
+      "maquiagem"
+    ],
+    "highlights": [
+      "Kit com 4 gloss",
+      "Efeito plump",
+      "Fran by Franciny Ehlke"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_730919-MLA97114658532_112025-AB.webp",
+    "price": 25.8,
+    "featured": true,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "gel-sobrancelha-btwob",
+    "name": "Gel para Sobrancelhas Super Fluff B.two.b",
+    "url": "https://meli.la/1phuxS7",
+    "category": "cuidados",
+    "sub": "maquiagem",
+    "tags": [
+      "sobrancelha",
+      "maquiagem"
+    ],
+    "highlights": [
+      "Longa duração",
+      "Cor marrom suave",
+      "Gel para sobrancelhas"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_922547-MLA112581391190_062026-AB.webp",
+    "price": 62.17,
+    "oldPrice": 135,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "batom-ruby-rose-lip-twice",
+    "name": "Batom Duo Ruby Rose Lip Twice",
+    "url": "https://meli.la/1mehcHp",
+    "category": "cuidados",
+    "sub": "maquiagem",
+    "tags": [
+      "batom",
+      "maquiagem"
+    ],
+    "highlights": [
+      "Duo: líquido matte e bala",
+      "Ruby Rose",
+      "Batom"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_920408-MLA109115654417_032026-AB.webp",
+    "price": 21.99,
+    "oldPrice": 28.12,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "gloss-fran-franboesa",
+    "name": "Gloss Fran Franboesa",
+    "url": "https://meli.la/28UdHUa",
+    "category": "cuidados",
+    "sub": "maquiagem",
+    "tags": [
+      "gloss",
+      "maquiagem"
+    ],
+    "highlights": [
+      "Brilho intenso",
+      "Com mosquetão",
+      "Aplicador macio"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_747153-MLB121393475042_122026-AB.webp",
+    "price": 20.59,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "perfume-sabah-feminino",
+    "name": "Perfume Árabe Sabah Feminino 100ml",
+    "url": "https://meli.la/2fdSAdj",
+    "category": "cuidados",
+    "sub": "perfumes",
+    "tags": [
+      "perfume",
+      "feminino"
+    ],
+    "highlights": [
+      "Perfume feminino",
+      "100 ml",
+      "Árabe"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_753960-MLB78002610612_082024-AB.webp",
+    "price": 164,
+    "oldPrice": 230,
+    "featured": true,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "perfume-touti-my-soul",
+    "name": "Perfume Feminino Touti My Soul 100ml",
+    "url": "https://meli.la/2agsbaq",
+    "category": "cuidados",
+    "sub": "perfumes",
+    "tags": [
+      "perfume",
+      "feminino"
+    ],
+    "highlights": [
+      "Floral frutado",
+      "100 ml",
+      "Feminino"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_926294-MLA113770016325_062026-AB.webp",
+    "price": 122.99,
+    "oldPrice": 149.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "boticollection-connexion",
+    "name": "Boticollection Connexion Masculino 100ml",
+    "url": "https://meli.la/32iezDQ",
+    "category": "cuidados",
+    "sub": "perfumes",
+    "tags": [
+      "perfume",
+      "masculino"
+    ],
+    "highlights": [
+      "Desodorante colônia",
+      "Masculino",
+      "100 ml"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_653956-MLA84554574556_052025-AB.webp",
+    "price": 127,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "egeo-bomb-black",
+    "name": "Egeo Bomb Black Masculino O Boticário",
+    "url": "https://meli.la/1A7Hee6",
+    "category": "cuidados",
+    "sub": "perfumes",
+    "tags": [
+      "perfume",
+      "masculino"
+    ],
+    "highlights": [
+      "Masculino",
+      "O Boticário",
+      "Egeo"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_725580-MLA84545221476_052025-AB.webp",
+    "price": 128,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "desodorante-aerossol-ceramidas",
+    "name": "Desodorante Antitranspirante Aerossol com Pró-Ceramidas",
+    "url": "https://meli.la/1uonKgY",
+    "category": "cuidados",
+    "sub": "perfumes",
+    "tags": [
+      "desodorante",
+      "antitranspirante"
+    ],
+    "highlights": [
+      "2 em 1",
+      "Pró-ceramidas e ácido hialurônico",
+      "Aerossol"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_822540-MLA123894061185_122026-AB.webp",
+    "price": 19.85,
+    "oldPrice": 27.91,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "alicate-mundial-777",
+    "name": "Alicate de Cutícula Mundial 777",
+    "url": "https://meli.la/1qu8M9i",
+    "category": "cuidados",
+    "sub": "unhas",
+    "tags": [
+      "unhas",
+      "alicate"
+    ],
+    "highlights": [
+      "Profissional",
+      "Aço inox",
+      "Mundial"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_888065-MLA110211736752_052026-AB.webp",
+    "price": 36.5,
+    "oldPrice": 59,
+    "featured": true,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "cabine-sun5-uv-led",
+    "name": "Cabine Sun 5 UV LED 48W",
+    "url": "https://meli.la/2xMLFkH",
+    "category": "cuidados",
+    "sub": "unhas",
+    "tags": [
+      "unhas",
+      "cabine"
+    ],
+    "highlights": [
+      "48 W",
+      "Bivolt",
+      "Secagem de unha em gel"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_619631-MLB91960125125_092025-AB.webp",
+    "price": 45.9,
+    "oldPrice": 68.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "esmalte-gel-mr-nail",
+    "name": "Esmalte em Gel Mr Nail 14g",
+    "url": "https://meli.la/1KxJ3ZX",
+    "category": "cuidados",
+    "sub": "unhas",
+    "tags": [
+      "unhas",
+      "esmalte"
+    ],
+    "highlights": [
+      "14 g",
+      "43 cores disponíveis",
+      "Esmalte em gel"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_788910-MLB113928550143_062026-AB.webp",
+    "price": 29.5,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "kit-10-esmaltes-gel",
+    "name": "Kit 10 Esmaltes em Gel",
+    "url": "https://meli.la/2dMBEA9",
+    "category": "cuidados",
+    "sub": "unhas",
+    "tags": [
+      "unhas",
+      "esmalte",
+      "kit"
+    ],
+    "highlights": [
+      "Kit com 10 esmaltes",
+      "Gel e polygel",
+      "Para manicure e pedicure"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_681983-MLA113355690309_062026-AB.webp",
+    "price": 55.9,
+    "oldPrice": 59.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "depilador-eletrico-4-em-1",
+    "name": "Depilador Elétrico Feminino 4 em 1",
+    "url": "https://meli.la/2aMMD4q",
+    "category": "cuidados",
+    "sub": "depilacao",
+    "tags": [
+      "depilação",
+      "aparador"
+    ],
+    "highlights": [
+      "4 em 1",
+      "Máquina e aparador",
+      "Modelo feminino"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_950823-MLB123584140685_122026-AB.webp",
+    "price": 46.97,
+    "oldPrice": 75,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "depilador-philips-satinelli",
+    "name": "Depilador Philips Satinelli BRE229",
+    "url": "https://meli.la/31cFTVm",
+    "category": "cuidados",
+    "sub": "depilacao",
+    "tags": [
+      "depilação",
+      "philips"
+    ],
+    "highlights": [
+      "Philips",
+      "Bivolt",
+      "Cor rosa"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_776474-MLA85503831924_062025-AB.webp",
+    "price": 174.71,
+    "oldPrice": 324.88,
+    "featured": true,
+    "priceDate": "2026-12-17",
+    "active": true
   }
 ]

@@ -54,16 +54,36 @@
           "name": "Tops"
         },
         {
-          "slug": "shorts-e-conjuntos",
-          "name": "Shorts, conjuntos e blusas"
+          "slug": "conjuntos",
+          "name": "Conjuntos e shorts"
+        },
+        {
+          "slug": "camisetas-e-blusas",
+          "name": "Camisetas e blusas"
+        },
+        {
+          "slug": "jaquetas",
+          "name": "Jaquetas e corta-ventos"
         },
         {
           "slug": "tenis",
           "name": "Tênis"
         },
         {
-          "slug": "bolsas-e-meias",
-          "name": "Bolsas e meias"
+          "slug": "chinelos",
+          "name": "Chinelos e sandálias"
+        },
+        {
+          "slug": "bones-e-viseiras",
+          "name": "Bonés e viseiras"
+        },
+        {
+          "slug": "bolsas",
+          "name": "Bolsas e mochilas"
+        },
+        {
+          "slug": "meias",
+          "name": "Meias"
         }
       ]
     },
@@ -87,12 +107,24 @@
           "name": "Cabelo"
         },
         {
+          "slug": "secadores-e-escovas",
+          "name": "Secadores, escovas e pranchas"
+        },
+        {
           "slug": "maquiagem",
           "name": "Maquiagem"
         },
         {
           "slug": "perfumes",
           "name": "Perfumes e desodorantes"
+        },
+        {
+          "slug": "unhas",
+          "name": "Unhas"
+        },
+        {
+          "slug": "depilacao",
+          "name": "Depilação"
         }
       ]
     }
