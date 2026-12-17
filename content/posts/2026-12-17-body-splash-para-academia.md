@@ -3,7 +3,7 @@ title: "Body splash para academia: como usar depois do treino e quais estão em 
 seoTitle: "Body splash para academia: como usar no pós-treino"
 description: "Body splash é a febre do momento. Veja como usar no pós-treino sem pesar, onde borrifar, o que evitar no sol e os body splashes mais vendidos agora."
 slug: "body-splash-para-academia"
-date: "2026-12-17T19:30:00-03:00"
+date: "2026-12-17T19:15:00-03:00"
 category: "cuidados"
 type: "guide"
 keyword: "body splash para academia"
