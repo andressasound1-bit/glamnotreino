@@ -182,6 +182,8 @@ for (const p of fila) {
   if (PREVIA) {
     const dest = path.join(process.env.PIN_PREVIA_DIR || os.tmpdir(), `pin-${p.slug}.png`);
     fs.copyFileSync(png, dest); fs.rmSync(tmp, { recursive: true, force: true });
+    // Ficha do pin (para publicar à mão pelo navegador enquanto a API não é liberada)
+    fs.writeFileSync(dest.replace(/\.png$/, '.json'), JSON.stringify({ slug: p.slug, titulo: p.title.slice(0, 100), descricao: descricao(p, txt), link: `${urlArtigo(p)}?utm_source=pinterest&utm_medium=social`, alt: (p.photo?.alt || p.title).slice(0, 500), chamada: txt.chamada, gancho: txt.gancho, foto: foto ? { id: foto.id, por: foto.por, pagina: foto.pagina } : null }, null, 2));
     console.log(`Prévia: ${dest} — "${txt.chamada}"${foto ? ` (foto Pixabay de ${foto.por})` : ' (sem foto: fundo desenhado)'}`);
     continue;
   }
