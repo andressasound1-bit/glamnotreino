@@ -2,7 +2,10 @@
 
 Gerado por `node scripts/pautas.mjs`. **Nota** = pontos obtidos ÷ pontos dos critérios que têm dado. **Confiança** = quanto dos 100 pontos tinha dado de verdade. O Google Trends é relativo (0–100 dentro do grupo comparado), não é volume de buscas. Critérios explicados em [pautas/COMO-FUNCIONA.md](COMO-FUNCIONA.md).
 
-**Última coleta (2026-12-17):** Google Trends (em alta hoje): ok: 10 buscas em alta, 0 do nicho · Mercado Livre (mais buscados): desligada · Google Search Console: sem chave · Bing Webmaster: desligada
+**Última coleta (2026-12-17):** Google Trends (em alta hoje): ok: 10 buscas em alta, 0 do nicho · Mercado Livre (mais buscados): desligada · Google Search Console: erro: HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "User does not have sufficient permission for site 'https://andressasound1-bit.github.io/glamnotreino/' · Bing Webmaster: desligada
 
 | Prioridade | Nota | Confiança | Palavra-chave | Assunto | Tipo | Tendência | Volume | Concorrência | Monetização |
 |---|---|---|---|---|---|---|---|---|---|
@@ -67,7 +70,7 @@ Produtos da loja: legging-trifil-lupo, legging-lupo-compressao, legging-gkd-cint
 
 **Alta (confirmar dados)** · nota 72 · confiança 60% · Cuidados › Proteção solar · indefinido
 
-Complementa "Protetor solar para treinar no verão: como escolher e usar sem derreter no suor". Tema próximo de "Protetor solar para treinar no verão: como escolher e usar sem derreter no suor": precisa de ângulo diferente e link entre os dois. Forte em: potencial de monetização, especificidade (cauda longa), adequação ao nicho. Fraco em: intenção comercial, intenção de busca clara. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.
+Complementa "Protetor solar para treinar no verão: como escolher e usar sem derreter no suor". Tema próximo de "Como montar uma academia em casa com pouco dinheiro: itens essenciais": precisa de ângulo diferente e link entre os dois. Forte em: potencial de monetização, especificidade (cauda longa), adequação ao nicho. Fraco em: intenção comercial, intenção de busca clara. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.
 
 - Interesse e crescimento: — — sem dado: falta Trends, volume ou Search Console
 - Intenção comercial: 5/15 — intenção indefinida
@@ -86,7 +89,7 @@ Produtos da loja: protetor-anthelios-fps80, gel-limpeza-cerave-oleosa, kit-princ
 
 **Alta (confirmar dados)** · nota 97 · confiança 60% · Estilo › Tops · compra
 
-Forte em: intenção comercial, potencial de monetização, especificidade (cauda longa), intenção de busca clara, adequação ao nicho. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.
+Tema próximo de "Como montar uma academia em casa com pouco dinheiro: itens essenciais": precisa de ângulo diferente e link entre os dois. Forte em: intenção comercial, potencial de monetização, especificidade (cauda longa), intenção de busca clara, adequação ao nicho. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.
 
 - Interesse e crescimento: — — sem dado: falta Trends, volume ou Search Console
 - Intenção comercial: 13/15 — intenção comercial
@@ -173,7 +176,7 @@ Complementa "Whey protein para iniciantes: como ler o rótulo e escolher o seu".
 - Adequação ao nicho: 10/10 — combina com Treino › Suplementos
 - Chance de conteúdo original: — — sem dado: falta definir o ângulo e analisar o que falta nos concorrentes
 
-Links internos: [Creatina: o que é, como escolher e os cuidados antes de começar](/treino/creatina-como-escolher/) · [Whey protein para iniciantes: como ler o rótulo e escolher o seu](/treino/whey-protein-para-iniciantes/) · [Loja: Suplementos](/loja/treino/#suplementos)
+Links internos: [Creatina: o que é, como escolher e os cuidados antes de começar](/treino/creatina-como-escolher/) · [Como montar uma academia em casa com pouco dinheiro: itens essenciais](/treino/como-montar-uma-academia-em-casa-com-pouco-dinheiro/) · [Whey protein para iniciantes: como ler o rótulo e escolher o seu](/treino/whey-protein-para-iniciantes/) · [Loja: Suplementos](/loja/treino/#suplementos)
 
 Produtos da loja: creatina-growth-250g, creatina-soldiers-1kg, creatina-ftw-300g, creatina-creapure-growth-100g
 
@@ -219,7 +222,7 @@ Produtos da loja: tenis-olympikus-delta-feminino, tenis-puma-flyer-runner, tenis
 
 **Média (confirmar dados)** · nota 62 · confiança 60% · Cuidados › Unhas · indefinido
 
-Forte em: especificidade (cauda longa), adequação ao nicho. Fraco em: intenção comercial, intenção de busca clara. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.
+Tema próximo de "Como montar uma academia em casa com pouco dinheiro: itens essenciais": precisa de ângulo diferente e link entre os dois. Forte em: especificidade (cauda longa), adequação ao nicho. Fraco em: intenção comercial, intenção de busca clara. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.
 
 - Interesse e crescimento: — — sem dado: falta Trends, volume ou Search Console
 - Intenção comercial: 5/15 — intenção indefinida
@@ -302,7 +305,7 @@ Repetiria "Whey protein para iniciantes: como ler o rótulo e escolher o seu". F
 - Adequação ao nicho: 10/10 — combina com Treino › Suplementos
 - Chance de conteúdo original: — — sem dado: falta definir o ângulo e analisar o que falta nos concorrentes
 
-Links internos: [Creatina: o que é, como escolher e os cuidados antes de começar](/treino/creatina-como-escolher/) · [Loja: Suplementos](/loja/treino/#suplementos)
+Links internos: [Como montar uma academia em casa com pouco dinheiro: itens essenciais](/treino/como-montar-uma-academia-em-casa-com-pouco-dinheiro/) · [Creatina: o que é, como escolher e os cuidados antes de começar](/treino/creatina-como-escolher/) · [Loja: Suplementos](/loja/treino/#suplementos)
 
 Produtos da loja: whey-max-titanium-morango, whey-isolado-new-millen, basic-whey-growth-chocolate
 
@@ -321,12 +324,13 @@ Repetiria "Whey protein para iniciantes: como ler o rótulo e escolher o seu". F
 - Adequação ao nicho: 10/10 — combina com Treino › Suplementos
 - Chance de conteúdo original: — — sem dado: falta definir o ângulo e analisar o que falta nos concorrentes
 
-Links internos: [Creatina: o que é, como escolher e os cuidados antes de começar](/treino/creatina-como-escolher/) · [Loja: Suplementos](/loja/treino/#suplementos)
+Links internos: [Como montar uma academia em casa com pouco dinheiro: itens essenciais](/treino/como-montar-uma-academia-em-casa-com-pouco-dinheiro/) · [Creatina: o que é, como escolher e os cuidados antes de começar](/treino/creatina-como-escolher/) · [Loja: Suplementos](/loja/treino/#suplementos)
 
 Produtos da loja: whey-max-titanium-morango, whey-isolado-new-millen, basic-whey-growth-chocolate
 
 ## Links entre os artigos publicados
 
-- **Whey protein para iniciantes: como ler o rótulo e escolher o seu** → Creatina: o que é, como escolher e os cuidados antes de começar (já tem link)
-- **Creatina: o que é, como escolher e os cuidados antes de começar** → Whey protein para iniciantes: como ler o rótulo e escolher o seu (já tem link)
+- **Como montar uma academia em casa com pouco dinheiro: itens essenciais** → Creatina: o que é, como escolher e os cuidados antes de começar (já tem link); Whey protein para iniciantes: como ler o rótulo e escolher o seu (já tem link)
+- **Whey protein para iniciantes: como ler o rótulo e escolher o seu** → Creatina: o que é, como escolher e os cuidados antes de começar (já tem link); Como montar uma academia em casa com pouco dinheiro: itens essenciais (**falta link**)
+- **Creatina: o que é, como escolher e os cuidados antes de começar** → Whey protein para iniciantes: como ler o rótulo e escolher o seu (já tem link); Como montar uma academia em casa com pouco dinheiro: itens essenciais (**falta link**)
 - **Protetor solar para treinar no verão: como escolher e usar sem derreter no suor** → nenhum artigo relacionado ainda

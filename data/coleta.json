@@ -10,7 +10,7 @@
       "novas": 0
     },
     "Google Search Console": {
-      "status": "sem chave",
+      "status": "erro: HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"User does not have sufficient permission for site 'https://andressasound1-bit.github.io/glamnotreino/'",
       "novas": 0
     },
     "Bing Webmaster": {
