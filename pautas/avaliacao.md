@@ -2,7 +2,7 @@
 
 Gerado por `node scripts/pautas.mjs`. **Nota** = pontos obtidos ÷ pontos dos critérios que têm dado. **Confiança** = quanto dos 100 pontos tinha dado de verdade. O Google Trends é relativo (0–100 dentro do grupo comparado), não é volume de buscas. Critérios explicados em [pautas/COMO-FUNCIONA.md](COMO-FUNCIONA.md).
 
-**Última coleta (2026-12-17):** Google Trends (em alta hoje): ok: 10 buscas em alta, 0 do nicho · Mercado Livre (mais buscados): sem chave · Google Search Console: sem chave · Bing Webmaster: sem chave
+**Última coleta (2026-12-17):** Google Trends (em alta hoje): ok: 10 buscas em alta, 0 do nicho · Mercado Livre (mais buscados): desligada · Google Search Console: sem chave · Bing Webmaster: desligada
 
 | Prioridade | Nota | Confiança | Palavra-chave | Assunto | Tipo | Tendência | Volume | Concorrência | Monetização |
 |---|---|---|---|---|---|---|---|---|---|

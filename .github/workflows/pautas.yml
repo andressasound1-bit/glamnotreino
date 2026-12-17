@@ -24,10 +24,8 @@ jobs:
 
       - name: Coletar dados das fontes
         env:
-          ML_CLIENT_ID: ${{ secrets.ML_CLIENT_ID }}
-          ML_CLIENT_SECRET: ${{ secrets.ML_CLIENT_SECRET }}
           GSC_SERVICE_ACCOUNT: ${{ secrets.GSC_SERVICE_ACCOUNT }}
-          BING_WEBMASTER_KEY: ${{ secrets.BING_WEBMASTER_KEY }}
+        # Mercado Livre e Bing ficam desligados por escolha (só Search Console + Trends).
         run: node scripts/coletar-pautas.mjs
 
       - name: Avaliar as pautas

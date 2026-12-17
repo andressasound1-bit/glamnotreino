@@ -77,7 +77,7 @@ const ML_CATS = [
 ];
 await rodar('Mercado Livre (mais buscados)', async ctx => {
   const { ML_CLIENT_ID: id, ML_CLIENT_SECRET: sec } = process.env;
-  if (!id || !sec) return 'sem chave';
+  if (!id || !sec) return 'desligada';
   const tok = await http('https://api.mercadolibre.com/oauth/token', {
     method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded', Accept: 'application/json' },
     body: new URLSearchParams({ grant_type: 'client_credentials', client_id: id, client_secret: sec }),
@@ -135,7 +135,7 @@ await rodar('Google Search Console', async ctx => {
 // ---------- 4. Bing Webmaster: volume de buscas no Bing e buscas relacionadas (API oficial) ----------
 await rodar('Bing Webmaster', async ctx => {
   const key = process.env.BING_WEBMASTER_KEY;
-  if (!key) return 'sem chave';
+  if (!key) return 'desligada';
   const fim = new Date(Date.now() - 2 * 864e5).toISOString().slice(0, 10), ini = new Date(Date.now() - 32 * 864e5).toISOString().slice(0, 10);
   const api = (m, q) => http(`https://ssl.bing.com/webmaster/api.svc/json/${m}?q=${encodeURIComponent(q)}&country=br&language=pt-BR&startDate=${ini}&endDate=${fim}&apikey=${key}`).then(r => r?.d);
   let medidas = 0, ultimoErro = null;
