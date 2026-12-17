@@ -754,5 +754,618 @@
     "price": 53.69,
     "priceDate": "2026-12-17",
     "active": true
+  },
+  {
+    "id": "kit-18-itens-treino-em-casa",
+    "name": "Kit 18 Itens para Treino em Casa Topsand",
+    "url": "https://meli.la/1juGMp2",
+    "category": "treino",
+    "tags": [
+      "kit",
+      "elástico",
+      "treino em casa"
+    ],
+    "highlights": [
+      "18 itens no kit",
+      "Elásticos extensores, puxadores e mini bands",
+      "Para funcional, ginástica e fisioterapia"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_829681-MLA114199395832_082026-AB.webp",
+    "price": 39.97,
+    "oldPrice": 47.9,
+    "featured": true,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "colchonete-90x40",
+    "name": "Colchonete para Academia 90x40x2cm",
+    "url": "https://meli.la/2V5UCFk",
+    "category": "treino",
+    "tags": [
+      "colchonete",
+      "treino em casa"
+    ],
+    "highlights": [
+      "90 x 40 cm",
+      "2 cm de espessura",
+      "Para treino funcional em casa"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_814702-MLB119779118145_102026-AB.webp",
+    "price": 29.9,
+    "oldPrice": 33.98,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "tala-strap-algodao",
+    "name": "Tala Strap de Musculação Fortwazz",
+    "url": "https://meli.la/1bm4RGa",
+    "category": "treino",
+    "tags": [
+      "strap",
+      "musculação",
+      "crossfit"
+    ],
+    "highlights": [
+      "100% algodão",
+      "Vendida em par",
+      "Para crossfit e LPO"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_620351-MLA122955113545_122026-AB.webp",
+    "price": 19.32,
+    "oldPrice": 24.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "barra-fixa-de-porta",
+    "name": "Barra Fixa de Porta Ajustável 63 a 96cm",
+    "url": "https://meli.la/2xj6dSi",
+    "category": "treino",
+    "tags": [
+      "barra fixa",
+      "costas"
+    ],
+    "highlights": [
+      "Ajustável de 63 a 96 cm",
+      "Instalada no batente da porta",
+      "Para treino de costas e braços"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_639613-MLA99630648582_122025-AB.webp",
+    "price": 58.29,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "apoio-abdominal-suporte-pe",
+    "name": "Suporte de Pé para Abdominal",
+    "url": "https://meli.la/1BJnUrb",
+    "category": "treino",
+    "tags": [
+      "abdominal",
+      "treino em casa"
+    ],
+    "highlights": [
+      "Apoio para os pés",
+      "Para exercícios abdominais",
+      "Uso em casa"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_898740-MLB95319004294_102025-AB.webp",
+    "price": 54.99,
+    "oldPrice": 68.99,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "estacao-musculacao-45kg",
+    "name": "Estação de Musculação 45kg WCT Fitness",
+    "url": "https://meli.la/1Gh5PtZ",
+    "category": "treino",
+    "tags": [
+      "estação de musculação",
+      "academia em casa"
+    ],
+    "highlights": [
+      "45 kg de carga",
+      "Estação completa",
+      "Para montar academia em casa"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_921183-MLA99990715977_112025-AB.webp",
+    "price": 1399,
+    "oldPrice": 3000,
+    "featured": true,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "banco-supino-wct",
+    "name": "Banco de Supino WCT Fitness",
+    "url": "https://meli.la/2qNnJmw",
+    "category": "treino",
+    "tags": [
+      "banco",
+      "supino",
+      "academia em casa"
+    ],
+    "highlights": [
+      "Banco de supino",
+      "Para musculação em casa",
+      "WCT Fitness"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_832843-MLA106839362276_022026-AB.webp",
+    "price": 759.12,
+    "oldPrice": 1522,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "creatina-capsulas-integralmedica",
+    "name": "Creatina 100% Pura 60 Cápsulas Integralmédica",
+    "url": "https://meli.la/2DF3Z1v",
+    "category": "treino",
+    "tags": [
+      "creatina",
+      "suplementos"
+    ],
+    "highlights": [
+      "Em cápsulas",
+      "60 cápsulas",
+      "Integralmédica"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_782298-MLA100076194863_122025-AB.webp",
+    "price": 17.85,
+    "oldPrice": 32,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "basic-whey-growth-chocolate",
+    "name": "Basic Whey Growth Supplements Chocolate 1kg",
+    "url": "https://meli.la/12bmcP8",
+    "category": "treino",
+    "tags": [
+      "whey",
+      "proteína",
+      "suplementos"
+    ],
+    "highlights": [
+      "Proteína em pó",
+      "Sabor chocolate",
+      "1 kg"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_819000-MLA101180020755_122025-AB.webp",
+    "price": 74.9,
+    "oldPrice": 104.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "creatina-creapure-growth-100g",
+    "name": "Creatina Creapure Growth Supplements 100g",
+    "url": "https://meli.la/215M7KS",
+    "category": "treino",
+    "tags": [
+      "creatina",
+      "suplementos"
+    ],
+    "highlights": [
+      "Matéria-prima Creapure",
+      "Em pó",
+      "100 g"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_659835-MLA98760176203_112025-AB.webp",
+    "price": 69.9,
+    "oldPrice": 109.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "top-lupo-loba",
+    "name": "Top Lupo Loba Fitness",
+    "url": "https://meli.la/2887byP",
+    "category": "estilo",
+    "tags": [
+      "top",
+      "feminino"
+    ],
+    "highlights": [
+      "Ótima sustentação (segundo a marca)",
+      "Confortável",
+      "Para academia"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_943209-MLB95115260847_102025-AB.webp",
+    "price": 43.9,
+    "oldPrice": 149.98,
+    "featured": true,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "kit-3-tops-com-bojo",
+    "name": "Kit 3 Tops com Bojo Sem Costura",
+    "url": "https://meli.la/17zxjd7",
+    "category": "estilo",
+    "tags": [
+      "top",
+      "kit",
+      "feminino"
+    ],
+    "highlights": [
+      "Kit com 3 tops",
+      "Com bojo",
+      "Sem costura, em poliamida"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_868827-MLB118751954072_102026-AB.webp",
+    "price": 43.15,
+    "oldPrice": 49.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "top-froog-alta-sustentacao",
+    "name": "Top Froog Feminino com Bojo",
+    "url": "https://meli.la/2rndsiw",
+    "category": "estilo",
+    "tags": [
+      "top",
+      "alta sustentação",
+      "feminino"
+    ],
+    "highlights": [
+      "Com bojo",
+      "Alta sustentação",
+      "Para academia"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_793936-MLB109533946406_042026-AB.webp",
+    "price": 31.99,
+    "oldPrice": 78.99,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "bolsa-grande-trabalho-academia",
+    "name": "Bolsa Grande para Trabalho, Viagem e Academia",
+    "url": "https://meli.la/1o8a2Vw",
+    "category": "estilo",
+    "tags": [
+      "bolsa",
+      "academia"
+    ],
+    "highlights": [
+      "Tamanho grande",
+      "Para o dia a dia, trabalho e academia",
+      "Serve para viagem"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_654358-MLB122979696025_122026-AB.webp",
+    "price": 60.97,
+    "oldPrice": 74.99,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "gocase-bolsa-moove",
+    "name": "Bolsa Gocase Moove",
+    "url": "https://meli.la/1UKLkWV",
+    "category": "estilo",
+    "tags": [
+      "bolsa",
+      "academia",
+      "dia a dia"
+    ],
+    "highlights": [
+      "Leve",
+      "Para o dia a dia e academia",
+      "Gocase"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_964110-MLB115961872223_082026-AB.webp",
+    "price": 180.4,
+    "oldPrice": 249.9,
+    "featured": true,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "mochila-saco-impermeavel",
+    "name": "Mochila Saco Esportiva Impermeável",
+    "url": "https://meli.la/2LTF5oV",
+    "category": "estilo",
+    "tags": [
+      "mochila",
+      "academia"
+    ],
+    "highlights": [
+      "Impermeável",
+      "Estilo saco",
+      "Para academia e treino"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_920589-MLB115163517461_072026-AB.webp",
+    "price": 54.99,
+    "oldPrice": 67.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "short-gkd-zero-transparencia",
+    "name": "Short GKD Zero Transparência",
+    "url": "https://meli.la/1brKkmp",
+    "category": "estilo",
+    "tags": [
+      "short",
+      "feminino"
+    ],
+    "highlights": [
+      "Zero transparência",
+      "Sem costura na frente",
+      "GKD original"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_973907-MLA106721293594_022026-AB.webp",
+    "price": 32.99,
+    "oldPrice": 39.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "short-saia-cintura-alta",
+    "name": "Short Saia Feminino Cintura Alta",
+    "url": "https://meli.la/1mnBQx5",
+    "category": "estilo",
+    "tags": [
+      "short saia",
+      "feminino"
+    ],
+    "highlights": [
+      "Short saia",
+      "Cintura alta",
+      "Para academia"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_649012-MLB114771724993_072026-AB.webp",
+    "price": 29.9,
+    "oldPrice": 79.99,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "meias-corrida-lupo",
+    "name": "2 Meias de Corrida Lupo Dry Fit",
+    "url": "https://meli.la/2RjRhN9",
+    "category": "estilo",
+    "tags": [
+      "meia",
+      "corrida"
+    ],
+    "highlights": [
+      "Kit com 2 pares",
+      "Dry fit, cano médio",
+      "Anti bolha (segundo a marca)"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_987411-MLB120951855225_112026-AB.webp",
+    "price": 49.93,
+    "oldPrice": 57.49,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "meia-compressao-corrida",
+    "name": "Meia de Compressão para Corrida e Bike",
+    "url": "https://meli.la/1EDDBNL",
+    "category": "estilo",
+    "tags": [
+      "meia",
+      "compressão",
+      "corrida"
+    ],
+    "highlights": [
+      "Poliamida",
+      "Compressão",
+      "Para corrida, bike e crossfit"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_819231-MLB123628409623_122026-AB.webp",
+    "price": 19.99,
+    "oldPrice": 39.98,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "kit-2-leggings-com-bolsos",
+    "name": "Kit 2 Leggings com Bolsos Atletyca",
+    "url": "https://meli.la/1TLBg45",
+    "category": "estilo",
+    "tags": [
+      "legging",
+      "bolso",
+      "feminino"
+    ],
+    "highlights": [
+      "Kit com 2 leggings",
+      "Com bolsos",
+      "Modelo feminino"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_677694-MLB96527033649_102025-AB.webp",
+    "price": 74.9,
+    "oldPrice": 129.8,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "protetor-bastao-sallve",
+    "name": "Protetor Solar em Bastão Sallve FPS 90 com Cor",
+    "url": "https://meli.la/1meeZFg",
+    "category": "cuidados",
+    "tags": [
+      "protetor solar",
+      "bastão"
+    ],
+    "highlights": [
+      "Em bastão, prático para reaplicar",
+      "FPS 90 com cor",
+      "Antimanchas, 2 em 1"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_690853-MLA99434991990_112025-AB.webp",
+    "price": 59.2,
+    "oldPrice": 79.9,
+    "featured": true,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "hidrabene-fps70",
+    "name": "Protetor Facial Hidrabene FPS 70 Toque Seco",
+    "url": "https://meli.la/14QRnvR",
+    "category": "cuidados",
+    "tags": [
+      "protetor solar",
+      "toque seco"
+    ],
+    "highlights": [
+      "FPS 70",
+      "Toque seco",
+      "50 g"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_691695-MLA121685492603_112026-AB.webp",
+    "price": 28.11,
+    "oldPrice": 59.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "serum-corporal-dove-niacinamida",
+    "name": "Sérum Corporal Dove Niacinamida 380ml",
+    "url": "https://meli.la/2oMdxiV",
+    "category": "cuidados",
+    "tags": [
+      "hidratante",
+      "corpo"
+    ],
+    "highlights": [
+      "Niacinamida",
+      "Sérum corporal",
+      "380 ml"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_600756-MLA115592354629_082026-AB.webp",
+    "price": 33.99,
+    "oldPrice": 40.5,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "mascara-amend-acidificante",
+    "name": "Máscara Acidificante Amend Essencial",
+    "url": "https://meli.la/1ghufiP",
+    "category": "cuidados",
+    "tags": [
+      "cabelo",
+      "máscara"
+    ],
+    "highlights": [
+      "Equilíbrio do pH",
+      "Acidificante",
+      "Amend"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_838212-MLA122186900438_122026-AB.webp",
+    "price": 37.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "revlon-uniq-one-leave-in",
+    "name": "Leave-in Revlon Uniq One 10 em 1 150ml",
+    "url": "https://meli.la/2ZLwhki",
+    "category": "cuidados",
+    "tags": [
+      "cabelo",
+      "leave-in"
+    ],
+    "highlights": [
+      "Tratamento 10 em 1",
+      "Leave-in",
+      "150 ml"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_828955-MLU75239497013_032024-AB.webp",
+    "price": 59.06,
+    "oldPrice": 127.09,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "gloss-fran-liphoney",
+    "name": "Gloss Fran by Franciny Ehlke Liphoney Mel",
+    "url": "https://meli.la/2ssywy9",
+    "category": "cuidados",
+    "tags": [
+      "maquiagem",
+      "gloss"
+    ],
+    "highlights": [
+      "Gloss labial",
+      "Cor mel",
+      "Fran by Franciny Ehlke"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_968574-MLB118595705952_102026-AB.webp",
+    "price": 19.01,
+    "oldPrice": 69.99,
+    "featured": true,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "mascara-cilios-colossal",
+    "name": "Máscara de Cílios Maybelline Colossal Volum' Express",
+    "url": "https://meli.la/2JMdLcw",
+    "category": "cuidados",
+    "tags": [
+      "maquiagem",
+      "cílios"
+    ],
+    "highlights": [
+      "Lavável e de longa duração",
+      "Não empelota (segundo a marca)",
+      "8 ml"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_986725-MLA112454845899_052026-AB.webp",
+    "price": 43.9,
+    "oldPrice": 79.17,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "floratta-flores-secretas",
+    "name": "Floratta Flores Secretas O Boticário 75ml",
+    "url": "https://meli.la/1HkRLHk",
+    "category": "cuidados",
+    "tags": [
+      "perfume",
+      "feminino"
+    ],
+    "highlights": [
+      "Perfume feminino",
+      "75 ml",
+      "O Boticário"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_889465-MLA99767551238_122025-AB.webp",
+    "price": 114.9,
+    "oldPrice": 174.9,
+    "priceDate": "2026-12-17",
+    "active": true
+  },
+  {
+    "id": "liz-flora-colonia",
+    "name": "Liz Flora Desodorante Colônia 100ml",
+    "url": "https://meli.la/1bMgDGU",
+    "category": "cuidados",
+    "tags": [
+      "perfume",
+      "feminino"
+    ],
+    "highlights": [
+      "Desodorante colônia",
+      "100 ml",
+      "O Boticário"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_837324-MLU75963465495_042024-AB.webp",
+    "price": 107,
+    "oldPrice": 115,
+    "priceDate": "2026-12-17",
+    "active": true
   }
 ]
