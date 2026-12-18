@@ -21,7 +21,10 @@ const catName = s => config.categories.find(c => c.slug === s)?.name || s;
 const state = fs.existsSync(STATE_FILE) ? JSON.parse(fs.readFileSync(STATE_FILE, 'utf8')) : {};
 state.used ||= []; state.photos ||= []; state.trends ||= [];
 const posts = readPosts();
-const produtos = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'produtos.json'), 'utf8')).filter(p => p.id && p.url && p.active !== false);
+const produtos = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'produtos.json'), 'utf8')).filter(p => p.id && p.url && p.active !== false && /^https:\/\/meli\.la\//.test(p.url));
+// TRAVA: todo guia precisa sair com produtos do catálogo (data/produtos.json). Sem produto, nada é publicado.
+const MIN_PRODUTOS = 1;
+const idsValidos = body => [...new Set([...String(body).matchAll(/\[\[produto:([\w-]+)\]\]/g)].map(m => m[1]).filter(id => produtos.some(x => x.id === id)))];
 
 // ---------------- tema repetido ----------------
 const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9 ]/g, ' ');
@@ -89,7 +92,7 @@ Regras do body:
 - Seções H2 (##) claras, com H3 (###) quando ajudar; parágrafos curtos; pelo menos uma lista; uma tabela em Markdown quando ajudar a organizar critérios (ex.: "o que observar" × "por quê"), nunca comparando marcas.
 - Um H2 do tipo "Como escolher" ou "O que observar antes de comprar" com critérios práticos; em roupas e calçados, inclua dicas de como acertar o tamanho.
 - Exemplos do dia a dia e uma seção prática ("como usar", "treino sugerido", "rotina").
-- Produtos: se houver produtos que combinem com o tema, insira de 1 a 3 marcadores [[produto:ID]] em linhas próprias, logo depois do parágrafo que explica por que aquele tipo de produto é útil. Use SOMENTE ids da lista. Não descreva o produto além dos dados fornecidos. Se nenhum combinar, não insira marcadores.
+- Produtos (OBRIGATÓRIO): insira de 1 a 3 marcadores [[produto:ID]] em linhas próprias, logo depois do parágrafo que explica por que aquele tipo de produto é útil. Use SOMENTE ids da lista fornecida. Não descreva o produto além dos dados fornecidos. Guia sem marcador de produto não é publicado.
 - 2 a 4 links internos naturais, SOMENTE para os artigos relacionados fornecidos, no formato [texto](/slug/).
 - Feche com uma seção curta e motivadora (sem "Conclusão" como título), sem empurrar venda.
 - Não coloque FAQ, avisos legais ou lista de fontes dentro do body (o site adiciona).
@@ -143,6 +146,7 @@ async function plan(category, tries = 0) {
   const seeds = SEEDS[category].filter(s => !state.used.includes(s) && !sameAs(s));
   const trends = tries === 0 ? (await trendsBR()).slice(0, 25) : [];
   const prods = produtos.filter(p => p.category === category);
+  if (!prods.length) { console.log(`Trava de produtos: a categoria "${category}" não tem produtos no catálogo.`); return null; }
   if (NOKEY) {
     const s = seeds[0] || SEEDS[category][0];
     return { category, topic: s, keyword: s, angle: '(teste sem IA)', seed: s, products: prods.slice(0, 2).map(p => p.id) };
@@ -163,13 +167,18 @@ ${posts.slice(0, 80).map(p => `- ${p.title} (palavra-chave: ${p.keyword || ''})`
 Produtos disponíveis nesta categoria:
 ${prodBlock(prods)}
 
-Escolha o tema do próximo guia: prefira uma busca em alta que combine; senão, transforme uma dúvida de compra num tema específico com boa chance de busca no Google. Se houver produtos que combinem com algum tema, prefira esse tema.
+Escolha o tema do próximo guia. OBRIGATÓRIO: o tema precisa combinar com pelo menos 1 produto da lista acima (o guia vai mostrar esses produtos). Entre os temas que combinam com produtos, prefira uma busca em alta; senão, uma dúvida de compra específica com boa chance de busca no Google.
 JSON: {"source": "T3" ou "S5" ou "novo", "topic": "tema do guia", "keyword": "palavra-chave principal como as pessoas buscam no Google", "angle": "o que o guia precisa responder", "products": ["ids de produtos da lista que combinam, até 3"], "format": "guide"}`, { temperature: 0.5 }));
   if (!r.topic || !r.keyword) { console.log('A IA não sugeriu um tema.'); return null; }
   const dup = sameAs(r.keyword) || sameAs(r.topic);
   if (dup) {
     console.log(`"${r.keyword}" repete o assunto de "${dup.title}"; escolhendo outro.`);
     const m = /^S(\d+)$/.exec(r.source || ''); if (m && seeds[+m[1]]) state.used.push(seeds[+m[1]]);
+    return tries < 3 ? plan(category, tries + 1) : null;
+  }
+  const okProds = (r.products || []).filter(id => prods.some(p => p.id === id));
+  if (okProds.length < MIN_PRODUTOS) {
+    console.log(`Trava de produtos: "${r.keyword}" não tem produto do catálogo; escolhendo outro tema.`);
     return tries < 3 ? plan(category, tries + 1) : null;
   }
   const t = /^T(\d+)$/.exec(r.source || '') ? trends[+r.source.slice(1)] : null;
@@ -229,8 +238,13 @@ async function revisaConformidade(a) {
 
 // ---------------- principal ----------------
 async function main() {
-  const category = nextCategory();
-  const p = await plan(category);
+  let category = nextCategory();
+  let p = await plan(category);
+  for (let i = 1; !p && i < CATS.length; i++) {
+    category = CATS[(CATS.indexOf(category) + 1) % CATS.length];
+    console.log(`Tentando a categoria "${category}".`);
+    p = await plan(category);
+  }
   if (!p) { console.log('Nada publicado desta vez.'); if (!DRY && !NOKEY) { state.lastCategory = category; fs.writeFileSync(STATE_FILE, JSON.stringify(state, null, 1)); } return; }
   console.log(`Tema [${category}]: ${p.topic}\n  palavra-chave: ${p.keyword}\n  ângulo: ${p.angle}${p.trend ? `\n  em alta no Google: ${p.trend.query}` : ''}\n  produtos: ${p.products.join(', ') || '(nenhum)'}`);
   if (DRY || NOKEY) { console.log('(teste: nada foi salvo)'); return; }
@@ -252,8 +266,20 @@ ${relatedBlock(category)}`, { temperature: 0.6 }));
   const slugs = new Set(posts.map(x => x.slug));
   a.body = a.body.replace(/\[([^\]]+)\]\((\/[^)\s]*|https?:\/\/[^)\s]+)\)/g, (m, t, u) => u.startsWith('/') && slugs.has(u.replace(/^\/|\/$/g, '')) ? m : t)
     .replace(/\[\[produto:([\w-]+)\]\]/g, (m, id) => produtos.some(x => x.id === id) ? m : '');
+  if (idsValidos(a.body).length < MIN_PRODUTOS) {
+    console.log('Trava de produtos: o guia veio sem produto; pedindo para inserir.');
+    const fix = parseJson(await ai(`${VOICE}\nVocê é editora. Responda SOMENTE com JSON.`, `Este guia precisa mostrar de 1 a 3 produtos do catálogo. Escolha os ids que combinam (prefira: ${p.products.join(', ')}) e diga depois de qual parágrafo inserir cada um (copie as primeiras palavras do parágrafo, exatamente).\n\nProdutos:\n${prodBlock(prods)}\n\nGuia:\n${a.body}\n\nJSON: {"inserir": [{"id": "...", "depoisDe": "primeiras palavras do parágrafo"}]}`, { temperature: 0.2 }));
+    let ps = a.body.split(/\n{2,}/);
+    for (const x of fix.inserir || []) {
+      if (!produtos.some(y => y.id === x.id && y.category === category) || !x.depoisDe) continue;
+      const i = ps.findIndex(t => !/^#/.test(t.trim()) && t.trim().startsWith(String(x.depoisDe).trim().slice(0, 40)));
+      if (i >= 0) ps.splice(i + 1, 0, `[[produto:${x.id}]]`);
+    }
+    a.body = ps.join('\n\n');
+  }
   await seoCheck(a);
   if (!(await revisaConformidade(a))) return;
+  if (idsValidos(a.body).length < MIN_PRODUTOS) { console.warn('Guia bloqueado pela trava de produtos: nenhum produto do catálogo no texto. Nada publicado.'); return; }
 
   const slug = slugify(a.keyword).slice(0, 60).replace(/-+$/, '');
   if (posts.some(x => x.slug === slug)) { console.warn(`Já existe um artigo com o endereço /${slug}/; nada publicado.`); return; }
