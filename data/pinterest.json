@@ -1,10 +1,54 @@
 {
   "pins": [
-    { "slug": "como-montar-uma-academia-em-casa-com-pouco-dinheiro", "pin": "248049891976140679", "data": "2026-12-17", "foto": 6975170, "manual": true },
-    { "slug": "creatina-como-escolher", "pin": "248049891976140736", "data": "2026-12-17", "foto": 841167, "manual": true },
-    { "slug": "whey-protein-para-iniciantes", "pin": "248049891976140775", "data": "2026-12-17", "foto": 2777165, "manual": true },
-    { "slug": "protetor-solar-para-treinar-no-verao", "pin": "248049891976140863", "data": "2026-12-17", "foto": 1284656, "manual": true },
-    { "slug": "body-splash-para-academia", "pin": "248049891976144069", "data": "2026-12-17", "foto": 1433631, "manual": true }
+    {
+      "slug": "como-montar-uma-academia-em-casa-com-pouco-dinheiro",
+      "pin": "248049891976140679",
+      "data": "2026-12-17",
+      "foto": 6975170,
+      "manual": true
+    },
+    {
+      "slug": "creatina-como-escolher",
+      "pin": "248049891976140736",
+      "data": "2026-12-17",
+      "foto": 841167,
+      "manual": true
+    },
+    {
+      "slug": "whey-protein-para-iniciantes",
+      "pin": "248049891976140775",
+      "data": "2026-12-17",
+      "foto": 2777165,
+      "manual": true
+    },
+    {
+      "slug": "protetor-solar-para-treinar-no-verao",
+      "pin": "248049891976140863",
+      "data": "2026-12-17",
+      "foto": 1284656,
+      "manual": true
+    },
+    {
+      "slug": "body-splash-para-academia",
+      "pin": "248049891976144069",
+      "data": "2026-12-17",
+      "foto": 1433631,
+      "manual": true
+    },
+    {
+      "slug": "short-saia-fitness",
+      "pin": "248049891976170229",
+      "data": "2026-12-18",
+      "foto": 0,
+      "manual": true,
+      "fotoProduto": "short-saia-cintura-alta"
+    }
   ],
-  "fotos": [6975170, 841167, 2777165, 1284656, 1433631]
+  "fotos": [
+    6975170,
+    841167,
+    2777165,
+    1284656,
+    1433631
+  ]
 }
