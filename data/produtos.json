@@ -3365,5 +3365,114 @@
     "sub": "body-splash",
     "priceDate": "2026-12-17",
     "active": true
+  },
+  {
+    "id": "short-saia-plus-size-naraka",
+    "name": "Short Saia Plus Size Cintura Alta Naraka",
+    "url": "https://meli.la/2j95oSv",
+    "category": "estilo",
+    "sub": "conjuntos",
+    "tags": [
+      "short saia",
+      "plus size",
+      "feminino"
+    ],
+    "highlights": [
+      "Plus size (GG ao G3)",
+      "Suplex",
+      "Cintura alta"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_784983-MLB113581088090_072026-E.webp",
+    "price": 25.9,
+    "oldPrice": 69.99,
+    "priceDate": "2026-12-18",
+    "active": true
+  },
+  {
+    "id": "short-saia-selene",
+    "name": "Short Saia Fitness Selene",
+    "url": "https://meli.la/19C2Z7f",
+    "category": "estilo",
+    "sub": "conjuntos",
+    "tags": [
+      "short saia",
+      "selene",
+      "feminino"
+    ],
+    "highlights": [
+      "Selene",
+      "Poliamida com elastano",
+      "Short por baixo da saia"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_658060-MLB119881855229_102026-E.webp",
+    "price": 68.99,
+    "priceDate": "2026-12-18",
+    "active": true
+  },
+  {
+    "id": "conjunto-short-saia-top-bojo",
+    "name": "Conjunto Short Saia e Top com Bojo",
+    "url": "https://meli.la/2tex29C",
+    "category": "estilo",
+    "sub": "conjuntos",
+    "tags": [
+      "short saia",
+      "conjunto",
+      "top"
+    ],
+    "highlights": [
+      "2 peças",
+      "Bojo removível",
+      "12 cores"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_643793-MLB116718661211_082026-E.webp",
+    "price": 43.06,
+    "oldPrice": 48.94,
+    "priceDate": "2026-12-18",
+    "active": true
+  },
+  {
+    "id": "short-saia-snd-fly",
+    "name": "Short Saia Fly SND Sandy Fitness",
+    "url": "https://meli.la/1bvxz8t",
+    "category": "estilo",
+    "sub": "conjuntos",
+    "tags": [
+      "short saia",
+      "beach tennis",
+      "feminino"
+    ],
+    "highlights": [
+      "Tecido telado com microfuros",
+      "Bolsos no short interno",
+      "Beach tennis e academia"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_802375-MLB84674864174_052025-E.webp",
+    "price": 98.99,
+    "oldPrice": 149,
+    "priceDate": "2026-12-18",
+    "active": true
+  },
+  {
+    "id": "short-saia-san-fitness-bolso",
+    "name": "Short Saia San Fitness com Bolso Interno",
+    "url": "https://meli.la/34aEBVW",
+    "category": "estilo",
+    "sub": "conjuntos",
+    "tags": [
+      "short saia",
+      "beach tennis",
+      "feminino"
+    ],
+    "highlights": [
+      "Bolso interno",
+      "Nylon com elastano",
+      "Treino e dia a dia"
+    ],
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_661852-MLB114297956783_072026-E.webp",
+    "price": 47.95,
+    "oldPrice": 99.9,
+    "priceDate": "2026-12-18",
+    "active": true
   }
 ]
