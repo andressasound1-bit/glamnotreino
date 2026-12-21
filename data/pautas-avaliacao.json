@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-17T17:18:30-03:00",
+  "geradoEm": "2026-12-21T07:45:10-03:00",
   "pautas": [
     {
       "id": "como-acertar-o-tamanho-de-legging-comprando-online",
@@ -18,7 +18,7 @@
       "nota": 81,
       "confianca": 70,
       "prioridade": "Alta",
-      "justificativa": "Forte em: potencial de monetização, especificidade (cauda longa), intenção de busca clara, adequação ao nicho. Sem dado: interesse e crescimento, concorrência estimada.",
+      "justificativa": "Complementa \"Legging que não fica transparente: como escolher a calça ideal\". Tema próximo de \"Legging que não fica transparente: como escolher a calça ideal\": precisa de ângulo diferente e link entre os dois. Forte em: potencial de monetização, especificidade (cauda longa), intenção de busca clara, adequação ao nicho. Sem dado: interesse e crescimento, concorrência estimada.",
       "criterios": {
         "interesse": {
           "nome": "Interesse e crescimento",
@@ -70,98 +70,25 @@
         }
       },
       "canibaliza": [],
-      "proximoDe": [],
-      "complementa": [],
+      "proximoDe": [
+        "legging-que-nao-fica-transparente"
+      ],
+      "complementa": [
+        "legging-que-nao-fica-transparente"
+      ],
       "linksInternos": [
         {
-          "titulo": "Loja: Leggings",
-          "url": "/loja/estilo/#leggings"
-        }
-      ],
-      "produtosSugeridos": [
-        "legging-trifil-lupo",
-        "legging-lupo-compressao",
-        "legging-gkd-cintura-alta",
-        "legging-flare",
-        "kit-2-leggings-com-bolsos",
-        "kit-3-leggings-cos-alto"
-      ],
-      "fontes": [
-        "ideia editorial (sem dado de busca)"
-      ]
-    },
-    {
-      "id": "legging-que-nao-fica-transparente",
-      "keyword": "legging que não fica transparente",
-      "titulo": null,
-      "status": "nova",
-      "categoria": "estilo",
-      "subcategoria": "leggings",
-      "cluster": "Estilo › Leggings",
-      "tipo": "indefinido",
-      "intencao": "indefinida",
-      "tendencia": "sem dado",
-      "volume": "sem dado",
-      "concorrencia": "sem dado",
-      "monetizacao": "alta",
-      "nota": 70,
-      "confianca": 70,
-      "prioridade": "Alta",
-      "justificativa": "Forte em: potencial de monetização, especificidade (cauda longa), adequação ao nicho. Fraco em: intenção comercial, intenção de busca clara. Sem dado: interesse e crescimento, concorrência estimada.",
-      "criterios": {
-        "interesse": {
-          "nome": "Interesse e crescimento",
-          "pts": null,
-          "max": 15,
-          "motivo": "sem dado: falta Trends, volume ou Search Console"
+          "titulo": "Legging que não fica transparente: como escolher a calça ideal",
+          "url": "/estilo/legging-que-nao-fica-transparente/"
         },
-        "comercial": {
-          "nome": "Intenção comercial",
-          "pts": 5,
-          "max": 15,
-          "motivo": "intenção indefinida"
+        {
+          "titulo": "Tênis de corrida para iniciantes: como escolher o primeiro par",
+          "url": "/estilo/tenis-de-corrida-para-iniciantes/"
         },
-        "monetizacao": {
-          "nome": "Potencial de monetização",
-          "pts": 15,
-          "max": 15,
-          "motivo": "14 produto(s) da loja ligados ao tema (ex.: legging-trifil-lupo, legging-lupo-compressao, legging-gkd-cintura-alta); comissão não conferida para todos"
+        {
+          "titulo": "Bolsa para academia e trabalho: como escolher o modelo ideal",
+          "url": "/estilo/bolsa-para-academia-e-trabalho/"
         },
-        "concorrencia": {
-          "nome": "Concorrência estimada",
-          "pts": null,
-          "max": 15,
-          "motivo": "sem dado: 1ª página do Google ainda não analisada"
-        },
-        "especificidade": {
-          "nome": "Especificidade (cauda longa)",
-          "pts": 10,
-          "max": 10,
-          "motivo": "4 palavra(s) com significado"
-        },
-        "clareza": {
-          "nome": "Intenção de busca clara",
-          "pts": 3,
-          "max": 10,
-          "motivo": "termo amplo: não dá pra saber o que a pessoa quer"
-        },
-        "nicho": {
-          "nome": "Adequação ao nicho",
-          "pts": 10,
-          "max": 10,
-          "motivo": "combina com Estilo › Leggings"
-        },
-        "originalidade": {
-          "nome": "Chance de conteúdo original",
-          "pts": 6,
-          "max": 10,
-          "motivo": "ângulo: teste do agachamento em casa, tipos de tecido e o que olhar no anúncio (lacunas dos concorrentes ainda não analisadas)"
-        }
-      },
-      "canibaliza": [],
-      "proximoDe": [],
-      "complementa": [],
-      "linksInternos": [
         {
           "titulo": "Loja: Leggings",
           "url": "/loja/estilo/#leggings"
@@ -196,7 +123,7 @@
       "nota": 72,
       "confianca": 60,
       "prioridade": "Alta (confirmar dados)",
-      "justificativa": "Complementa \"Protetor solar para treinar no verão: como escolher e usar sem derreter no suor\". Tema próximo de \"Como montar uma academia em casa com pouco dinheiro: itens essenciais\": precisa de ângulo diferente e link entre os dois. Forte em: potencial de monetização, especificidade (cauda longa), adequação ao nicho. Fraco em: intenção comercial, intenção de busca clara. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.",
+      "justificativa": "Complementa \"Protetor solar para treinar no verão: como escolher e usar sem derreter no suor\". Tema próximo de \"Maquiagem que resiste ao suor: truques para treinar sem derreter\": precisa de ângulo diferente e link entre os dois. Forte em: potencial de monetização, especificidade (cauda longa), adequação ao nicho. Fraco em: intenção comercial, intenção de busca clara. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.",
       "criterios": {
         "interesse": {
           "nome": "Interesse e crescimento",
@@ -249,6 +176,9 @@
       },
       "canibaliza": [],
       "proximoDe": [
+        "maquiagem-que-resiste-ao-suor",
+        "bolsa-para-academia-e-trabalho",
+        "legging-que-nao-fica-transparente",
         "como-montar-uma-academia-em-casa-com-pouco-dinheiro",
         "protetor-solar-para-treinar-no-verao"
       ],
@@ -259,6 +189,14 @@
         {
           "titulo": "Protetor solar para treinar no verão: como escolher e usar sem derreter no suor",
           "url": "/cuidados/protetor-solar-para-treinar-no-verao/"
+        },
+        {
+          "titulo": "Skincare para quem treina: rotina prática antes e depois",
+          "url": "/cuidados/skincare-para-quem-treina/"
+        },
+        {
+          "titulo": "Hidratante corporal pós-treino: pele macia sem grudar na roupa",
+          "url": "/cuidados/hidratante-corporal-pos-treino/"
         },
         {
           "titulo": "Loja: Proteção solar",
@@ -272,97 +210,6 @@
         "protetor-bastao-sallve",
         "hidrabene-fps70",
         "viseira-4f-esportiva"
-      ],
-      "fontes": [
-        "ideia editorial (sem dado de busca)"
-      ]
-    },
-    {
-      "id": "como-escolher-top-de-academia-pelo-tipo-de-impacto",
-      "keyword": "como escolher top de academia pelo tipo de impacto",
-      "titulo": null,
-      "status": "nova",
-      "categoria": "estilo",
-      "subcategoria": "tops",
-      "cluster": "Estilo › Tops",
-      "tipo": "compra",
-      "intencao": "comercial",
-      "tendencia": "sem dado",
-      "volume": "sem dado",
-      "concorrencia": "sem dado",
-      "monetizacao": "alta",
-      "nota": 97,
-      "confianca": 60,
-      "prioridade": "Alta (confirmar dados)",
-      "justificativa": "Tema próximo de \"Como montar uma academia em casa com pouco dinheiro: itens essenciais\": precisa de ângulo diferente e link entre os dois. Forte em: intenção comercial, potencial de monetização, especificidade (cauda longa), intenção de busca clara, adequação ao nicho. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.",
-      "criterios": {
-        "interesse": {
-          "nome": "Interesse e crescimento",
-          "pts": null,
-          "max": 15,
-          "motivo": "sem dado: falta Trends, volume ou Search Console"
-        },
-        "comercial": {
-          "nome": "Intenção comercial",
-          "pts": 13,
-          "max": 15,
-          "motivo": "intenção comercial"
-        },
-        "monetizacao": {
-          "nome": "Potencial de monetização",
-          "pts": 15,
-          "max": 15,
-          "motivo": "15 produto(s) da loja ligados ao tema (ex.: top-puma-alta-sustentacao, conjunto-top-shorts-virginia, top-lupo-loba); comissão não conferida para todos"
-        },
-        "concorrencia": {
-          "nome": "Concorrência estimada",
-          "pts": null,
-          "max": 15,
-          "motivo": "sem dado: 1ª página do Google ainda não analisada"
-        },
-        "especificidade": {
-          "nome": "Especificidade (cauda longa)",
-          "pts": 10,
-          "max": 10,
-          "motivo": "6 palavra(s) com significado"
-        },
-        "clareza": {
-          "nome": "Intenção de busca clara",
-          "pts": 10,
-          "max": 10,
-          "motivo": "intenção comercial clara"
-        },
-        "nicho": {
-          "nome": "Adequação ao nicho",
-          "pts": 10,
-          "max": 10,
-          "motivo": "combina com Estilo › Tops"
-        },
-        "originalidade": {
-          "nome": "Chance de conteúdo original",
-          "pts": null,
-          "max": 10,
-          "motivo": "sem dado: falta definir o ângulo e analisar o que falta nos concorrentes"
-        }
-      },
-      "canibaliza": [],
-      "proximoDe": [
-        "como-montar-uma-academia-em-casa-com-pouco-dinheiro"
-      ],
-      "complementa": [],
-      "linksInternos": [
-        {
-          "titulo": "Loja: Tops",
-          "url": "/loja/estilo/#tops"
-        }
-      ],
-      "produtosSugeridos": [
-        "top-puma-alta-sustentacao",
-        "conjunto-top-shorts-virginia",
-        "top-lupo-loba",
-        "kit-3-tops-com-bojo",
-        "top-froog-alta-sustentacao",
-        "kit-4-tops-bojo-sem-costura"
       ],
       "fontes": [
         "ideia editorial (sem dado de busca)"
@@ -441,8 +288,16 @@
       "complementa": [],
       "linksInternos": [
         {
-          "titulo": "Protetor solar para treinar no verão: como escolher e usar sem derreter no suor",
-          "url": "/cuidados/protetor-solar-para-treinar-no-verao/"
+          "titulo": "Hidratante corporal pós-treino: pele macia sem grudar na roupa",
+          "url": "/cuidados/hidratante-corporal-pos-treino/"
+        },
+        {
+          "titulo": "Maquiagem que resiste ao suor: truques para treinar sem derreter",
+          "url": "/cuidados/maquiagem-que-resiste-ao-suor/"
+        },
+        {
+          "titulo": "Como cuidar do cabelo depois do treino sem ressecar os fios",
+          "url": "/cuidados/como-cuidar-do-cabelo-depois-do-treino/"
         },
         {
           "titulo": "Loja: Depilação",
@@ -530,8 +385,16 @@
       "complementa": [],
       "linksInternos": [
         {
-          "titulo": "Protetor solar para treinar no verão: como escolher e usar sem derreter no suor",
-          "url": "/cuidados/protetor-solar-para-treinar-no-verao/"
+          "titulo": "Hidratante corporal pós-treino: pele macia sem grudar na roupa",
+          "url": "/cuidados/hidratante-corporal-pos-treino/"
+        },
+        {
+          "titulo": "Maquiagem que resiste ao suor: truques para treinar sem derreter",
+          "url": "/cuidados/maquiagem-que-resiste-ao-suor/"
+        },
+        {
+          "titulo": "Como cuidar do cabelo depois do treino sem ressecar os fios",
+          "url": "/cuidados/como-cuidar-do-cabelo-depois-do-treino/"
         },
         {
           "titulo": "Loja: Secadores, escovas e pranchas",
@@ -563,7 +426,7 @@
       "nota": 61,
       "confianca": 70,
       "prioridade": "Média",
-      "justificativa": "Forte em: potencial de monetização, adequação ao nicho. Fraco em: intenção comercial, intenção de busca clara. Sem dado: interesse e crescimento, concorrência estimada.",
+      "justificativa": "Complementa \"Top de academia e sustentação: como escolher o ideal\". Tema próximo de \"Top de academia e sustentação: como escolher o ideal\": precisa de ângulo diferente e link entre os dois. Forte em: potencial de monetização, adequação ao nicho. Fraco em: intenção comercial, intenção de busca clara. Sem dado: interesse e crescimento, concorrência estimada.",
       "criterios": {
         "interesse": {
           "nome": "Interesse e crescimento",
@@ -581,7 +444,7 @@
           "nome": "Potencial de monetização",
           "pts": 15,
           "max": 15,
-          "motivo": "16 produto(s) da loja ligados ao tema (ex.: top-puma-alta-sustentacao, conjunto-top-shorts-virginia, top-lupo-loba); comissão não conferida para todos"
+          "motivo": "17 produto(s) da loja ligados ao tema (ex.: top-puma-alta-sustentacao, conjunto-top-shorts-virginia, top-lupo-loba); comissão não conferida para todos"
         },
         "concorrencia": {
           "nome": "Concorrência estimada",
@@ -615,9 +478,25 @@
         }
       },
       "canibaliza": [],
-      "proximoDe": [],
-      "complementa": [],
+      "proximoDe": [
+        "top-de-academia-sustentacao"
+      ],
+      "complementa": [
+        "top-de-academia-sustentacao"
+      ],
       "linksInternos": [
+        {
+          "titulo": "Top de academia e sustentação: como escolher o ideal",
+          "url": "/estilo/top-de-academia-sustentacao/"
+        },
+        {
+          "titulo": "Tênis de corrida para iniciantes: como escolher o primeiro par",
+          "url": "/estilo/tenis-de-corrida-para-iniciantes/"
+        },
+        {
+          "titulo": "Bolsa para academia e trabalho: como escolher o modelo ideal",
+          "url": "/estilo/bolsa-para-academia-e-trabalho/"
+        },
         {
           "titulo": "Loja: Tops",
           "url": "/loja/estilo/#tops"
@@ -630,6 +509,111 @@
         "kit-3-tops-com-bojo",
         "top-froog-alta-sustentacao",
         "kit-4-tops-bojo-sem-costura"
+      ],
+      "fontes": [
+        "ideia editorial (sem dado de busca)"
+      ]
+    },
+    {
+      "id": "tenis-para-caminhada-feminino",
+      "keyword": "tênis para caminhada feminino",
+      "titulo": null,
+      "status": "nova",
+      "categoria": "estilo",
+      "subcategoria": "tenis",
+      "cluster": "Estilo › Tênis",
+      "tipo": "indefinido",
+      "intencao": "indefinida",
+      "tendencia": "sem dado",
+      "volume": "sem dado",
+      "concorrencia": "sem dado",
+      "monetizacao": "alta",
+      "nota": 62,
+      "confianca": 60,
+      "prioridade": "Média (confirmar dados)",
+      "justificativa": "Complementa \"Tênis de corrida para iniciantes: como escolher o primeiro par\". Tema próximo de \"Tênis de corrida para iniciantes: como escolher o primeiro par\": precisa de ângulo diferente e link entre os dois. Forte em: potencial de monetização, adequação ao nicho. Fraco em: intenção comercial, intenção de busca clara. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.",
+      "criterios": {
+        "interesse": {
+          "nome": "Interesse e crescimento",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: falta Trends, volume ou Search Console"
+        },
+        "comercial": {
+          "nome": "Intenção comercial",
+          "pts": 5,
+          "max": 15,
+          "motivo": "intenção indefinida"
+        },
+        "monetizacao": {
+          "nome": "Potencial de monetização",
+          "pts": 12,
+          "max": 15,
+          "motivo": "7 produto(s) da loja ligados ao tema (ex.: tenis-olympikus-delta-feminino, tenis-puma-flyer-runner, tenis-kappa-park); comissão não conferida para todos"
+        },
+        "concorrencia": {
+          "nome": "Concorrência estimada",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: 1ª página do Google ainda não analisada"
+        },
+        "especificidade": {
+          "nome": "Especificidade (cauda longa)",
+          "pts": 7,
+          "max": 10,
+          "motivo": "3 palavra(s) com significado"
+        },
+        "clareza": {
+          "nome": "Intenção de busca clara",
+          "pts": 3,
+          "max": 10,
+          "motivo": "termo amplo: não dá pra saber o que a pessoa quer"
+        },
+        "nicho": {
+          "nome": "Adequação ao nicho",
+          "pts": 10,
+          "max": 10,
+          "motivo": "combina com Estilo › Tênis"
+        },
+        "originalidade": {
+          "nome": "Chance de conteúdo original",
+          "pts": null,
+          "max": 10,
+          "motivo": "sem dado: falta definir o ângulo e analisar o que falta nos concorrentes"
+        }
+      },
+      "canibaliza": [],
+      "proximoDe": [
+        "tenis-de-corrida-para-iniciantes"
+      ],
+      "complementa": [
+        "tenis-de-corrida-para-iniciantes"
+      ],
+      "linksInternos": [
+        {
+          "titulo": "Tênis de corrida para iniciantes: como escolher o primeiro par",
+          "url": "/estilo/tenis-de-corrida-para-iniciantes/"
+        },
+        {
+          "titulo": "Bolsa para academia e trabalho: como escolher o modelo ideal",
+          "url": "/estilo/bolsa-para-academia-e-trabalho/"
+        },
+        {
+          "titulo": "Top de academia e sustentação: como escolher o ideal",
+          "url": "/estilo/top-de-academia-sustentacao/"
+        },
+        {
+          "titulo": "Loja: Tênis",
+          "url": "/loja/estilo/#tenis"
+        }
+      ],
+      "produtosSugeridos": [
+        "tenis-olympikus-delta-feminino",
+        "tenis-puma-flyer-runner",
+        "tenis-kappa-park",
+        "tenis-kappa-pulse-rx",
+        "tenis-kappa-run-200",
+        "tenis-sandrini-aero-spark"
       ],
       "fontes": [
         "ideia editorial (sem dado de busca)"
@@ -717,12 +701,12 @@
           "url": "/treino/creatina-como-escolher/"
         },
         {
-          "titulo": "Como montar uma academia em casa com pouco dinheiro: itens essenciais",
-          "url": "/treino/como-montar-uma-academia-em-casa-com-pouco-dinheiro/"
+          "titulo": "Pilates em Casa com Bola: Guia Prático para Começar",
+          "url": "/treino/pilates-em-casa-com-bola/"
         },
         {
-          "titulo": "Whey protein para iniciantes: como ler o rótulo e escolher o seu",
-          "url": "/treino/whey-protein-para-iniciantes/"
+          "titulo": "Mini band no treino de pernas: como usar e escolher a sua",
+          "url": "/treino/mini-band-treino-de-pernas/"
         },
         {
           "titulo": "Loja: Suplementos",
@@ -737,6 +721,112 @@
       ],
       "fontes": [
         "ideia editorial (sem dado de busca)"
+      ]
+    },
+    {
+      "id": "legging-feminina",
+      "keyword": "legging feminina",
+      "titulo": null,
+      "status": "nova",
+      "categoria": "estilo",
+      "subcategoria": "leggings",
+      "cluster": "Estilo › Leggings",
+      "tipo": "indefinido",
+      "intencao": "indefinida",
+      "tendencia": "índice 10",
+      "volume": "sem dado",
+      "concorrencia": "sem dado",
+      "monetizacao": "alta",
+      "nota": 56,
+      "confianca": 68,
+      "prioridade": "Média (confirmar dados)",
+      "justificativa": "Complementa \"Legging que não fica transparente: como escolher a calça ideal\". Tema próximo de \"Bolsa para academia e trabalho: como escolher o modelo ideal\": precisa de ângulo diferente e link entre os dois. Forte em: potencial de monetização, adequação ao nicho. Fraco em: interesse e crescimento, intenção comercial, intenção de busca clara. Sem dado: concorrência estimada, chance de conteúdo original.",
+      "criterios": {
+        "interesse": {
+          "nome": "Interesse e crescimento",
+          "pts": 1,
+          "max": 8,
+          "motivo": "índice 10/100 no Trends, comparado com: whey, protetor solar, creatina, legging, tênis de corrida (últimos 30 dias, Brasil) (falta crescimento)"
+        },
+        "comercial": {
+          "nome": "Intenção comercial",
+          "pts": 5,
+          "max": 15,
+          "motivo": "intenção indefinida"
+        },
+        "monetizacao": {
+          "nome": "Potencial de monetização",
+          "pts": 15,
+          "max": 15,
+          "motivo": "14 produto(s) da loja ligados ao tema (ex.: legging-trifil-lupo, legging-lupo-compressao, legging-gkd-cintura-alta); comissão não conferida para todos"
+        },
+        "concorrencia": {
+          "nome": "Concorrência estimada",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: 1ª página do Google ainda não analisada"
+        },
+        "especificidade": {
+          "nome": "Especificidade (cauda longa)",
+          "pts": 4,
+          "max": 10,
+          "motivo": "2 palavra(s) com significado"
+        },
+        "clareza": {
+          "nome": "Intenção de busca clara",
+          "pts": 3,
+          "max": 10,
+          "motivo": "termo amplo: não dá pra saber o que a pessoa quer"
+        },
+        "nicho": {
+          "nome": "Adequação ao nicho",
+          "pts": 10,
+          "max": 10,
+          "motivo": "combina com Estilo › Leggings"
+        },
+        "originalidade": {
+          "nome": "Chance de conteúdo original",
+          "pts": null,
+          "max": 10,
+          "motivo": "sem dado: falta definir o ângulo e analisar o que falta nos concorrentes"
+        }
+      },
+      "canibaliza": [],
+      "proximoDe": [
+        "bolsa-para-academia-e-trabalho",
+        "legging-que-nao-fica-transparente"
+      ],
+      "complementa": [
+        "legging-que-nao-fica-transparente"
+      ],
+      "linksInternos": [
+        {
+          "titulo": "Legging que não fica transparente: como escolher a calça ideal",
+          "url": "/estilo/legging-que-nao-fica-transparente/"
+        },
+        {
+          "titulo": "Tênis de corrida para iniciantes: como escolher o primeiro par",
+          "url": "/estilo/tenis-de-corrida-para-iniciantes/"
+        },
+        {
+          "titulo": "Bolsa para academia e trabalho: como escolher o modelo ideal",
+          "url": "/estilo/bolsa-para-academia-e-trabalho/"
+        },
+        {
+          "titulo": "Loja: Leggings",
+          "url": "/loja/estilo/#leggings"
+        }
+      ],
+      "produtosSugeridos": [
+        "legging-trifil-lupo",
+        "legging-lupo-compressao",
+        "legging-gkd-cintura-alta",
+        "legging-flare",
+        "kit-2-leggings-com-bolsos",
+        "kit-3-leggings-cos-alto"
+      ],
+      "fontes": [
+        "Google Trends (comparação feita em 17/12/2026)"
       ]
     },
     {
@@ -812,6 +902,18 @@
       "complementa": [],
       "linksInternos": [
         {
+          "titulo": "Tênis de corrida para iniciantes: como escolher o primeiro par",
+          "url": "/estilo/tenis-de-corrida-para-iniciantes/"
+        },
+        {
+          "titulo": "Bolsa para academia e trabalho: como escolher o modelo ideal",
+          "url": "/estilo/bolsa-para-academia-e-trabalho/"
+        },
+        {
+          "titulo": "Top de academia e sustentação: como escolher o ideal",
+          "url": "/estilo/top-de-academia-sustentacao/"
+        },
+        {
           "titulo": "Loja: Camisetas e blusas",
           "url": "/loja/estilo/#camisetas-e-blusas"
         }
@@ -823,95 +925,6 @@
         "jaqueta-ziper-uv",
         "viseira-4f-esportiva",
         "bone-dry-fit-uv"
-      ],
-      "fontes": [
-        "ideia editorial (sem dado de busca)"
-      ]
-    },
-    {
-      "id": "tenis-para-caminhada-feminino",
-      "keyword": "tênis para caminhada feminino",
-      "titulo": null,
-      "status": "nova",
-      "categoria": "estilo",
-      "subcategoria": "tenis",
-      "cluster": "Estilo › Tênis",
-      "tipo": "indefinido",
-      "intencao": "indefinida",
-      "tendencia": "sem dado",
-      "volume": "sem dado",
-      "concorrencia": "sem dado",
-      "monetizacao": "alta",
-      "nota": 62,
-      "confianca": 60,
-      "prioridade": "Média (confirmar dados)",
-      "justificativa": "Forte em: potencial de monetização, adequação ao nicho. Fraco em: intenção comercial, intenção de busca clara. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.",
-      "criterios": {
-        "interesse": {
-          "nome": "Interesse e crescimento",
-          "pts": null,
-          "max": 15,
-          "motivo": "sem dado: falta Trends, volume ou Search Console"
-        },
-        "comercial": {
-          "nome": "Intenção comercial",
-          "pts": 5,
-          "max": 15,
-          "motivo": "intenção indefinida"
-        },
-        "monetizacao": {
-          "nome": "Potencial de monetização",
-          "pts": 12,
-          "max": 15,
-          "motivo": "7 produto(s) da loja ligados ao tema (ex.: tenis-olympikus-delta-feminino, tenis-puma-flyer-runner, tenis-kappa-park); comissão não conferida para todos"
-        },
-        "concorrencia": {
-          "nome": "Concorrência estimada",
-          "pts": null,
-          "max": 15,
-          "motivo": "sem dado: 1ª página do Google ainda não analisada"
-        },
-        "especificidade": {
-          "nome": "Especificidade (cauda longa)",
-          "pts": 7,
-          "max": 10,
-          "motivo": "3 palavra(s) com significado"
-        },
-        "clareza": {
-          "nome": "Intenção de busca clara",
-          "pts": 3,
-          "max": 10,
-          "motivo": "termo amplo: não dá pra saber o que a pessoa quer"
-        },
-        "nicho": {
-          "nome": "Adequação ao nicho",
-          "pts": 10,
-          "max": 10,
-          "motivo": "combina com Estilo › Tênis"
-        },
-        "originalidade": {
-          "nome": "Chance de conteúdo original",
-          "pts": null,
-          "max": 10,
-          "motivo": "sem dado: falta definir o ângulo e analisar o que falta nos concorrentes"
-        }
-      },
-      "canibaliza": [],
-      "proximoDe": [],
-      "complementa": [],
-      "linksInternos": [
-        {
-          "titulo": "Loja: Tênis",
-          "url": "/loja/estilo/#tenis"
-        }
-      ],
-      "produtosSugeridos": [
-        "tenis-olympikus-delta-feminino",
-        "tenis-puma-flyer-runner",
-        "tenis-kappa-park",
-        "tenis-kappa-pulse-rx",
-        "tenis-kappa-run-200",
-        "tenis-sandrini-aero-spark"
       ],
       "fontes": [
         "ideia editorial (sem dado de busca)"
@@ -934,7 +947,7 @@
       "nota": 62,
       "confianca": 60,
       "prioridade": "Média (confirmar dados)",
-      "justificativa": "Tema próximo de \"Como montar uma academia em casa com pouco dinheiro: itens essenciais\": precisa de ângulo diferente e link entre os dois. Forte em: especificidade (cauda longa), adequação ao nicho. Fraco em: intenção comercial, intenção de busca clara. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.",
+      "justificativa": "Tema próximo de \"Halteres para treinar em casa: como escolher o peso ideal\": precisa de ângulo diferente e link entre os dois. Forte em: especificidade (cauda longa), adequação ao nicho. Fraco em: intenção comercial, intenção de busca clara. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.",
       "criterios": {
         "interesse": {
           "nome": "Interesse e crescimento",
@@ -987,17 +1000,22 @@
       },
       "canibaliza": [],
       "proximoDe": [
+        "halteres-para-treinar-em-casa",
         "como-montar-uma-academia-em-casa-com-pouco-dinheiro"
       ],
       "complementa": [],
       "linksInternos": [
         {
-          "titulo": "Whey protein para iniciantes: como ler o rótulo e escolher o seu",
-          "url": "/treino/whey-protein-para-iniciantes/"
+          "titulo": "Tênis de corrida para iniciantes: como escolher o primeiro par",
+          "url": "/estilo/tenis-de-corrida-para-iniciantes/"
         },
         {
-          "titulo": "Protetor solar para treinar no verão: como escolher e usar sem derreter no suor",
-          "url": "/cuidados/protetor-solar-para-treinar-no-verao/"
+          "titulo": "Halteres para treinar em casa: como escolher o peso ideal",
+          "url": "/treino/halteres-para-treinar-em-casa/"
+        },
+        {
+          "titulo": "Whey protein para iniciantes: como ler o rótulo e escolher o seu",
+          "url": "/treino/whey-protein-para-iniciantes/"
         },
         {
           "titulo": "Loja: Unhas",
@@ -1011,184 +1029,6 @@
       ],
       "fontes": [
         "ideia editorial (sem dado de busca)"
-      ]
-    },
-    {
-      "id": "legging-feminina",
-      "keyword": "legging feminina",
-      "titulo": null,
-      "status": "nova",
-      "categoria": "estilo",
-      "subcategoria": "leggings",
-      "cluster": "Estilo › Leggings",
-      "tipo": "indefinido",
-      "intencao": "indefinida",
-      "tendencia": "índice 10",
-      "volume": "sem dado",
-      "concorrencia": "sem dado",
-      "monetizacao": "alta",
-      "nota": 56,
-      "confianca": 68,
-      "prioridade": "Média (confirmar dados)",
-      "justificativa": "Forte em: potencial de monetização, adequação ao nicho. Fraco em: interesse e crescimento, intenção comercial, intenção de busca clara. Sem dado: concorrência estimada, chance de conteúdo original.",
-      "criterios": {
-        "interesse": {
-          "nome": "Interesse e crescimento",
-          "pts": 1,
-          "max": 8,
-          "motivo": "índice 10/100 no Trends, comparado com: whey, protetor solar, creatina, legging, tênis de corrida (últimos 30 dias, Brasil) (falta crescimento)"
-        },
-        "comercial": {
-          "nome": "Intenção comercial",
-          "pts": 5,
-          "max": 15,
-          "motivo": "intenção indefinida"
-        },
-        "monetizacao": {
-          "nome": "Potencial de monetização",
-          "pts": 15,
-          "max": 15,
-          "motivo": "14 produto(s) da loja ligados ao tema (ex.: legging-trifil-lupo, legging-lupo-compressao, legging-gkd-cintura-alta); comissão não conferida para todos"
-        },
-        "concorrencia": {
-          "nome": "Concorrência estimada",
-          "pts": null,
-          "max": 15,
-          "motivo": "sem dado: 1ª página do Google ainda não analisada"
-        },
-        "especificidade": {
-          "nome": "Especificidade (cauda longa)",
-          "pts": 4,
-          "max": 10,
-          "motivo": "2 palavra(s) com significado"
-        },
-        "clareza": {
-          "nome": "Intenção de busca clara",
-          "pts": 3,
-          "max": 10,
-          "motivo": "termo amplo: não dá pra saber o que a pessoa quer"
-        },
-        "nicho": {
-          "nome": "Adequação ao nicho",
-          "pts": 10,
-          "max": 10,
-          "motivo": "combina com Estilo › Leggings"
-        },
-        "originalidade": {
-          "nome": "Chance de conteúdo original",
-          "pts": null,
-          "max": 10,
-          "motivo": "sem dado: falta definir o ângulo e analisar o que falta nos concorrentes"
-        }
-      },
-      "canibaliza": [],
-      "proximoDe": [],
-      "complementa": [],
-      "linksInternos": [
-        {
-          "titulo": "Loja: Leggings",
-          "url": "/loja/estilo/#leggings"
-        }
-      ],
-      "produtosSugeridos": [
-        "legging-trifil-lupo",
-        "legging-lupo-compressao",
-        "legging-gkd-cintura-alta",
-        "legging-flare",
-        "kit-2-leggings-com-bolsos",
-        "kit-3-leggings-cos-alto"
-      ],
-      "fontes": [
-        "Google Trends (comparação feita em 17/12/2026)"
-      ]
-    },
-    {
-      "id": "tenis-de-corrida",
-      "keyword": "tênis de corrida",
-      "titulo": null,
-      "status": "nova",
-      "categoria": "estilo",
-      "subcategoria": "tenis",
-      "cluster": "Estilo › Tênis",
-      "tipo": "indefinido",
-      "intencao": "indefinida",
-      "tendencia": "índice 3",
-      "volume": "sem dado",
-      "concorrencia": "sem dado",
-      "monetizacao": "alta",
-      "nota": 54,
-      "confianca": 68,
-      "prioridade": "Baixa",
-      "justificativa": "Forte em: potencial de monetização, adequação ao nicho. Fraco em: interesse e crescimento, intenção comercial, intenção de busca clara. Sem dado: concorrência estimada, chance de conteúdo original.",
-      "criterios": {
-        "interesse": {
-          "nome": "Interesse e crescimento",
-          "pts": 0,
-          "max": 8,
-          "motivo": "índice 3/100 no Trends, comparado com: whey, protetor solar, creatina, legging, tênis de corrida (últimos 30 dias, Brasil) (falta crescimento)"
-        },
-        "comercial": {
-          "nome": "Intenção comercial",
-          "pts": 5,
-          "max": 15,
-          "motivo": "intenção indefinida"
-        },
-        "monetizacao": {
-          "nome": "Potencial de monetização",
-          "pts": 15,
-          "max": 15,
-          "motivo": "12 produto(s) da loja ligados ao tema (ex.: tenis-olympikus-delta-feminino, tenis-puma-flyer-runner, tenis-kappa-park); comissão não conferida para todos"
-        },
-        "concorrencia": {
-          "nome": "Concorrência estimada",
-          "pts": null,
-          "max": 15,
-          "motivo": "sem dado: 1ª página do Google ainda não analisada"
-        },
-        "especificidade": {
-          "nome": "Especificidade (cauda longa)",
-          "pts": 4,
-          "max": 10,
-          "motivo": "2 palavra(s) com significado"
-        },
-        "clareza": {
-          "nome": "Intenção de busca clara",
-          "pts": 3,
-          "max": 10,
-          "motivo": "termo amplo: não dá pra saber o que a pessoa quer"
-        },
-        "nicho": {
-          "nome": "Adequação ao nicho",
-          "pts": 10,
-          "max": 10,
-          "motivo": "combina com Estilo › Tênis"
-        },
-        "originalidade": {
-          "nome": "Chance de conteúdo original",
-          "pts": null,
-          "max": 10,
-          "motivo": "sem dado: falta definir o ângulo e analisar o que falta nos concorrentes"
-        }
-      },
-      "canibaliza": [],
-      "proximoDe": [],
-      "complementa": [],
-      "linksInternos": [
-        {
-          "titulo": "Loja: Tênis",
-          "url": "/loja/estilo/#tenis"
-        }
-      ],
-      "produtosSugeridos": [
-        "tenis-olympikus-delta-feminino",
-        "tenis-puma-flyer-runner",
-        "tenis-kappa-park",
-        "meias-corrida-lupo",
-        "meia-compressao-corrida",
-        "legging-selene-com-bolso"
-      ],
-      "fontes": [
-        "Google Trends (comparação feita em 17/12/2026)"
       ]
     },
     {
@@ -1208,7 +1048,7 @@
       "nota": 20,
       "confianca": 60,
       "prioridade": "Fora das regras",
-      "justificativa": "Fraco em: intenção comercial, potencial de monetização, intenção de busca clara, adequação ao nicho. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.",
+      "justificativa": "Tema próximo de \"Top de academia e sustentação: como escolher o ideal\": precisa de ângulo diferente e link entre os dois. Fraco em: intenção comercial, potencial de monetização, intenção de busca clara, adequação ao nicho. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.",
       "criterios": {
         "interesse": {
           "nome": "Interesse e crescimento",
@@ -1260,10 +1100,226 @@
         }
       },
       "canibaliza": [],
-      "proximoDe": [],
+      "proximoDe": [
+        "top-de-academia-sustentacao",
+        "short-saia-fitness",
+        "body-splash-para-academia"
+      ],
       "complementa": [],
       "linksInternos": [],
       "produtosSugeridos": [],
+      "fontes": [
+        "ideia editorial (sem dado de busca)"
+      ]
+    },
+    {
+      "id": "como-escolher-top-de-academia-pelo-tipo-de-impacto",
+      "keyword": "como escolher top de academia pelo tipo de impacto",
+      "titulo": null,
+      "status": "nova",
+      "categoria": "estilo",
+      "subcategoria": "tops",
+      "cluster": "Estilo › Tops",
+      "tipo": "compra",
+      "intencao": "comercial",
+      "tendencia": "sem dado",
+      "volume": "sem dado",
+      "concorrencia": "sem dado",
+      "monetizacao": "alta",
+      "nota": 97,
+      "confianca": 60,
+      "prioridade": "Não publicar: já existe artigo",
+      "justificativa": "Repetiria \"Top de academia e sustentação: como escolher o ideal\". Forte em: intenção comercial, potencial de monetização, especificidade (cauda longa), intenção de busca clara, adequação ao nicho. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.",
+      "criterios": {
+        "interesse": {
+          "nome": "Interesse e crescimento",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: falta Trends, volume ou Search Console"
+        },
+        "comercial": {
+          "nome": "Intenção comercial",
+          "pts": 13,
+          "max": 15,
+          "motivo": "intenção comercial"
+        },
+        "monetizacao": {
+          "nome": "Potencial de monetização",
+          "pts": 15,
+          "max": 15,
+          "motivo": "16 produto(s) da loja ligados ao tema (ex.: top-puma-alta-sustentacao, conjunto-top-shorts-virginia, top-lupo-loba); comissão não conferida para todos"
+        },
+        "concorrencia": {
+          "nome": "Concorrência estimada",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: 1ª página do Google ainda não analisada"
+        },
+        "especificidade": {
+          "nome": "Especificidade (cauda longa)",
+          "pts": 10,
+          "max": 10,
+          "motivo": "6 palavra(s) com significado"
+        },
+        "clareza": {
+          "nome": "Intenção de busca clara",
+          "pts": 10,
+          "max": 10,
+          "motivo": "intenção comercial clara"
+        },
+        "nicho": {
+          "nome": "Adequação ao nicho",
+          "pts": 10,
+          "max": 10,
+          "motivo": "combina com Estilo › Tops"
+        },
+        "originalidade": {
+          "nome": "Chance de conteúdo original",
+          "pts": null,
+          "max": 10,
+          "motivo": "sem dado: falta definir o ângulo e analisar o que falta nos concorrentes"
+        }
+      },
+      "canibaliza": [
+        "top-de-academia-sustentacao"
+      ],
+      "proximoDe": [
+        "maquiagem-que-resiste-ao-suor",
+        "bolsa-para-academia-e-trabalho",
+        "halteres-para-treinar-em-casa",
+        "legging-que-nao-fica-transparente",
+        "como-montar-uma-academia-em-casa-com-pouco-dinheiro"
+      ],
+      "complementa": [],
+      "linksInternos": [
+        {
+          "titulo": "Halteres para treinar em casa: como escolher o peso ideal",
+          "url": "/treino/halteres-para-treinar-em-casa/"
+        },
+        {
+          "titulo": "Tênis de corrida para iniciantes: como escolher o primeiro par",
+          "url": "/estilo/tenis-de-corrida-para-iniciantes/"
+        },
+        {
+          "titulo": "Bolsa para academia e trabalho: como escolher o modelo ideal",
+          "url": "/estilo/bolsa-para-academia-e-trabalho/"
+        },
+        {
+          "titulo": "Loja: Tops",
+          "url": "/loja/estilo/#tops"
+        }
+      ],
+      "produtosSugeridos": [
+        "top-puma-alta-sustentacao",
+        "conjunto-top-shorts-virginia",
+        "top-lupo-loba",
+        "kit-3-tops-com-bojo",
+        "top-froog-alta-sustentacao",
+        "kit-4-tops-bojo-sem-costura"
+      ],
+      "fontes": [
+        "ideia editorial (sem dado de busca)"
+      ]
+    },
+    {
+      "id": "legging-que-nao-fica-transparente",
+      "keyword": "legging que não fica transparente",
+      "titulo": null,
+      "status": "nova",
+      "categoria": "estilo",
+      "subcategoria": "leggings",
+      "cluster": "Estilo › Leggings",
+      "tipo": "indefinido",
+      "intencao": "indefinida",
+      "tendencia": "sem dado",
+      "volume": "sem dado",
+      "concorrencia": "sem dado",
+      "monetizacao": "alta",
+      "nota": 70,
+      "confianca": 70,
+      "prioridade": "Não publicar: já existe artigo",
+      "justificativa": "Repetiria \"Legging que não fica transparente: como escolher a calça ideal\". Forte em: potencial de monetização, especificidade (cauda longa), adequação ao nicho. Fraco em: intenção comercial, intenção de busca clara. Sem dado: interesse e crescimento, concorrência estimada.",
+      "criterios": {
+        "interesse": {
+          "nome": "Interesse e crescimento",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: falta Trends, volume ou Search Console"
+        },
+        "comercial": {
+          "nome": "Intenção comercial",
+          "pts": 5,
+          "max": 15,
+          "motivo": "intenção indefinida"
+        },
+        "monetizacao": {
+          "nome": "Potencial de monetização",
+          "pts": 15,
+          "max": 15,
+          "motivo": "14 produto(s) da loja ligados ao tema (ex.: legging-trifil-lupo, legging-lupo-compressao, legging-gkd-cintura-alta); comissão não conferida para todos"
+        },
+        "concorrencia": {
+          "nome": "Concorrência estimada",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: 1ª página do Google ainda não analisada"
+        },
+        "especificidade": {
+          "nome": "Especificidade (cauda longa)",
+          "pts": 10,
+          "max": 10,
+          "motivo": "4 palavra(s) com significado"
+        },
+        "clareza": {
+          "nome": "Intenção de busca clara",
+          "pts": 3,
+          "max": 10,
+          "motivo": "termo amplo: não dá pra saber o que a pessoa quer"
+        },
+        "nicho": {
+          "nome": "Adequação ao nicho",
+          "pts": 10,
+          "max": 10,
+          "motivo": "combina com Estilo › Leggings"
+        },
+        "originalidade": {
+          "nome": "Chance de conteúdo original",
+          "pts": 6,
+          "max": 10,
+          "motivo": "ângulo: teste do agachamento em casa, tipos de tecido e o que olhar no anúncio (lacunas dos concorrentes ainda não analisadas)"
+        }
+      },
+      "canibaliza": [
+        "legging-que-nao-fica-transparente"
+      ],
+      "proximoDe": [],
+      "complementa": [],
+      "linksInternos": [
+        {
+          "titulo": "Tênis de corrida para iniciantes: como escolher o primeiro par",
+          "url": "/estilo/tenis-de-corrida-para-iniciantes/"
+        },
+        {
+          "titulo": "Bolsa para academia e trabalho: como escolher o modelo ideal",
+          "url": "/estilo/bolsa-para-academia-e-trabalho/"
+        },
+        {
+          "titulo": "Top de academia e sustentação: como escolher o ideal",
+          "url": "/estilo/top-de-academia-sustentacao/"
+        },
+        {
+          "titulo": "Loja: Leggings",
+          "url": "/loja/estilo/#leggings"
+        }
+      ],
+      "produtosSugeridos": [
+        "legging-trifil-lupo",
+        "legging-lupo-compressao",
+        "legging-gkd-cintura-alta",
+        "legging-flare",
+        "kit-2-leggings-com-bolsos",
+        "kit-3-leggings-cos-alto"
+      ],
       "fontes": [
         "ideia editorial (sem dado de busca)"
       ]
@@ -1343,12 +1399,16 @@
       "complementa": [],
       "linksInternos": [
         {
-          "titulo": "Como montar uma academia em casa com pouco dinheiro: itens essenciais",
-          "url": "/treino/como-montar-uma-academia-em-casa-com-pouco-dinheiro/"
+          "titulo": "Pilates em Casa com Bola: Guia Prático para Começar",
+          "url": "/treino/pilates-em-casa-com-bola/"
         },
         {
-          "titulo": "Creatina: o que é, como escolher e os cuidados antes de começar",
-          "url": "/treino/creatina-como-escolher/"
+          "titulo": "Mini band no treino de pernas: como usar e escolher a sua",
+          "url": "/treino/mini-band-treino-de-pernas/"
+        },
+        {
+          "titulo": "Halteres para treinar em casa: como escolher o peso ideal",
+          "url": "/treino/halteres-para-treinar-em-casa/"
         },
         {
           "titulo": "Loja: Suplementos",
@@ -1362,6 +1422,111 @@
       ],
       "fontes": [
         "ideia editorial (sem dado de busca)"
+      ]
+    },
+    {
+      "id": "tenis-de-corrida",
+      "keyword": "tênis de corrida",
+      "titulo": null,
+      "status": "nova",
+      "categoria": "estilo",
+      "subcategoria": "tenis",
+      "cluster": "Estilo › Tênis",
+      "tipo": "indefinido",
+      "intencao": "indefinida",
+      "tendencia": "índice 3",
+      "volume": "sem dado",
+      "concorrencia": "sem dado",
+      "monetizacao": "alta",
+      "nota": 54,
+      "confianca": 68,
+      "prioridade": "Não publicar: já existe artigo",
+      "justificativa": "Repetiria \"Tênis de corrida para iniciantes: como escolher o primeiro par\". Forte em: potencial de monetização, adequação ao nicho. Fraco em: interesse e crescimento, intenção comercial, intenção de busca clara. Sem dado: concorrência estimada, chance de conteúdo original.",
+      "criterios": {
+        "interesse": {
+          "nome": "Interesse e crescimento",
+          "pts": 0,
+          "max": 8,
+          "motivo": "índice 3/100 no Trends, comparado com: whey, protetor solar, creatina, legging, tênis de corrida (últimos 30 dias, Brasil) (falta crescimento)"
+        },
+        "comercial": {
+          "nome": "Intenção comercial",
+          "pts": 5,
+          "max": 15,
+          "motivo": "intenção indefinida"
+        },
+        "monetizacao": {
+          "nome": "Potencial de monetização",
+          "pts": 15,
+          "max": 15,
+          "motivo": "12 produto(s) da loja ligados ao tema (ex.: tenis-olympikus-delta-feminino, tenis-puma-flyer-runner, tenis-kappa-park); comissão não conferida para todos"
+        },
+        "concorrencia": {
+          "nome": "Concorrência estimada",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: 1ª página do Google ainda não analisada"
+        },
+        "especificidade": {
+          "nome": "Especificidade (cauda longa)",
+          "pts": 4,
+          "max": 10,
+          "motivo": "2 palavra(s) com significado"
+        },
+        "clareza": {
+          "nome": "Intenção de busca clara",
+          "pts": 3,
+          "max": 10,
+          "motivo": "termo amplo: não dá pra saber o que a pessoa quer"
+        },
+        "nicho": {
+          "nome": "Adequação ao nicho",
+          "pts": 10,
+          "max": 10,
+          "motivo": "combina com Estilo › Tênis"
+        },
+        "originalidade": {
+          "nome": "Chance de conteúdo original",
+          "pts": null,
+          "max": 10,
+          "motivo": "sem dado: falta definir o ângulo e analisar o que falta nos concorrentes"
+        }
+      },
+      "canibaliza": [
+        "tenis-de-corrida-para-iniciantes"
+      ],
+      "proximoDe": [
+        "top-de-academia-sustentacao"
+      ],
+      "complementa": [],
+      "linksInternos": [
+        {
+          "titulo": "Top de academia e sustentação: como escolher o ideal",
+          "url": "/estilo/top-de-academia-sustentacao/"
+        },
+        {
+          "titulo": "Bolsa para academia e trabalho: como escolher o modelo ideal",
+          "url": "/estilo/bolsa-para-academia-e-trabalho/"
+        },
+        {
+          "titulo": "Short saia fitness: como escolher e usar no treino e no verão",
+          "url": "/estilo/short-saia-fitness/"
+        },
+        {
+          "titulo": "Loja: Tênis",
+          "url": "/loja/estilo/#tenis"
+        }
+      ],
+      "produtosSugeridos": [
+        "tenis-olympikus-delta-feminino",
+        "tenis-puma-flyer-runner",
+        "tenis-kappa-park",
+        "meias-corrida-lupo",
+        "meia-compressao-corrida",
+        "legging-selene-com-bolso"
+      ],
+      "fontes": [
+        "Google Trends (comparação feita em 17/12/2026)"
       ]
     },
     {
@@ -1439,12 +1604,16 @@
       "complementa": [],
       "linksInternos": [
         {
-          "titulo": "Como montar uma academia em casa com pouco dinheiro: itens essenciais",
-          "url": "/treino/como-montar-uma-academia-em-casa-com-pouco-dinheiro/"
+          "titulo": "Pilates em Casa com Bola: Guia Prático para Começar",
+          "url": "/treino/pilates-em-casa-com-bola/"
         },
         {
-          "titulo": "Creatina: o que é, como escolher e os cuidados antes de começar",
-          "url": "/treino/creatina-como-escolher/"
+          "titulo": "Mini band no treino de pernas: como usar e escolher a sua",
+          "url": "/treino/mini-band-treino-de-pernas/"
+        },
+        {
+          "titulo": "Halteres para treinar em casa: como escolher o peso ideal",
+          "url": "/treino/halteres-para-treinar-em-casa/"
         },
         {
           "titulo": "Loja: Suplementos",
@@ -1463,13 +1632,421 @@
   ],
   "linksPublicados": [
     {
-      "slug": "como-montar-uma-academia-em-casa-com-pouco-dinheiro",
-      "titulo": "Como montar uma academia em casa com pouco dinheiro: itens essenciais",
+      "slug": "hidratante-corporal-pos-treino",
+      "titulo": "Hidratante corporal pós-treino: pele macia sem grudar na roupa",
       "deveLigarPara": [
+        {
+          "slug": "skincare-para-quem-treina",
+          "titulo": "Skincare para quem treina: rotina prática antes e depois",
+          "jaTemLink": true
+        },
+        {
+          "slug": "maquiagem-que-resiste-ao-suor",
+          "titulo": "Maquiagem que resiste ao suor: truques para treinar sem derreter",
+          "jaTemLink": false
+        },
+        {
+          "slug": "como-cuidar-do-cabelo-depois-do-treino",
+          "titulo": "Como cuidar do cabelo depois do treino sem ressecar os fios",
+          "jaTemLink": true
+        },
+        {
+          "slug": "protetor-solar-para-treinar-no-verao",
+          "titulo": "Protetor solar para treinar no verão: como escolher e usar sem derreter no suor",
+          "jaTemLink": false
+        },
+        {
+          "slug": "body-splash-para-academia",
+          "titulo": "Body splash para academia: como usar depois do treino",
+          "jaTemLink": true
+        }
+      ]
+    },
+    {
+      "slug": "tenis-de-corrida-para-iniciantes",
+      "titulo": "Tênis de corrida para iniciantes: como escolher o primeiro par",
+      "deveLigarPara": [
+        {
+          "slug": "top-de-academia-sustentacao",
+          "titulo": "Top de academia e sustentação: como escolher o ideal",
+          "jaTemLink": true
+        },
+        {
+          "slug": "bolsa-para-academia-e-trabalho",
+          "titulo": "Bolsa para academia e trabalho: como escolher o modelo ideal",
+          "jaTemLink": false
+        },
+        {
+          "slug": "legging-que-nao-fica-transparente",
+          "titulo": "Legging que não fica transparente: como escolher a calça ideal",
+          "jaTemLink": true
+        },
+        {
+          "slug": "short-saia-fitness",
+          "titulo": "Short saia fitness: como escolher e usar no treino e no verão",
+          "jaTemLink": false
+        }
+      ]
+    },
+    {
+      "slug": "pilates-em-casa-com-bola",
+      "titulo": "Pilates em Casa com Bola: Guia Prático para Começar",
+      "deveLigarPara": [
+        {
+          "slug": "mini-band-treino-de-pernas",
+          "titulo": "Mini band no treino de pernas: como usar e escolher a sua",
+          "jaTemLink": true
+        },
+        {
+          "slug": "creatina-como-escolher",
+          "titulo": "Creatina: o que é, como escolher e os cuidados antes de começar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "como-montar-uma-academia-em-casa-com-pouco-dinheiro",
+          "titulo": "Como montar uma academia em casa com pouco dinheiro: itens essenciais",
+          "jaTemLink": true
+        },
+        {
+          "slug": "halteres-para-treinar-em-casa",
+          "titulo": "Halteres para treinar em casa: como escolher o peso ideal",
+          "jaTemLink": false
+        },
+        {
+          "slug": "whey-protein-para-iniciantes",
+          "titulo": "Whey protein para iniciantes: como ler o rótulo e escolher o seu",
+          "jaTemLink": false
+        }
+      ]
+    },
+    {
+      "slug": "maquiagem-que-resiste-ao-suor",
+      "titulo": "Maquiagem que resiste ao suor: truques para treinar sem derreter",
+      "deveLigarPara": [
+        {
+          "slug": "protetor-solar-para-treinar-no-verao",
+          "titulo": "Protetor solar para treinar no verão: como escolher e usar sem derreter no suor",
+          "jaTemLink": true
+        },
+        {
+          "slug": "skincare-para-quem-treina",
+          "titulo": "Skincare para quem treina: rotina prática antes e depois",
+          "jaTemLink": true
+        },
+        {
+          "slug": "hidratante-corporal-pos-treino",
+          "titulo": "Hidratante corporal pós-treino: pele macia sem grudar na roupa",
+          "jaTemLink": false
+        },
+        {
+          "slug": "como-cuidar-do-cabelo-depois-do-treino",
+          "titulo": "Como cuidar do cabelo depois do treino sem ressecar os fios",
+          "jaTemLink": false
+        },
+        {
+          "slug": "body-splash-para-academia",
+          "titulo": "Body splash para academia: como usar depois do treino",
+          "jaTemLink": true
+        }
+      ]
+    },
+    {
+      "slug": "bolsa-para-academia-e-trabalho",
+      "titulo": "Bolsa para academia e trabalho: como escolher o modelo ideal",
+      "deveLigarPara": [
+        {
+          "slug": "top-de-academia-sustentacao",
+          "titulo": "Top de academia e sustentação: como escolher o ideal",
+          "jaTemLink": true
+        },
+        {
+          "slug": "tenis-de-corrida-para-iniciantes",
+          "titulo": "Tênis de corrida para iniciantes: como escolher o primeiro par",
+          "jaTemLink": false
+        },
+        {
+          "slug": "short-saia-fitness",
+          "titulo": "Short saia fitness: como escolher e usar no treino e no verão",
+          "jaTemLink": false
+        },
+        {
+          "slug": "legging-que-nao-fica-transparente",
+          "titulo": "Legging que não fica transparente: como escolher a calça ideal",
+          "jaTemLink": true
+        },
+        {
+          "slug": "mini-band-treino-de-pernas",
+          "titulo": "Mini band no treino de pernas: como usar e escolher a sua",
+          "jaTemLink": false
+        }
+      ]
+    },
+    {
+      "slug": "mini-band-treino-de-pernas",
+      "titulo": "Mini band no treino de pernas: como usar e escolher a sua",
+      "deveLigarPara": [
+        {
+          "slug": "pilates-em-casa-com-bola",
+          "titulo": "Pilates em Casa com Bola: Guia Prático para Começar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "como-montar-uma-academia-em-casa-com-pouco-dinheiro",
+          "titulo": "Como montar uma academia em casa com pouco dinheiro: itens essenciais",
+          "jaTemLink": true
+        },
+        {
+          "slug": "halteres-para-treinar-em-casa",
+          "titulo": "Halteres para treinar em casa: como escolher o peso ideal",
+          "jaTemLink": true
+        },
+        {
+          "slug": "bolsa-para-academia-e-trabalho",
+          "titulo": "Bolsa para academia e trabalho: como escolher o modelo ideal",
+          "jaTemLink": false
+        },
+        {
+          "slug": "whey-protein-para-iniciantes",
+          "titulo": "Whey protein para iniciantes: como ler o rótulo e escolher o seu",
+          "jaTemLink": false
+        },
         {
           "slug": "creatina-como-escolher",
           "titulo": "Creatina: o que é, como escolher e os cuidados antes de começar",
           "jaTemLink": true
+        }
+      ]
+    },
+    {
+      "slug": "como-cuidar-do-cabelo-depois-do-treino",
+      "titulo": "Como cuidar do cabelo depois do treino sem ressecar os fios",
+      "deveLigarPara": [
+        {
+          "slug": "skincare-para-quem-treina",
+          "titulo": "Skincare para quem treina: rotina prática antes e depois",
+          "jaTemLink": true
+        },
+        {
+          "slug": "body-splash-para-academia",
+          "titulo": "Body splash para academia: como usar depois do treino",
+          "jaTemLink": true
+        },
+        {
+          "slug": "hidratante-corporal-pos-treino",
+          "titulo": "Hidratante corporal pós-treino: pele macia sem grudar na roupa",
+          "jaTemLink": false
+        },
+        {
+          "slug": "maquiagem-que-resiste-ao-suor",
+          "titulo": "Maquiagem que resiste ao suor: truques para treinar sem derreter",
+          "jaTemLink": false
+        },
+        {
+          "slug": "protetor-solar-para-treinar-no-verao",
+          "titulo": "Protetor solar para treinar no verão: como escolher e usar sem derreter no suor",
+          "jaTemLink": false
+        }
+      ]
+    },
+    {
+      "slug": "top-de-academia-sustentacao",
+      "titulo": "Top de academia e sustentação: como escolher o ideal",
+      "deveLigarPara": [
+        {
+          "slug": "legging-que-nao-fica-transparente",
+          "titulo": "Legging que não fica transparente: como escolher a calça ideal",
+          "jaTemLink": true
+        },
+        {
+          "slug": "tenis-de-corrida-para-iniciantes",
+          "titulo": "Tênis de corrida para iniciantes: como escolher o primeiro par",
+          "jaTemLink": false
+        },
+        {
+          "slug": "bolsa-para-academia-e-trabalho",
+          "titulo": "Bolsa para academia e trabalho: como escolher o modelo ideal",
+          "jaTemLink": false
+        },
+        {
+          "slug": "short-saia-fitness",
+          "titulo": "Short saia fitness: como escolher e usar no treino e no verão",
+          "jaTemLink": true
+        }
+      ]
+    },
+    {
+      "slug": "halteres-para-treinar-em-casa",
+      "titulo": "Halteres para treinar em casa: como escolher o peso ideal",
+      "deveLigarPara": [
+        {
+          "slug": "como-montar-uma-academia-em-casa-com-pouco-dinheiro",
+          "titulo": "Como montar uma academia em casa com pouco dinheiro: itens essenciais",
+          "jaTemLink": true
+        },
+        {
+          "slug": "mini-band-treino-de-pernas",
+          "titulo": "Mini band no treino de pernas: como usar e escolher a sua",
+          "jaTemLink": false
+        },
+        {
+          "slug": "whey-protein-para-iniciantes",
+          "titulo": "Whey protein para iniciantes: como ler o rótulo e escolher o seu",
+          "jaTemLink": true
+        },
+        {
+          "slug": "creatina-como-escolher",
+          "titulo": "Creatina: o que é, como escolher e os cuidados antes de começar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "pilates-em-casa-com-bola",
+          "titulo": "Pilates em Casa com Bola: Guia Prático para Começar",
+          "jaTemLink": false
+        }
+      ]
+    },
+    {
+      "slug": "skincare-para-quem-treina",
+      "titulo": "Skincare para quem treina: rotina prática antes e depois",
+      "deveLigarPara": [
+        {
+          "slug": "maquiagem-que-resiste-ao-suor",
+          "titulo": "Maquiagem que resiste ao suor: truques para treinar sem derreter",
+          "jaTemLink": false
+        },
+        {
+          "slug": "hidratante-corporal-pos-treino",
+          "titulo": "Hidratante corporal pós-treino: pele macia sem grudar na roupa",
+          "jaTemLink": false
+        },
+        {
+          "slug": "como-cuidar-do-cabelo-depois-do-treino",
+          "titulo": "Como cuidar do cabelo depois do treino sem ressecar os fios",
+          "jaTemLink": false
+        },
+        {
+          "slug": "body-splash-para-academia",
+          "titulo": "Body splash para academia: como usar depois do treino",
+          "jaTemLink": true
+        },
+        {
+          "slug": "protetor-solar-para-treinar-no-verao",
+          "titulo": "Protetor solar para treinar no verão: como escolher e usar sem derreter no suor",
+          "jaTemLink": true
+        },
+        {
+          "slug": "creatina-como-escolher",
+          "titulo": "Creatina: o que é, como escolher e os cuidados antes de começar",
+          "jaTemLink": false
+        }
+      ]
+    },
+    {
+      "slug": "short-saia-fitness",
+      "titulo": "Short saia fitness: como escolher e usar no treino e no verão",
+      "deveLigarPara": [
+        {
+          "slug": "top-de-academia-sustentacao",
+          "titulo": "Top de academia e sustentação: como escolher o ideal",
+          "jaTemLink": false
+        },
+        {
+          "slug": "bolsa-para-academia-e-trabalho",
+          "titulo": "Bolsa para academia e trabalho: como escolher o modelo ideal",
+          "jaTemLink": false
+        },
+        {
+          "slug": "legging-que-nao-fica-transparente",
+          "titulo": "Legging que não fica transparente: como escolher a calça ideal",
+          "jaTemLink": false
+        },
+        {
+          "slug": "tenis-de-corrida-para-iniciantes",
+          "titulo": "Tênis de corrida para iniciantes: como escolher o primeiro par",
+          "jaTemLink": false
+        }
+      ]
+    },
+    {
+      "slug": "legging-que-nao-fica-transparente",
+      "titulo": "Legging que não fica transparente: como escolher a calça ideal",
+      "deveLigarPara": [
+        {
+          "slug": "top-de-academia-sustentacao",
+          "titulo": "Top de academia e sustentação: como escolher o ideal",
+          "jaTemLink": false
+        },
+        {
+          "slug": "tenis-de-corrida-para-iniciantes",
+          "titulo": "Tênis de corrida para iniciantes: como escolher o primeiro par",
+          "jaTemLink": false
+        },
+        {
+          "slug": "bolsa-para-academia-e-trabalho",
+          "titulo": "Bolsa para academia e trabalho: como escolher o modelo ideal",
+          "jaTemLink": false
+        },
+        {
+          "slug": "short-saia-fitness",
+          "titulo": "Short saia fitness: como escolher e usar no treino e no verão",
+          "jaTemLink": false
+        }
+      ]
+    },
+    {
+      "slug": "body-splash-para-academia",
+      "titulo": "Body splash para academia: como usar depois do treino",
+      "deveLigarPara": [
+        {
+          "slug": "como-cuidar-do-cabelo-depois-do-treino",
+          "titulo": "Como cuidar do cabelo depois do treino sem ressecar os fios",
+          "jaTemLink": false
+        },
+        {
+          "slug": "skincare-para-quem-treina",
+          "titulo": "Skincare para quem treina: rotina prática antes e depois",
+          "jaTemLink": false
+        },
+        {
+          "slug": "hidratante-corporal-pos-treino",
+          "titulo": "Hidratante corporal pós-treino: pele macia sem grudar na roupa",
+          "jaTemLink": false
+        },
+        {
+          "slug": "protetor-solar-para-treinar-no-verao",
+          "titulo": "Protetor solar para treinar no verão: como escolher e usar sem derreter no suor",
+          "jaTemLink": true
+        },
+        {
+          "slug": "maquiagem-que-resiste-ao-suor",
+          "titulo": "Maquiagem que resiste ao suor: truques para treinar sem derreter",
+          "jaTemLink": false
+        }
+      ]
+    },
+    {
+      "slug": "como-montar-uma-academia-em-casa-com-pouco-dinheiro",
+      "titulo": "Como montar uma academia em casa com pouco dinheiro: itens essenciais",
+      "deveLigarPara": [
+        {
+          "slug": "halteres-para-treinar-em-casa",
+          "titulo": "Halteres para treinar em casa: como escolher o peso ideal",
+          "jaTemLink": false
+        },
+        {
+          "slug": "mini-band-treino-de-pernas",
+          "titulo": "Mini band no treino de pernas: como usar e escolher a sua",
+          "jaTemLink": false
+        },
+        {
+          "slug": "creatina-como-escolher",
+          "titulo": "Creatina: o que é, como escolher e os cuidados antes de começar",
+          "jaTemLink": true
+        },
+        {
+          "slug": "pilates-em-casa-com-bola",
+          "titulo": "Pilates em Casa com Bola: Guia Prático para Começar",
+          "jaTemLink": false
         },
         {
           "slug": "whey-protein-para-iniciantes",
@@ -1488,6 +2065,21 @@
           "jaTemLink": true
         },
         {
+          "slug": "halteres-para-treinar-em-casa",
+          "titulo": "Halteres para treinar em casa: como escolher o peso ideal",
+          "jaTemLink": false
+        },
+        {
+          "slug": "pilates-em-casa-com-bola",
+          "titulo": "Pilates em Casa com Bola: Guia Prático para Começar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "mini-band-treino-de-pernas",
+          "titulo": "Mini band no treino de pernas: como usar e escolher a sua",
+          "jaTemLink": false
+        },
+        {
           "slug": "como-montar-uma-academia-em-casa-com-pouco-dinheiro",
           "titulo": "Como montar uma academia em casa com pouco dinheiro: itens essenciais",
           "jaTemLink": false
@@ -1504,8 +2096,28 @@
           "jaTemLink": true
         },
         {
+          "slug": "halteres-para-treinar-em-casa",
+          "titulo": "Halteres para treinar em casa: como escolher o peso ideal",
+          "jaTemLink": false
+        },
+        {
+          "slug": "pilates-em-casa-com-bola",
+          "titulo": "Pilates em Casa com Bola: Guia Prático para Começar",
+          "jaTemLink": false
+        },
+        {
           "slug": "como-montar-uma-academia-em-casa-com-pouco-dinheiro",
           "titulo": "Como montar uma academia em casa com pouco dinheiro: itens essenciais",
+          "jaTemLink": false
+        },
+        {
+          "slug": "skincare-para-quem-treina",
+          "titulo": "Skincare para quem treina: rotina prática antes e depois",
+          "jaTemLink": false
+        },
+        {
+          "slug": "mini-band-treino-de-pernas",
+          "titulo": "Mini band no treino de pernas: como usar e escolher a sua",
           "jaTemLink": false
         }
       ]
@@ -1513,7 +2125,33 @@
     {
       "slug": "protetor-solar-para-treinar-no-verao",
       "titulo": "Protetor solar para treinar no verão: como escolher e usar sem derreter no suor",
-      "deveLigarPara": []
+      "deveLigarPara": [
+        {
+          "slug": "maquiagem-que-resiste-ao-suor",
+          "titulo": "Maquiagem que resiste ao suor: truques para treinar sem derreter",
+          "jaTemLink": false
+        },
+        {
+          "slug": "skincare-para-quem-treina",
+          "titulo": "Skincare para quem treina: rotina prática antes e depois",
+          "jaTemLink": false
+        },
+        {
+          "slug": "hidratante-corporal-pos-treino",
+          "titulo": "Hidratante corporal pós-treino: pele macia sem grudar na roupa",
+          "jaTemLink": false
+        },
+        {
+          "slug": "body-splash-para-academia",
+          "titulo": "Body splash para academia: como usar depois do treino",
+          "jaTemLink": false
+        },
+        {
+          "slug": "como-cuidar-do-cabelo-depois-do-treino",
+          "titulo": "Como cuidar do cabelo depois do treino sem ressecar os fios",
+          "jaTemLink": false
+        }
+      ]
     }
   ]
 }
