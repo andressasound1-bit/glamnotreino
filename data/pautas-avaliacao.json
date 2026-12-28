@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-21T07:45:10-03:00",
+  "geradoEm": "2026-12-28T07:47:21-03:00",
   "pautas": [
     {
       "id": "como-acertar-o-tamanho-de-legging-comprando-online",
@@ -82,12 +82,12 @@
           "url": "/estilo/legging-que-nao-fica-transparente/"
         },
         {
-          "titulo": "Tênis de corrida para iniciantes: como escolher o primeiro par",
-          "url": "/estilo/tenis-de-corrida-para-iniciantes/"
+          "titulo": "Boné e viseira para corrida: como escolher o ideal",
+          "url": "/estilo/bone-e-viseira-para-corrida/"
         },
         {
-          "titulo": "Bolsa para academia e trabalho: como escolher o modelo ideal",
-          "url": "/estilo/bolsa-para-academia-e-trabalho/"
+          "titulo": "Camiseta Dry Fit Feminina: Como Escolher o Modelo Ideal",
+          "url": "/estilo/camiseta-dry-fit-feminina/"
         },
         {
           "titulo": "Loja: Leggings",
@@ -123,7 +123,7 @@
       "nota": 72,
       "confianca": 60,
       "prioridade": "Alta (confirmar dados)",
-      "justificativa": "Complementa \"Protetor solar para treinar no verão: como escolher e usar sem derreter no suor\". Tema próximo de \"Maquiagem que resiste ao suor: truques para treinar sem derreter\": precisa de ângulo diferente e link entre os dois. Forte em: potencial de monetização, especificidade (cauda longa), adequação ao nicho. Fraco em: intenção comercial, intenção de busca clara. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.",
+      "justificativa": "Complementa \"Protetor solar para treinar no verão: como escolher e usar sem derreter no suor\". Tema próximo de \"Banco de Supino para Casa: Como Escolher e Treinar com Segurança\": precisa de ângulo diferente e link entre os dois. Forte em: potencial de monetização, especificidade (cauda longa), adequação ao nicho. Fraco em: intenção comercial, intenção de busca clara. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.",
       "criterios": {
         "interesse": {
           "nome": "Interesse e crescimento",
@@ -176,6 +176,11 @@
       },
       "canibaliza": [],
       "proximoDe": [
+        "banco-de-supino-para-casa",
+        "cuidados-com-a-pele-depois-da-academia",
+        "camiseta-dry-fit-feminina",
+        "kit-higiene-academia",
+        "colchonete-ou-tapete-de-yoga",
         "maquiagem-que-resiste-ao-suor",
         "bolsa-para-academia-e-trabalho",
         "legging-que-nao-fica-transparente",
@@ -191,12 +196,12 @@
           "url": "/cuidados/protetor-solar-para-treinar-no-verao/"
         },
         {
-          "titulo": "Skincare para quem treina: rotina prática antes e depois",
-          "url": "/cuidados/skincare-para-quem-treina/"
+          "titulo": "Cuidados Com a Pele Depois da Academia: Guia para Acalmar e Hidratar",
+          "url": "/cuidados/cuidados-com-a-pele-depois-da-academia/"
         },
         {
-          "titulo": "Hidratante corporal pós-treino: pele macia sem grudar na roupa",
-          "url": "/cuidados/hidratante-corporal-pos-treino/"
+          "titulo": "Skincare para quem treina: rotina prática antes e depois",
+          "url": "/cuidados/skincare-para-quem-treina/"
         },
         {
           "titulo": "Loja: Proteção solar",
@@ -288,16 +293,16 @@
       "complementa": [],
       "linksInternos": [
         {
-          "titulo": "Hidratante corporal pós-treino: pele macia sem grudar na roupa",
-          "url": "/cuidados/hidratante-corporal-pos-treino/"
+          "titulo": "Cuidados com as Mãos na Musculação: Evite Calos e Ressecamento",
+          "url": "/cuidados/cuidados-com-as-maos-musculacao/"
         },
         {
-          "titulo": "Maquiagem que resiste ao suor: truques para treinar sem derreter",
-          "url": "/cuidados/maquiagem-que-resiste-ao-suor/"
+          "titulo": "Cuidados Com a Pele Depois da Academia: Guia para Acalmar e Hidratar",
+          "url": "/cuidados/cuidados-com-a-pele-depois-da-academia/"
         },
         {
-          "titulo": "Como cuidar do cabelo depois do treino sem ressecar os fios",
-          "url": "/cuidados/como-cuidar-do-cabelo-depois-do-treino/"
+          "titulo": "Como Proteger o Cabelo do Sol e da Piscina ao Treinar",
+          "url": "/cuidados/como-proteger-o-cabelo-do-sol-e-da-piscina/"
         },
         {
           "titulo": "Loja: Depilação",
@@ -307,103 +312,6 @@
       "produtosSugeridos": [
         "depilador-eletrico-4-em-1",
         "depilador-philips-satinelli"
-      ],
-      "fontes": [
-        "ideia editorial (sem dado de busca)"
-      ]
-    },
-    {
-      "id": "escova-secadora-vale-a-pena",
-      "keyword": "escova secadora vale a pena",
-      "titulo": null,
-      "status": "nova",
-      "categoria": "cuidados",
-      "subcategoria": "secadores-e-escovas",
-      "cluster": "Cuidados › Secadores, escovas e pranchas",
-      "tipo": "compra",
-      "intencao": "comercial",
-      "tendencia": "sem dado",
-      "volume": "sem dado",
-      "concorrencia": "sem dado",
-      "monetizacao": "média",
-      "nota": 77,
-      "confianca": 60,
-      "prioridade": "Alta (confirmar dados)",
-      "justificativa": "Forte em: intenção comercial, intenção de busca clara, adequação ao nicho. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.",
-      "criterios": {
-        "interesse": {
-          "nome": "Interesse e crescimento",
-          "pts": null,
-          "max": 15,
-          "motivo": "sem dado: falta Trends, volume ou Search Console"
-        },
-        "comercial": {
-          "nome": "Intenção comercial",
-          "pts": 13,
-          "max": 15,
-          "motivo": "intenção comercial"
-        },
-        "monetizacao": {
-          "nome": "Potencial de monetização",
-          "pts": 9,
-          "max": 15,
-          "motivo": "2 produto(s) da loja ligados ao tema (ex.: escova-secadora-britania-soft, escova-rotativa-mondial); comissão não conferida para todos"
-        },
-        "concorrencia": {
-          "nome": "Concorrência estimada",
-          "pts": null,
-          "max": 15,
-          "motivo": "sem dado: 1ª página do Google ainda não analisada"
-        },
-        "especificidade": {
-          "nome": "Especificidade (cauda longa)",
-          "pts": 4,
-          "max": 10,
-          "motivo": "2 palavra(s) com significado"
-        },
-        "clareza": {
-          "nome": "Intenção de busca clara",
-          "pts": 10,
-          "max": 10,
-          "motivo": "intenção comercial clara"
-        },
-        "nicho": {
-          "nome": "Adequação ao nicho",
-          "pts": 10,
-          "max": 10,
-          "motivo": "combina com Cuidados › Secadores, escovas e pranchas"
-        },
-        "originalidade": {
-          "nome": "Chance de conteúdo original",
-          "pts": null,
-          "max": 10,
-          "motivo": "sem dado: falta definir o ângulo e analisar o que falta nos concorrentes"
-        }
-      },
-      "canibaliza": [],
-      "proximoDe": [],
-      "complementa": [],
-      "linksInternos": [
-        {
-          "titulo": "Hidratante corporal pós-treino: pele macia sem grudar na roupa",
-          "url": "/cuidados/hidratante-corporal-pos-treino/"
-        },
-        {
-          "titulo": "Maquiagem que resiste ao suor: truques para treinar sem derreter",
-          "url": "/cuidados/maquiagem-que-resiste-ao-suor/"
-        },
-        {
-          "titulo": "Como cuidar do cabelo depois do treino sem ressecar os fios",
-          "url": "/cuidados/como-cuidar-do-cabelo-depois-do-treino/"
-        },
-        {
-          "titulo": "Loja: Secadores, escovas e pranchas",
-          "url": "/loja/cuidados/#secadores-e-escovas"
-        }
-      ],
-      "produtosSugeridos": [
-        "escova-secadora-britania-soft",
-        "escova-rotativa-mondial"
       ],
       "fontes": [
         "ideia editorial (sem dado de busca)"
@@ -426,7 +334,7 @@
       "nota": 61,
       "confianca": 70,
       "prioridade": "Média",
-      "justificativa": "Complementa \"Top de academia e sustentação: como escolher o ideal\". Tema próximo de \"Top de academia e sustentação: como escolher o ideal\": precisa de ângulo diferente e link entre os dois. Forte em: potencial de monetização, adequação ao nicho. Fraco em: intenção comercial, intenção de busca clara. Sem dado: interesse e crescimento, concorrência estimada.",
+      "justificativa": "Complementa \"Top de academia e sustentação: como escolher o ideal\". Tema próximo de \"Conjunto fitness feminino: looks práticos e estilosos para o treino\": precisa de ângulo diferente e link entre os dois. Forte em: potencial de monetização, adequação ao nicho. Fraco em: intenção comercial, intenção de busca clara. Sem dado: interesse e crescimento, concorrência estimada.",
       "criterios": {
         "interesse": {
           "nome": "Interesse e crescimento",
@@ -479,6 +387,7 @@
       },
       "canibaliza": [],
       "proximoDe": [
+        "conjunto-fitness-feminino",
         "top-de-academia-sustentacao"
       ],
       "complementa": [
@@ -486,16 +395,16 @@
       ],
       "linksInternos": [
         {
+          "titulo": "Conjunto fitness feminino: looks práticos e estilosos para o treino",
+          "url": "/estilo/conjunto-fitness-feminino/"
+        },
+        {
           "titulo": "Top de academia e sustentação: como escolher o ideal",
           "url": "/estilo/top-de-academia-sustentacao/"
         },
         {
-          "titulo": "Tênis de corrida para iniciantes: como escolher o primeiro par",
-          "url": "/estilo/tenis-de-corrida-para-iniciantes/"
-        },
-        {
-          "titulo": "Bolsa para academia e trabalho: como escolher o modelo ideal",
-          "url": "/estilo/bolsa-para-academia-e-trabalho/"
+          "titulo": "Boné e viseira para corrida: como escolher o ideal",
+          "url": "/estilo/bone-e-viseira-para-corrida/"
         },
         {
           "titulo": "Loja: Tops",
@@ -509,6 +418,111 @@
         "kit-3-tops-com-bojo",
         "top-froog-alta-sustentacao",
         "kit-4-tops-bojo-sem-costura"
+      ],
+      "fontes": [
+        "ideia editorial (sem dado de busca)"
+      ]
+    },
+    {
+      "id": "camiseta-com-protecao-uv-para-correr",
+      "keyword": "camiseta com proteção uv para correr",
+      "titulo": null,
+      "status": "nova",
+      "categoria": "estilo",
+      "subcategoria": "camisetas-e-blusas",
+      "cluster": "Estilo › Camisetas e blusas",
+      "tipo": "indefinido",
+      "intencao": "indefinida",
+      "tendencia": "sem dado",
+      "volume": "sem dado",
+      "concorrencia": "sem dado",
+      "monetizacao": "alta",
+      "nota": 67,
+      "confianca": 60,
+      "prioridade": "Média (confirmar dados)",
+      "justificativa": "Complementa \"Camiseta Dry Fit Feminina: Como Escolher o Modelo Ideal\". Tema próximo de \"Camiseta Dry Fit Feminina: Como Escolher o Modelo Ideal\": precisa de ângulo diferente e link entre os dois. Forte em: potencial de monetização, adequação ao nicho. Fraco em: intenção comercial, intenção de busca clara. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.",
+      "criterios": {
+        "interesse": {
+          "nome": "Interesse e crescimento",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: falta Trends, volume ou Search Console"
+        },
+        "comercial": {
+          "nome": "Intenção comercial",
+          "pts": 5,
+          "max": 15,
+          "motivo": "intenção indefinida"
+        },
+        "monetizacao": {
+          "nome": "Potencial de monetização",
+          "pts": 15,
+          "max": 15,
+          "motivo": "8 produto(s) da loja ligados ao tema (ex.: camiseta-raglan-uv-voker, camiseta-termica-uv-feminina, blusa-dry-fit-uv-feminina); comissão não conferida para todos"
+        },
+        "concorrencia": {
+          "nome": "Concorrência estimada",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: 1ª página do Google ainda não analisada"
+        },
+        "especificidade": {
+          "nome": "Especificidade (cauda longa)",
+          "pts": 7,
+          "max": 10,
+          "motivo": "3 palavra(s) com significado"
+        },
+        "clareza": {
+          "nome": "Intenção de busca clara",
+          "pts": 3,
+          "max": 10,
+          "motivo": "termo amplo: não dá pra saber o que a pessoa quer"
+        },
+        "nicho": {
+          "nome": "Adequação ao nicho",
+          "pts": 10,
+          "max": 10,
+          "motivo": "combina com Estilo › Camisetas e blusas"
+        },
+        "originalidade": {
+          "nome": "Chance de conteúdo original",
+          "pts": null,
+          "max": 10,
+          "motivo": "sem dado: falta definir o ângulo e analisar o que falta nos concorrentes"
+        }
+      },
+      "canibaliza": [],
+      "proximoDe": [
+        "camiseta-dry-fit-feminina"
+      ],
+      "complementa": [
+        "camiseta-dry-fit-feminina"
+      ],
+      "linksInternos": [
+        {
+          "titulo": "Camiseta Dry Fit Feminina: Como Escolher o Modelo Ideal",
+          "url": "/estilo/camiseta-dry-fit-feminina/"
+        },
+        {
+          "titulo": "Boné e viseira para corrida: como escolher o ideal",
+          "url": "/estilo/bone-e-viseira-para-corrida/"
+        },
+        {
+          "titulo": "Jaqueta corta-vento para corrida: como escolher e treinar com estilo",
+          "url": "/estilo/jaqueta-corta-vento-para-corrida/"
+        },
+        {
+          "titulo": "Loja: Camisetas e blusas",
+          "url": "/loja/estilo/#camisetas-e-blusas"
+        }
+      ],
+      "produtosSugeridos": [
+        "camiseta-raglan-uv-voker",
+        "camiseta-termica-uv-feminina",
+        "blusa-dry-fit-uv-feminina",
+        "jaqueta-ziper-uv",
+        "viseira-4f-esportiva",
+        "bone-dry-fit-uv"
       ],
       "fontes": [
         "ideia editorial (sem dado de busca)"
@@ -595,12 +609,12 @@
           "url": "/estilo/tenis-de-corrida-para-iniciantes/"
         },
         {
-          "titulo": "Bolsa para academia e trabalho: como escolher o modelo ideal",
-          "url": "/estilo/bolsa-para-academia-e-trabalho/"
+          "titulo": "Boné e viseira para corrida: como escolher o ideal",
+          "url": "/estilo/bone-e-viseira-para-corrida/"
         },
         {
-          "titulo": "Top de academia e sustentação: como escolher o ideal",
-          "url": "/estilo/top-de-academia-sustentacao/"
+          "titulo": "Camiseta Dry Fit Feminina: Como Escolher o Modelo Ideal",
+          "url": "/estilo/camiseta-dry-fit-feminina/"
         },
         {
           "titulo": "Loja: Tênis",
@@ -701,12 +715,12 @@
           "url": "/treino/creatina-como-escolher/"
         },
         {
-          "titulo": "Pilates em Casa com Bola: Guia Prático para Começar",
-          "url": "/treino/pilates-em-casa-com-bola/"
+          "titulo": "Banco de Supino para Casa: Como Escolher e Treinar com Segurança",
+          "url": "/treino/banco-de-supino-para-casa/"
         },
         {
-          "titulo": "Mini band no treino de pernas: como usar e escolher a sua",
-          "url": "/treino/mini-band-treino-de-pernas/"
+          "titulo": "Meia bola bosu para que serve? Guia de treino e benefícios em casa",
+          "url": "/treino/meia-bola-bosu-para-que-serve/"
         },
         {
           "titulo": "Loja: Suplementos",
@@ -740,7 +754,7 @@
       "nota": 56,
       "confianca": 68,
       "prioridade": "Média (confirmar dados)",
-      "justificativa": "Complementa \"Legging que não fica transparente: como escolher a calça ideal\". Tema próximo de \"Bolsa para academia e trabalho: como escolher o modelo ideal\": precisa de ângulo diferente e link entre os dois. Forte em: potencial de monetização, adequação ao nicho. Fraco em: interesse e crescimento, intenção comercial, intenção de busca clara. Sem dado: concorrência estimada, chance de conteúdo original.",
+      "justificativa": "Complementa \"Legging que não fica transparente: como escolher a calça ideal\". Tema próximo de \"Boné e viseira para corrida: como escolher o ideal\": precisa de ângulo diferente e link entre os dois. Forte em: potencial de monetização, adequação ao nicho. Fraco em: interesse e crescimento, intenção comercial, intenção de busca clara. Sem dado: concorrência estimada, chance de conteúdo original.",
       "criterios": {
         "interesse": {
           "nome": "Interesse e crescimento",
@@ -793,6 +807,12 @@
       },
       "canibaliza": [],
       "proximoDe": [
+        "bone-e-viseira-para-corrida",
+        "camiseta-dry-fit-feminina",
+        "shorts-de-academia-que-nao-sobe",
+        "look-de-academia-para-o-calor",
+        "jaqueta-corta-vento-para-corrida",
+        "conjunto-fitness-feminino",
         "bolsa-para-academia-e-trabalho",
         "legging-que-nao-fica-transparente"
       ],
@@ -805,12 +825,12 @@
           "url": "/estilo/legging-que-nao-fica-transparente/"
         },
         {
-          "titulo": "Tênis de corrida para iniciantes: como escolher o primeiro par",
-          "url": "/estilo/tenis-de-corrida-para-iniciantes/"
+          "titulo": "Boné e viseira para corrida: como escolher o ideal",
+          "url": "/estilo/bone-e-viseira-para-corrida/"
         },
         {
-          "titulo": "Bolsa para academia e trabalho: como escolher o modelo ideal",
-          "url": "/estilo/bolsa-para-academia-e-trabalho/"
+          "titulo": "Camiseta Dry Fit Feminina: Como Escolher o Modelo Ideal",
+          "url": "/estilo/camiseta-dry-fit-feminina/"
         },
         {
           "titulo": "Loja: Leggings",
@@ -830,107 +850,6 @@
       ]
     },
     {
-      "id": "camiseta-com-protecao-uv-para-correr",
-      "keyword": "camiseta com proteção uv para correr",
-      "titulo": null,
-      "status": "nova",
-      "categoria": "estilo",
-      "subcategoria": "camisetas-e-blusas",
-      "cluster": "Estilo › Camisetas e blusas",
-      "tipo": "indefinido",
-      "intencao": "indefinida",
-      "tendencia": "sem dado",
-      "volume": "sem dado",
-      "concorrencia": "sem dado",
-      "monetizacao": "alta",
-      "nota": 67,
-      "confianca": 60,
-      "prioridade": "Média (confirmar dados)",
-      "justificativa": "Forte em: potencial de monetização, adequação ao nicho. Fraco em: intenção comercial, intenção de busca clara. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.",
-      "criterios": {
-        "interesse": {
-          "nome": "Interesse e crescimento",
-          "pts": null,
-          "max": 15,
-          "motivo": "sem dado: falta Trends, volume ou Search Console"
-        },
-        "comercial": {
-          "nome": "Intenção comercial",
-          "pts": 5,
-          "max": 15,
-          "motivo": "intenção indefinida"
-        },
-        "monetizacao": {
-          "nome": "Potencial de monetização",
-          "pts": 15,
-          "max": 15,
-          "motivo": "8 produto(s) da loja ligados ao tema (ex.: camiseta-raglan-uv-voker, camiseta-termica-uv-feminina, blusa-dry-fit-uv-feminina); comissão não conferida para todos"
-        },
-        "concorrencia": {
-          "nome": "Concorrência estimada",
-          "pts": null,
-          "max": 15,
-          "motivo": "sem dado: 1ª página do Google ainda não analisada"
-        },
-        "especificidade": {
-          "nome": "Especificidade (cauda longa)",
-          "pts": 7,
-          "max": 10,
-          "motivo": "3 palavra(s) com significado"
-        },
-        "clareza": {
-          "nome": "Intenção de busca clara",
-          "pts": 3,
-          "max": 10,
-          "motivo": "termo amplo: não dá pra saber o que a pessoa quer"
-        },
-        "nicho": {
-          "nome": "Adequação ao nicho",
-          "pts": 10,
-          "max": 10,
-          "motivo": "combina com Estilo › Camisetas e blusas"
-        },
-        "originalidade": {
-          "nome": "Chance de conteúdo original",
-          "pts": null,
-          "max": 10,
-          "motivo": "sem dado: falta definir o ângulo e analisar o que falta nos concorrentes"
-        }
-      },
-      "canibaliza": [],
-      "proximoDe": [],
-      "complementa": [],
-      "linksInternos": [
-        {
-          "titulo": "Tênis de corrida para iniciantes: como escolher o primeiro par",
-          "url": "/estilo/tenis-de-corrida-para-iniciantes/"
-        },
-        {
-          "titulo": "Bolsa para academia e trabalho: como escolher o modelo ideal",
-          "url": "/estilo/bolsa-para-academia-e-trabalho/"
-        },
-        {
-          "titulo": "Top de academia e sustentação: como escolher o ideal",
-          "url": "/estilo/top-de-academia-sustentacao/"
-        },
-        {
-          "titulo": "Loja: Camisetas e blusas",
-          "url": "/loja/estilo/#camisetas-e-blusas"
-        }
-      ],
-      "produtosSugeridos": [
-        "camiseta-raglan-uv-voker",
-        "camiseta-termica-uv-feminina",
-        "blusa-dry-fit-uv-feminina",
-        "jaqueta-ziper-uv",
-        "viseira-4f-esportiva",
-        "bone-dry-fit-uv"
-      ],
-      "fontes": [
-        "ideia editorial (sem dado de busca)"
-      ]
-    },
-    {
       "id": "esmalte-em-gel-em-casa-para-iniciantes",
       "keyword": "esmalte em gel em casa para iniciantes",
       "titulo": null,
@@ -947,7 +866,7 @@
       "nota": 62,
       "confianca": 60,
       "prioridade": "Média (confirmar dados)",
-      "justificativa": "Tema próximo de \"Halteres para treinar em casa: como escolher o peso ideal\": precisa de ângulo diferente e link entre os dois. Forte em: especificidade (cauda longa), adequação ao nicho. Fraco em: intenção comercial, intenção de busca clara. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.",
+      "justificativa": "Tema próximo de \"Banco de Supino para Casa: Como Escolher e Treinar com Segurança\": precisa de ângulo diferente e link entre os dois. Forte em: especificidade (cauda longa), adequação ao nicho. Fraco em: intenção comercial, intenção de busca clara. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.",
       "criterios": {
         "interesse": {
           "nome": "Interesse e crescimento",
@@ -1000,22 +919,27 @@
       },
       "canibaliza": [],
       "proximoDe": [
+        "banco-de-supino-para-casa",
+        "treino-com-elastico-para-iniciantes",
+        "step-para-treino-aerobico-em-casa",
+        "bicicleta-ergometrica-para-casa",
+        "corda-de-pular-para-iniciantes",
         "halteres-para-treinar-em-casa",
         "como-montar-uma-academia-em-casa-com-pouco-dinheiro"
       ],
       "complementa": [],
       "linksInternos": [
         {
-          "titulo": "Tênis de corrida para iniciantes: como escolher o primeiro par",
-          "url": "/estilo/tenis-de-corrida-para-iniciantes/"
+          "titulo": "Treino com elástico para iniciantes: guia para o corpo todo",
+          "url": "/treino/treino-com-elastico-para-iniciantes/"
         },
         {
-          "titulo": "Halteres para treinar em casa: como escolher o peso ideal",
-          "url": "/treino/halteres-para-treinar-em-casa/"
+          "titulo": "Step para treino aeróbico em casa: como escolher e começar",
+          "url": "/treino/step-para-treino-aerobico-em-casa/"
         },
         {
-          "titulo": "Whey protein para iniciantes: como ler o rótulo e escolher o seu",
-          "url": "/treino/whey-protein-para-iniciantes/"
+          "titulo": "Corda de pular para iniciantes: o guia para o cardio perfeito em casa",
+          "url": "/treino/corda-de-pular-para-iniciantes/"
         },
         {
           "titulo": "Loja: Unhas",
@@ -1048,7 +972,7 @@
       "nota": 20,
       "confianca": 60,
       "prioridade": "Fora das regras",
-      "justificativa": "Tema próximo de \"Top de academia e sustentação: como escolher o ideal\": precisa de ângulo diferente e link entre os dois. Fraco em: intenção comercial, potencial de monetização, intenção de busca clara, adequação ao nicho. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.",
+      "justificativa": "Tema próximo de \"Shorts de academia que não sobe: como escolher e treinar sem incômodo\": precisa de ângulo diferente e link entre os dois. Fraco em: intenção comercial, potencial de monetização, intenção de busca clara, adequação ao nicho. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.",
       "criterios": {
         "interesse": {
           "nome": "Interesse e crescimento",
@@ -1101,6 +1025,9 @@
       },
       "canibaliza": [],
       "proximoDe": [
+        "shorts-de-academia-que-nao-sobe",
+        "jaqueta-corta-vento-para-corrida",
+        "conjunto-fitness-feminino",
         "top-de-academia-sustentacao",
         "short-saia-fitness",
         "body-splash-para-academia"
@@ -1184,6 +1111,10 @@
         "top-de-academia-sustentacao"
       ],
       "proximoDe": [
+        "banco-de-supino-para-casa",
+        "camiseta-dry-fit-feminina",
+        "kit-higiene-academia",
+        "colchonete-ou-tapete-de-yoga",
         "maquiagem-que-resiste-ao-suor",
         "bolsa-para-academia-e-trabalho",
         "halteres-para-treinar-em-casa",
@@ -1193,16 +1124,16 @@
       "complementa": [],
       "linksInternos": [
         {
+          "titulo": "Conjunto fitness feminino: looks práticos e estilosos para o treino",
+          "url": "/estilo/conjunto-fitness-feminino/"
+        },
+        {
+          "titulo": "Como evitar espinhas causadas pelo suor: Guia prático e eficaz",
+          "url": "/cuidados/como-evitar-espinhas-causadas-pelo-suor/"
+        },
+        {
           "titulo": "Halteres para treinar em casa: como escolher o peso ideal",
           "url": "/treino/halteres-para-treinar-em-casa/"
-        },
-        {
-          "titulo": "Tênis de corrida para iniciantes: como escolher o primeiro par",
-          "url": "/estilo/tenis-de-corrida-para-iniciantes/"
-        },
-        {
-          "titulo": "Bolsa para academia e trabalho: como escolher o modelo ideal",
-          "url": "/estilo/bolsa-para-academia-e-trabalho/"
         },
         {
           "titulo": "Loja: Tops",
@@ -1216,6 +1147,105 @@
         "kit-3-tops-com-bojo",
         "top-froog-alta-sustentacao",
         "kit-4-tops-bojo-sem-costura"
+      ],
+      "fontes": [
+        "ideia editorial (sem dado de busca)"
+      ]
+    },
+    {
+      "id": "escova-secadora-vale-a-pena",
+      "keyword": "escova secadora vale a pena",
+      "titulo": null,
+      "status": "nova",
+      "categoria": "cuidados",
+      "subcategoria": "secadores-e-escovas",
+      "cluster": "Cuidados › Secadores, escovas e pranchas",
+      "tipo": "compra",
+      "intencao": "comercial",
+      "tendencia": "sem dado",
+      "volume": "sem dado",
+      "concorrencia": "sem dado",
+      "monetizacao": "média",
+      "nota": 77,
+      "confianca": 60,
+      "prioridade": "Não publicar: já existe artigo",
+      "justificativa": "Repetiria \"Escova secadora para o pós-treino: saia pronta da academia em minutos\". Forte em: intenção comercial, intenção de busca clara, adequação ao nicho. Sem dado: interesse e crescimento, concorrência estimada, chance de conteúdo original.",
+      "criterios": {
+        "interesse": {
+          "nome": "Interesse e crescimento",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: falta Trends, volume ou Search Console"
+        },
+        "comercial": {
+          "nome": "Intenção comercial",
+          "pts": 13,
+          "max": 15,
+          "motivo": "intenção comercial"
+        },
+        "monetizacao": {
+          "nome": "Potencial de monetização",
+          "pts": 9,
+          "max": 15,
+          "motivo": "2 produto(s) da loja ligados ao tema (ex.: escova-secadora-britania-soft, escova-rotativa-mondial); comissão não conferida para todos"
+        },
+        "concorrencia": {
+          "nome": "Concorrência estimada",
+          "pts": null,
+          "max": 15,
+          "motivo": "sem dado: 1ª página do Google ainda não analisada"
+        },
+        "especificidade": {
+          "nome": "Especificidade (cauda longa)",
+          "pts": 4,
+          "max": 10,
+          "motivo": "2 palavra(s) com significado"
+        },
+        "clareza": {
+          "nome": "Intenção de busca clara",
+          "pts": 10,
+          "max": 10,
+          "motivo": "intenção comercial clara"
+        },
+        "nicho": {
+          "nome": "Adequação ao nicho",
+          "pts": 10,
+          "max": 10,
+          "motivo": "combina com Cuidados › Secadores, escovas e pranchas"
+        },
+        "originalidade": {
+          "nome": "Chance de conteúdo original",
+          "pts": null,
+          "max": 10,
+          "motivo": "sem dado: falta definir o ângulo e analisar o que falta nos concorrentes"
+        }
+      },
+      "canibaliza": [
+        "escova-secadora-para-o-pos-treino"
+      ],
+      "proximoDe": [],
+      "complementa": [],
+      "linksInternos": [
+        {
+          "titulo": "Cuidados com as Mãos na Musculação: Evite Calos e Ressecamento",
+          "url": "/cuidados/cuidados-com-as-maos-musculacao/"
+        },
+        {
+          "titulo": "Cuidados Com a Pele Depois da Academia: Guia para Acalmar e Hidratar",
+          "url": "/cuidados/cuidados-com-a-pele-depois-da-academia/"
+        },
+        {
+          "titulo": "Como Proteger o Cabelo do Sol e da Piscina ao Treinar",
+          "url": "/cuidados/como-proteger-o-cabelo-do-sol-e-da-piscina/"
+        },
+        {
+          "titulo": "Loja: Secadores, escovas e pranchas",
+          "url": "/loja/cuidados/#secadores-e-escovas"
+        }
+      ],
+      "produtosSugeridos": [
+        "escova-secadora-britania-soft",
+        "escova-rotativa-mondial"
       ],
       "fontes": [
         "ideia editorial (sem dado de busca)"
@@ -1296,16 +1326,16 @@
       "complementa": [],
       "linksInternos": [
         {
-          "titulo": "Tênis de corrida para iniciantes: como escolher o primeiro par",
-          "url": "/estilo/tenis-de-corrida-para-iniciantes/"
+          "titulo": "Shorts de academia que não sobe: como escolher e treinar sem incômodo",
+          "url": "/estilo/shorts-de-academia-que-nao-sobe/"
         },
         {
-          "titulo": "Bolsa para academia e trabalho: como escolher o modelo ideal",
-          "url": "/estilo/bolsa-para-academia-e-trabalho/"
+          "titulo": "Boné e viseira para corrida: como escolher o ideal",
+          "url": "/estilo/bone-e-viseira-para-corrida/"
         },
         {
-          "titulo": "Top de academia e sustentação: como escolher o ideal",
-          "url": "/estilo/top-de-academia-sustentacao/"
+          "titulo": "Camiseta Dry Fit Feminina: Como Escolher o Modelo Ideal",
+          "url": "/estilo/camiseta-dry-fit-feminina/"
         },
         {
           "titulo": "Loja: Leggings",
@@ -1399,16 +1429,16 @@
       "complementa": [],
       "linksInternos": [
         {
-          "titulo": "Pilates em Casa com Bola: Guia Prático para Começar",
-          "url": "/treino/pilates-em-casa-com-bola/"
+          "titulo": "Banco de Supino para Casa: Como Escolher e Treinar com Segurança",
+          "url": "/treino/banco-de-supino-para-casa/"
         },
         {
-          "titulo": "Mini band no treino de pernas: como usar e escolher a sua",
-          "url": "/treino/mini-band-treino-de-pernas/"
+          "titulo": "Meia bola bosu para que serve? Guia de treino e benefícios em casa",
+          "url": "/treino/meia-bola-bosu-para-que-serve/"
         },
         {
-          "titulo": "Halteres para treinar em casa: como escolher o peso ideal",
-          "url": "/treino/halteres-para-treinar-em-casa/"
+          "titulo": "Treino com elástico para iniciantes: guia para o corpo todo",
+          "url": "/treino/treino-com-elastico-para-iniciantes/"
         },
         {
           "titulo": "Loja: Suplementos",
@@ -1496,21 +1526,24 @@
         "tenis-de-corrida-para-iniciantes"
       ],
       "proximoDe": [
+        "bone-e-viseira-para-corrida",
+        "meia-de-compressao-para-corrida",
+        "jaqueta-corta-vento-para-corrida",
         "top-de-academia-sustentacao"
       ],
       "complementa": [],
       "linksInternos": [
         {
-          "titulo": "Top de academia e sustentação: como escolher o ideal",
-          "url": "/estilo/top-de-academia-sustentacao/"
+          "titulo": "Boné e viseira para corrida: como escolher o ideal",
+          "url": "/estilo/bone-e-viseira-para-corrida/"
         },
         {
-          "titulo": "Bolsa para academia e trabalho: como escolher o modelo ideal",
-          "url": "/estilo/bolsa-para-academia-e-trabalho/"
+          "titulo": "Meia de compressão para corrida: para que serve e como escolher",
+          "url": "/estilo/meia-de-compressao-para-corrida/"
         },
         {
-          "titulo": "Short saia fitness: como escolher e usar no treino e no verão",
-          "url": "/estilo/short-saia-fitness/"
+          "titulo": "Jaqueta corta-vento para corrida: como escolher e treinar com estilo",
+          "url": "/estilo/jaqueta-corta-vento-para-corrida/"
         },
         {
           "titulo": "Loja: Tênis",
@@ -1604,16 +1637,16 @@
       "complementa": [],
       "linksInternos": [
         {
-          "titulo": "Pilates em Casa com Bola: Guia Prático para Começar",
-          "url": "/treino/pilates-em-casa-com-bola/"
+          "titulo": "Banco de Supino para Casa: Como Escolher e Treinar com Segurança",
+          "url": "/treino/banco-de-supino-para-casa/"
         },
         {
-          "titulo": "Mini band no treino de pernas: como usar e escolher a sua",
-          "url": "/treino/mini-band-treino-de-pernas/"
+          "titulo": "Meia bola bosu para que serve? Guia de treino e benefícios em casa",
+          "url": "/treino/meia-bola-bosu-para-que-serve/"
         },
         {
-          "titulo": "Halteres para treinar em casa: como escolher o peso ideal",
-          "url": "/treino/halteres-para-treinar-em-casa/"
+          "titulo": "Treino com elástico para iniciantes: guia para o corpo todo",
+          "url": "/treino/treino-com-elastico-para-iniciantes/"
         },
         {
           "titulo": "Loja: Suplementos",
@@ -1632,9 +1665,110 @@
   ],
   "linksPublicados": [
     {
-      "slug": "hidratante-corporal-pos-treino",
-      "titulo": "Hidratante corporal pós-treino: pele macia sem grudar na roupa",
+      "slug": "banco-de-supino-para-casa",
+      "titulo": "Banco de Supino para Casa: Como Escolher e Treinar com Segurança",
       "deveLigarPara": [
+        {
+          "slug": "halteres-para-treinar-em-casa",
+          "titulo": "Halteres para treinar em casa: como escolher o peso ideal",
+          "jaTemLink": true
+        },
+        {
+          "slug": "barra-fixa-de-porta",
+          "titulo": "Barra fixa de porta: como escolher, medir e treinar com segurança",
+          "jaTemLink": false
+        },
+        {
+          "slug": "como-montar-uma-academia-em-casa-com-pouco-dinheiro",
+          "titulo": "Como montar uma academia em casa com pouco dinheiro: itens essenciais",
+          "jaTemLink": true
+        },
+        {
+          "slug": "treino-com-elastico-para-iniciantes",
+          "titulo": "Treino com elástico para iniciantes: guia para o corpo todo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "colchonete-ou-tapete-de-yoga",
+          "titulo": "Colchonete ou tapete de yoga: qual escolher para treinar em casa?",
+          "jaTemLink": false
+        },
+        {
+          "slug": "mini-band-treino-de-pernas",
+          "titulo": "Mini band no treino de pernas: como usar e escolher a sua",
+          "jaTemLink": false
+        },
+        {
+          "slug": "creatina-como-escolher",
+          "titulo": "Creatina: o que é, como escolher e os cuidados antes de começar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "meia-bola-bosu-para-que-serve",
+          "titulo": "Meia bola bosu para que serve? Guia de treino e benefícios em casa",
+          "jaTemLink": false
+        },
+        {
+          "slug": "step-para-treino-aerobico-em-casa",
+          "titulo": "Step para treino aeróbico em casa: como escolher e começar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "bicicleta-ergometrica-para-casa",
+          "titulo": "Bicicleta ergométrica para casa: como escolher e começar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "corda-de-pular-para-iniciantes",
+          "titulo": "Corda de pular para iniciantes: o guia para o cardio perfeito em casa",
+          "jaTemLink": false
+        },
+        {
+          "slug": "pilates-em-casa-com-bola",
+          "titulo": "Pilates em Casa com Bola: Guia Prático para Começar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "whey-protein-para-iniciantes",
+          "titulo": "Whey protein para iniciantes: como ler o rótulo e escolher o seu",
+          "jaTemLink": true
+        }
+      ]
+    },
+    {
+      "slug": "cuidados-com-as-maos-musculacao",
+      "titulo": "Cuidados com as Mãos na Musculação: Evite Calos e Ressecamento",
+      "deveLigarPara": [
+        {
+          "slug": "banho-relaxante-pos-treino",
+          "titulo": "Banho Relaxante Pós-Treino: Guia de Autocuidado e Recuperação",
+          "jaTemLink": false
+        },
+        {
+          "slug": "cuidados-com-a-pele-depois-da-academia",
+          "titulo": "Cuidados Com a Pele Depois da Academia: Guia para Acalmar e Hidratar",
+          "jaTemLink": true
+        },
+        {
+          "slug": "como-evitar-espinhas-causadas-pelo-suor",
+          "titulo": "Como evitar espinhas causadas pelo suor: Guia prático e eficaz",
+          "jaTemLink": false
+        },
+        {
+          "slug": "hidratante-corporal-pos-treino",
+          "titulo": "Hidratante corporal pós-treino: pele macia sem grudar na roupa",
+          "jaTemLink": true
+        },
+        {
+          "slug": "como-cuidar-do-cabelo-depois-do-treino",
+          "titulo": "Como cuidar do cabelo depois do treino sem ressecar os fios",
+          "jaTemLink": false
+        },
+        {
+          "slug": "kit-higiene-academia",
+          "titulo": "Kit higiene academia: o que levar para um pós-treino prático",
+          "jaTemLink": true
+        },
         {
           "slug": "skincare-para-quem-treina",
           "titulo": "Skincare para quem treina: rotina prática antes e depois",
@@ -1646,6 +1780,625 @@
           "jaTemLink": false
         },
         {
+          "slug": "protetor-solar-para-treinar-no-verao",
+          "titulo": "Protetor solar para treinar no verão: como escolher e usar sem derreter no suor",
+          "jaTemLink": false
+        },
+        {
+          "slug": "como-proteger-o-cabelo-do-sol-e-da-piscina",
+          "titulo": "Como Proteger o Cabelo do Sol e da Piscina ao Treinar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "escova-secadora-para-o-pos-treino",
+          "titulo": "Escova secadora para o pós-treino: saia pronta da academia em minutos",
+          "jaTemLink": false
+        },
+        {
+          "slug": "body-splash-para-academia",
+          "titulo": "Body splash para academia: como usar depois do treino",
+          "jaTemLink": false
+        },
+        {
+          "slug": "creatina-como-escolher",
+          "titulo": "Creatina: o que é, como escolher e os cuidados antes de começar",
+          "jaTemLink": false
+        }
+      ]
+    },
+    {
+      "slug": "bone-e-viseira-para-corrida",
+      "titulo": "Boné e viseira para corrida: como escolher o ideal",
+      "deveLigarPara": [
+        {
+          "slug": "look-de-academia-para-o-calor",
+          "titulo": "Look de academia para o calor: Guia para treinar com frescor e estilo",
+          "jaTemLink": true
+        },
+        {
+          "slug": "meia-de-compressao-para-corrida",
+          "titulo": "Meia de compressão para corrida: para que serve e como escolher",
+          "jaTemLink": true
+        },
+        {
+          "slug": "jaqueta-corta-vento-para-corrida",
+          "titulo": "Jaqueta corta-vento para corrida: como escolher e treinar com estilo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "bolsa-para-academia-e-trabalho",
+          "titulo": "Bolsa para academia e trabalho: como escolher o modelo ideal",
+          "jaTemLink": false
+        },
+        {
+          "slug": "top-de-academia-sustentacao",
+          "titulo": "Top de academia e sustentação: como escolher o ideal",
+          "jaTemLink": false
+        },
+        {
+          "slug": "camiseta-dry-fit-feminina",
+          "titulo": "Camiseta Dry Fit Feminina: Como Escolher o Modelo Ideal",
+          "jaTemLink": true
+        },
+        {
+          "slug": "shorts-de-academia-que-nao-sobe",
+          "titulo": "Shorts de academia que não sobe: como escolher e treinar sem incômodo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "conjunto-fitness-feminino",
+          "titulo": "Conjunto fitness feminino: looks práticos e estilosos para o treino",
+          "jaTemLink": false
+        },
+        {
+          "slug": "tenis-de-corrida-para-iniciantes",
+          "titulo": "Tênis de corrida para iniciantes: como escolher o primeiro par",
+          "jaTemLink": true
+        },
+        {
+          "slug": "short-saia-fitness",
+          "titulo": "Short saia fitness: como escolher e usar no treino e no verão",
+          "jaTemLink": false
+        },
+        {
+          "slug": "legging-que-nao-fica-transparente",
+          "titulo": "Legging que não fica transparente: como escolher a calça ideal",
+          "jaTemLink": false
+        }
+      ]
+    },
+    {
+      "slug": "meia-bola-bosu-para-que-serve",
+      "titulo": "Meia bola bosu para que serve? Guia de treino e benefícios em casa",
+      "deveLigarPara": [
+        {
+          "slug": "pilates-em-casa-com-bola",
+          "titulo": "Pilates em Casa com Bola: Guia Prático para Começar",
+          "jaTemLink": true
+        },
+        {
+          "slug": "corda-de-pular-para-iniciantes",
+          "titulo": "Corda de pular para iniciantes: o guia para o cardio perfeito em casa",
+          "jaTemLink": false
+        },
+        {
+          "slug": "colchonete-ou-tapete-de-yoga",
+          "titulo": "Colchonete ou tapete de yoga: qual escolher para treinar em casa?",
+          "jaTemLink": true
+        },
+        {
+          "slug": "mini-band-treino-de-pernas",
+          "titulo": "Mini band no treino de pernas: como usar e escolher a sua",
+          "jaTemLink": false
+        },
+        {
+          "slug": "treino-com-elastico-para-iniciantes",
+          "titulo": "Treino com elástico para iniciantes: guia para o corpo todo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "step-para-treino-aerobico-em-casa",
+          "titulo": "Step para treino aeróbico em casa: como escolher e começar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "barra-fixa-de-porta",
+          "titulo": "Barra fixa de porta: como escolher, medir e treinar com segurança",
+          "jaTemLink": false
+        },
+        {
+          "slug": "como-montar-uma-academia-em-casa-com-pouco-dinheiro",
+          "titulo": "Como montar uma academia em casa com pouco dinheiro: itens essenciais",
+          "jaTemLink": true
+        },
+        {
+          "slug": "meia-de-compressao-para-corrida",
+          "titulo": "Meia de compressão para corrida: para que serve e como escolher",
+          "jaTemLink": false
+        },
+        {
+          "slug": "banco-de-supino-para-casa",
+          "titulo": "Banco de Supino para Casa: Como Escolher e Treinar com Segurança",
+          "jaTemLink": false
+        },
+        {
+          "slug": "bicicleta-ergometrica-para-casa",
+          "titulo": "Bicicleta ergométrica para casa: como escolher e começar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "halteres-para-treinar-em-casa",
+          "titulo": "Halteres para treinar em casa: como escolher o peso ideal",
+          "jaTemLink": true
+        },
+        {
+          "slug": "whey-protein-para-iniciantes",
+          "titulo": "Whey protein para iniciantes: como ler o rótulo e escolher o seu",
+          "jaTemLink": true
+        },
+        {
+          "slug": "creatina-como-escolher",
+          "titulo": "Creatina: o que é, como escolher e os cuidados antes de começar",
+          "jaTemLink": false
+        }
+      ]
+    },
+    {
+      "slug": "cuidados-com-a-pele-depois-da-academia",
+      "titulo": "Cuidados Com a Pele Depois da Academia: Guia para Acalmar e Hidratar",
+      "deveLigarPara": [
+        {
+          "slug": "como-evitar-espinhas-causadas-pelo-suor",
+          "titulo": "Como evitar espinhas causadas pelo suor: Guia prático e eficaz",
+          "jaTemLink": true
+        },
+        {
+          "slug": "skincare-para-quem-treina",
+          "titulo": "Skincare para quem treina: rotina prática antes e depois",
+          "jaTemLink": true
+        },
+        {
+          "slug": "cuidados-com-as-maos-musculacao",
+          "titulo": "Cuidados com as Mãos na Musculação: Evite Calos e Ressecamento",
+          "jaTemLink": false
+        },
+        {
+          "slug": "como-cuidar-do-cabelo-depois-do-treino",
+          "titulo": "Como cuidar do cabelo depois do treino sem ressecar os fios",
+          "jaTemLink": false
+        },
+        {
+          "slug": "banho-relaxante-pos-treino",
+          "titulo": "Banho Relaxante Pós-Treino: Guia de Autocuidado e Recuperação",
+          "jaTemLink": false
+        },
+        {
+          "slug": "protetor-solar-para-treinar-no-verao",
+          "titulo": "Protetor solar para treinar no verão: como escolher e usar sem derreter no suor",
+          "jaTemLink": false
+        },
+        {
+          "slug": "maquiagem-que-resiste-ao-suor",
+          "titulo": "Maquiagem que resiste ao suor: truques para treinar sem derreter",
+          "jaTemLink": false
+        },
+        {
+          "slug": "kit-higiene-academia",
+          "titulo": "Kit higiene academia: o que levar para um pós-treino prático",
+          "jaTemLink": true
+        },
+        {
+          "slug": "hidratante-corporal-pos-treino",
+          "titulo": "Hidratante corporal pós-treino: pele macia sem grudar na roupa",
+          "jaTemLink": true
+        },
+        {
+          "slug": "body-splash-para-academia",
+          "titulo": "Body splash para academia: como usar depois do treino",
+          "jaTemLink": false
+        },
+        {
+          "slug": "como-proteger-o-cabelo-do-sol-e-da-piscina",
+          "titulo": "Como Proteger o Cabelo do Sol e da Piscina ao Treinar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "escova-secadora-para-o-pos-treino",
+          "titulo": "Escova secadora para o pós-treino: saia pronta da academia em minutos",
+          "jaTemLink": false
+        }
+      ]
+    },
+    {
+      "slug": "camiseta-dry-fit-feminina",
+      "titulo": "Camiseta Dry Fit Feminina: Como Escolher o Modelo Ideal",
+      "deveLigarPara": [
+        {
+          "slug": "look-de-academia-para-o-calor",
+          "titulo": "Look de academia para o calor: Guia para treinar com frescor e estilo",
+          "jaTemLink": true
+        },
+        {
+          "slug": "top-de-academia-sustentacao",
+          "titulo": "Top de academia e sustentação: como escolher o ideal",
+          "jaTemLink": true
+        },
+        {
+          "slug": "conjunto-fitness-feminino",
+          "titulo": "Conjunto fitness feminino: looks práticos e estilosos para o treino",
+          "jaTemLink": false
+        },
+        {
+          "slug": "jaqueta-corta-vento-para-corrida",
+          "titulo": "Jaqueta corta-vento para corrida: como escolher e treinar com estilo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "legging-que-nao-fica-transparente",
+          "titulo": "Legging que não fica transparente: como escolher a calça ideal",
+          "jaTemLink": true
+        },
+        {
+          "slug": "shorts-de-academia-que-nao-sobe",
+          "titulo": "Shorts de academia que não sobe: como escolher e treinar sem incômodo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "tenis-de-corrida-para-iniciantes",
+          "titulo": "Tênis de corrida para iniciantes: como escolher o primeiro par",
+          "jaTemLink": false
+        },
+        {
+          "slug": "bolsa-para-academia-e-trabalho",
+          "titulo": "Bolsa para academia e trabalho: como escolher o modelo ideal",
+          "jaTemLink": false
+        },
+        {
+          "slug": "short-saia-fitness",
+          "titulo": "Short saia fitness: como escolher e usar no treino e no verão",
+          "jaTemLink": true
+        },
+        {
+          "slug": "meia-de-compressao-para-corrida",
+          "titulo": "Meia de compressão para corrida: para que serve e como escolher",
+          "jaTemLink": false
+        },
+        {
+          "slug": "bone-e-viseira-para-corrida",
+          "titulo": "Boné e viseira para corrida: como escolher o ideal",
+          "jaTemLink": false
+        }
+      ]
+    },
+    {
+      "slug": "treino-com-elastico-para-iniciantes",
+      "titulo": "Treino com elástico para iniciantes: guia para o corpo todo",
+      "deveLigarPara": [
+        {
+          "slug": "mini-band-treino-de-pernas",
+          "titulo": "Mini band no treino de pernas: como usar e escolher a sua",
+          "jaTemLink": true
+        },
+        {
+          "slug": "como-montar-uma-academia-em-casa-com-pouco-dinheiro",
+          "titulo": "Como montar uma academia em casa com pouco dinheiro: itens essenciais",
+          "jaTemLink": false
+        },
+        {
+          "slug": "step-para-treino-aerobico-em-casa",
+          "titulo": "Step para treino aeróbico em casa: como escolher e começar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "halteres-para-treinar-em-casa",
+          "titulo": "Halteres para treinar em casa: como escolher o peso ideal",
+          "jaTemLink": false
+        },
+        {
+          "slug": "corda-de-pular-para-iniciantes",
+          "titulo": "Corda de pular para iniciantes: o guia para o cardio perfeito em casa",
+          "jaTemLink": false
+        },
+        {
+          "slug": "colchonete-ou-tapete-de-yoga",
+          "titulo": "Colchonete ou tapete de yoga: qual escolher para treinar em casa?",
+          "jaTemLink": true
+        },
+        {
+          "slug": "pilates-em-casa-com-bola",
+          "titulo": "Pilates em Casa com Bola: Guia Prático para Começar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "barra-fixa-de-porta",
+          "titulo": "Barra fixa de porta: como escolher, medir e treinar com segurança",
+          "jaTemLink": false
+        },
+        {
+          "slug": "meia-bola-bosu-para-que-serve",
+          "titulo": "Meia bola bosu para que serve? Guia de treino e benefícios em casa",
+          "jaTemLink": false
+        },
+        {
+          "slug": "bicicleta-ergometrica-para-casa",
+          "titulo": "Bicicleta ergométrica para casa: como escolher e começar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "banco-de-supino-para-casa",
+          "titulo": "Banco de Supino para Casa: Como Escolher e Treinar com Segurança",
+          "jaTemLink": false
+        },
+        {
+          "slug": "whey-protein-para-iniciantes",
+          "titulo": "Whey protein para iniciantes: como ler o rótulo e escolher o seu",
+          "jaTemLink": false
+        },
+        {
+          "slug": "tenis-de-corrida-para-iniciantes",
+          "titulo": "Tênis de corrida para iniciantes: como escolher o primeiro par",
+          "jaTemLink": false
+        },
+        {
+          "slug": "creatina-como-escolher",
+          "titulo": "Creatina: o que é, como escolher e os cuidados antes de começar",
+          "jaTemLink": false
+        }
+      ]
+    },
+    {
+      "slug": "como-proteger-o-cabelo-do-sol-e-da-piscina",
+      "titulo": "Como Proteger o Cabelo do Sol e da Piscina ao Treinar",
+      "deveLigarPara": [
+        {
+          "slug": "como-cuidar-do-cabelo-depois-do-treino",
+          "titulo": "Como cuidar do cabelo depois do treino sem ressecar os fios",
+          "jaTemLink": true
+        },
+        {
+          "slug": "escova-secadora-para-o-pos-treino",
+          "titulo": "Escova secadora para o pós-treino: saia pronta da academia em minutos",
+          "jaTemLink": false
+        },
+        {
+          "slug": "maquiagem-que-resiste-ao-suor",
+          "titulo": "Maquiagem que resiste ao suor: truques para treinar sem derreter",
+          "jaTemLink": false
+        },
+        {
+          "slug": "cuidados-com-a-pele-depois-da-academia",
+          "titulo": "Cuidados Com a Pele Depois da Academia: Guia para Acalmar e Hidratar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "como-evitar-espinhas-causadas-pelo-suor",
+          "titulo": "Como evitar espinhas causadas pelo suor: Guia prático e eficaz",
+          "jaTemLink": false
+        },
+        {
+          "slug": "banho-relaxante-pos-treino",
+          "titulo": "Banho Relaxante Pós-Treino: Guia de Autocuidado e Recuperação",
+          "jaTemLink": true
+        },
+        {
+          "slug": "protetor-solar-para-treinar-no-verao",
+          "titulo": "Protetor solar para treinar no verão: como escolher e usar sem derreter no suor",
+          "jaTemLink": true
+        },
+        {
+          "slug": "cuidados-com-as-maos-musculacao",
+          "titulo": "Cuidados com as Mãos na Musculação: Evite Calos e Ressecamento",
+          "jaTemLink": false
+        },
+        {
+          "slug": "kit-higiene-academia",
+          "titulo": "Kit higiene academia: o que levar para um pós-treino prático",
+          "jaTemLink": true
+        },
+        {
+          "slug": "hidratante-corporal-pos-treino",
+          "titulo": "Hidratante corporal pós-treino: pele macia sem grudar na roupa",
+          "jaTemLink": false
+        },
+        {
+          "slug": "skincare-para-quem-treina",
+          "titulo": "Skincare para quem treina: rotina prática antes e depois",
+          "jaTemLink": false
+        },
+        {
+          "slug": "body-splash-para-academia",
+          "titulo": "Body splash para academia: como usar depois do treino",
+          "jaTemLink": false
+        }
+      ]
+    },
+    {
+      "slug": "shorts-de-academia-que-nao-sobe",
+      "titulo": "Shorts de academia que não sobe: como escolher e treinar sem incômodo",
+      "deveLigarPara": [
+        {
+          "slug": "conjunto-fitness-feminino",
+          "titulo": "Conjunto fitness feminino: looks práticos e estilosos para o treino",
+          "jaTemLink": true
+        },
+        {
+          "slug": "short-saia-fitness",
+          "titulo": "Short saia fitness: como escolher e usar no treino e no verão",
+          "jaTemLink": true
+        },
+        {
+          "slug": "look-de-academia-para-o-calor",
+          "titulo": "Look de academia para o calor: Guia para treinar com frescor e estilo",
+          "jaTemLink": true
+        },
+        {
+          "slug": "jaqueta-corta-vento-para-corrida",
+          "titulo": "Jaqueta corta-vento para corrida: como escolher e treinar com estilo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "top-de-academia-sustentacao",
+          "titulo": "Top de academia e sustentação: como escolher o ideal",
+          "jaTemLink": false
+        },
+        {
+          "slug": "bolsa-para-academia-e-trabalho",
+          "titulo": "Bolsa para academia e trabalho: como escolher o modelo ideal",
+          "jaTemLink": false
+        },
+        {
+          "slug": "legging-que-nao-fica-transparente",
+          "titulo": "Legging que não fica transparente: como escolher a calça ideal",
+          "jaTemLink": true
+        },
+        {
+          "slug": "camiseta-dry-fit-feminina",
+          "titulo": "Camiseta Dry Fit Feminina: Como Escolher o Modelo Ideal",
+          "jaTemLink": false
+        },
+        {
+          "slug": "meia-de-compressao-para-corrida",
+          "titulo": "Meia de compressão para corrida: para que serve e como escolher",
+          "jaTemLink": false
+        },
+        {
+          "slug": "tenis-de-corrida-para-iniciantes",
+          "titulo": "Tênis de corrida para iniciantes: como escolher o primeiro par",
+          "jaTemLink": false
+        },
+        {
+          "slug": "bone-e-viseira-para-corrida",
+          "titulo": "Boné e viseira para corrida: como escolher o ideal",
+          "jaTemLink": false
+        }
+      ]
+    },
+    {
+      "slug": "step-para-treino-aerobico-em-casa",
+      "titulo": "Step para treino aeróbico em casa: como escolher e começar",
+      "deveLigarPara": [
+        {
+          "slug": "treino-com-elastico-para-iniciantes",
+          "titulo": "Treino com elástico para iniciantes: guia para o corpo todo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "bicicleta-ergometrica-para-casa",
+          "titulo": "Bicicleta ergométrica para casa: como escolher e começar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "corda-de-pular-para-iniciantes",
+          "titulo": "Corda de pular para iniciantes: o guia para o cardio perfeito em casa",
+          "jaTemLink": true
+        },
+        {
+          "slug": "pilates-em-casa-com-bola",
+          "titulo": "Pilates em Casa com Bola: Guia Prático para Começar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "meia-bola-bosu-para-que-serve",
+          "titulo": "Meia bola bosu para que serve? Guia de treino e benefícios em casa",
+          "jaTemLink": false
+        },
+        {
+          "slug": "barra-fixa-de-porta",
+          "titulo": "Barra fixa de porta: como escolher, medir e treinar com segurança",
+          "jaTemLink": false
+        },
+        {
+          "slug": "mini-band-treino-de-pernas",
+          "titulo": "Mini band no treino de pernas: como usar e escolher a sua",
+          "jaTemLink": false
+        },
+        {
+          "slug": "halteres-para-treinar-em-casa",
+          "titulo": "Halteres para treinar em casa: como escolher o peso ideal",
+          "jaTemLink": true
+        },
+        {
+          "slug": "whey-protein-para-iniciantes",
+          "titulo": "Whey protein para iniciantes: como ler o rótulo e escolher o seu",
+          "jaTemLink": false
+        },
+        {
+          "slug": "creatina-como-escolher",
+          "titulo": "Creatina: o que é, como escolher e os cuidados antes de começar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "banco-de-supino-para-casa",
+          "titulo": "Banco de Supino para Casa: Como Escolher e Treinar com Segurança",
+          "jaTemLink": false
+        },
+        {
+          "slug": "colchonete-ou-tapete-de-yoga",
+          "titulo": "Colchonete ou tapete de yoga: qual escolher para treinar em casa?",
+          "jaTemLink": false
+        },
+        {
+          "slug": "como-montar-uma-academia-em-casa-com-pouco-dinheiro",
+          "titulo": "Como montar uma academia em casa com pouco dinheiro: itens essenciais",
+          "jaTemLink": true
+        }
+      ]
+    },
+    {
+      "slug": "banho-relaxante-pos-treino",
+      "titulo": "Banho Relaxante Pós-Treino: Guia de Autocuidado e Recuperação",
+      "deveLigarPara": [
+        {
+          "slug": "kit-higiene-academia",
+          "titulo": "Kit higiene academia: o que levar para um pós-treino prático",
+          "jaTemLink": true
+        },
+        {
+          "slug": "cuidados-com-as-maos-musculacao",
+          "titulo": "Cuidados com as Mãos na Musculação: Evite Calos e Ressecamento",
+          "jaTemLink": false
+        },
+        {
+          "slug": "hidratante-corporal-pos-treino",
+          "titulo": "Hidratante corporal pós-treino: pele macia sem grudar na roupa",
+          "jaTemLink": true
+        },
+        {
+          "slug": "cuidados-com-a-pele-depois-da-academia",
+          "titulo": "Cuidados Com a Pele Depois da Academia: Guia para Acalmar e Hidratar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "como-evitar-espinhas-causadas-pelo-suor",
+          "titulo": "Como evitar espinhas causadas pelo suor: Guia prático e eficaz",
+          "jaTemLink": true
+        },
+        {
+          "slug": "skincare-para-quem-treina",
+          "titulo": "Skincare para quem treina: rotina prática antes e depois",
+          "jaTemLink": false
+        },
+        {
+          "slug": "maquiagem-que-resiste-ao-suor",
+          "titulo": "Maquiagem que resiste ao suor: truques para treinar sem derreter",
+          "jaTemLink": false
+        },
+        {
+          "slug": "body-splash-para-academia",
+          "titulo": "Body splash para academia: como usar depois do treino",
+          "jaTemLink": false
+        },
+        {
+          "slug": "como-proteger-o-cabelo-do-sol-e-da-piscina",
+          "titulo": "Como Proteger o Cabelo do Sol e da Piscina ao Treinar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "escova-secadora-para-o-pos-treino",
+          "titulo": "Escova secadora para o pós-treino: saia pronta da academia em minutos",
+          "jaTemLink": false
+        },
+        {
           "slug": "como-cuidar-do-cabelo-depois-do-treino",
           "titulo": "Como cuidar do cabelo depois do treino sem ressecar os fios",
           "jaTemLink": true
@@ -1654,22 +2407,473 @@
           "slug": "protetor-solar-para-treinar-no-verao",
           "titulo": "Protetor solar para treinar no verão: como escolher e usar sem derreter no suor",
           "jaTemLink": false
+        }
+      ]
+    },
+    {
+      "slug": "look-de-academia-para-o-calor",
+      "titulo": "Look de academia para o calor: Guia para treinar com frescor e estilo",
+      "deveLigarPara": [
+        {
+          "slug": "camiseta-dry-fit-feminina",
+          "titulo": "Camiseta Dry Fit Feminina: Como Escolher o Modelo Ideal",
+          "jaTemLink": false
+        },
+        {
+          "slug": "top-de-academia-sustentacao",
+          "titulo": "Top de academia e sustentação: como escolher o ideal",
+          "jaTemLink": true
+        },
+        {
+          "slug": "conjunto-fitness-feminino",
+          "titulo": "Conjunto fitness feminino: looks práticos e estilosos para o treino",
+          "jaTemLink": true
+        },
+        {
+          "slug": "jaqueta-corta-vento-para-corrida",
+          "titulo": "Jaqueta corta-vento para corrida: como escolher e treinar com estilo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "bolsa-para-academia-e-trabalho",
+          "titulo": "Bolsa para academia e trabalho: como escolher o modelo ideal",
+          "jaTemLink": true
+        },
+        {
+          "slug": "bone-e-viseira-para-corrida",
+          "titulo": "Boné e viseira para corrida: como escolher o ideal",
+          "jaTemLink": false
+        },
+        {
+          "slug": "short-saia-fitness",
+          "titulo": "Short saia fitness: como escolher e usar no treino e no verão",
+          "jaTemLink": true
+        },
+        {
+          "slug": "shorts-de-academia-que-nao-sobe",
+          "titulo": "Shorts de academia que não sobe: como escolher e treinar sem incômodo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "meia-de-compressao-para-corrida",
+          "titulo": "Meia de compressão para corrida: para que serve e como escolher",
+          "jaTemLink": false
+        },
+        {
+          "slug": "tenis-de-corrida-para-iniciantes",
+          "titulo": "Tênis de corrida para iniciantes: como escolher o primeiro par",
+          "jaTemLink": true
+        },
+        {
+          "slug": "legging-que-nao-fica-transparente",
+          "titulo": "Legging que não fica transparente: como escolher a calça ideal",
+          "jaTemLink": true
+        },
+        {
+          "slug": "mini-band-treino-de-pernas",
+          "titulo": "Mini band no treino de pernas: como usar e escolher a sua",
+          "jaTemLink": false
+        },
+        {
+          "slug": "corda-de-pular-para-iniciantes",
+          "titulo": "Corda de pular para iniciantes: o guia para o cardio perfeito em casa",
+          "jaTemLink": false
+        }
+      ]
+    },
+    {
+      "slug": "barra-fixa-de-porta",
+      "titulo": "Barra fixa de porta: como escolher, medir e treinar com segurança",
+      "deveLigarPara": [
+        {
+          "slug": "halteres-para-treinar-em-casa",
+          "titulo": "Halteres para treinar em casa: como escolher o peso ideal",
+          "jaTemLink": true
+        },
+        {
+          "slug": "banco-de-supino-para-casa",
+          "titulo": "Banco de Supino para Casa: Como Escolher e Treinar com Segurança",
+          "jaTemLink": false
+        },
+        {
+          "slug": "como-montar-uma-academia-em-casa-com-pouco-dinheiro",
+          "titulo": "Como montar uma academia em casa com pouco dinheiro: itens essenciais",
+          "jaTemLink": true
+        },
+        {
+          "slug": "colchonete-ou-tapete-de-yoga",
+          "titulo": "Colchonete ou tapete de yoga: qual escolher para treinar em casa?",
+          "jaTemLink": true
+        },
+        {
+          "slug": "treino-com-elastico-para-iniciantes",
+          "titulo": "Treino com elástico para iniciantes: guia para o corpo todo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "mini-band-treino-de-pernas",
+          "titulo": "Mini band no treino de pernas: como usar e escolher a sua",
+          "jaTemLink": false
+        },
+        {
+          "slug": "step-para-treino-aerobico-em-casa",
+          "titulo": "Step para treino aeróbico em casa: como escolher e começar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "creatina-como-escolher",
+          "titulo": "Creatina: o que é, como escolher e os cuidados antes de começar",
+          "jaTemLink": true
+        },
+        {
+          "slug": "pilates-em-casa-com-bola",
+          "titulo": "Pilates em Casa com Bola: Guia Prático para Começar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "meia-bola-bosu-para-que-serve",
+          "titulo": "Meia bola bosu para que serve? Guia de treino e benefícios em casa",
+          "jaTemLink": false
+        },
+        {
+          "slug": "bicicleta-ergometrica-para-casa",
+          "titulo": "Bicicleta ergométrica para casa: como escolher e começar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "corda-de-pular-para-iniciantes",
+          "titulo": "Corda de pular para iniciantes: o guia para o cardio perfeito em casa",
+          "jaTemLink": false
+        },
+        {
+          "slug": "whey-protein-para-iniciantes",
+          "titulo": "Whey protein para iniciantes: como ler o rótulo e escolher o seu",
+          "jaTemLink": false
+        }
+      ]
+    },
+    {
+      "slug": "kit-higiene-academia",
+      "titulo": "Kit higiene academia: o que levar para um pós-treino prático",
+      "deveLigarPara": [
+        {
+          "slug": "banho-relaxante-pos-treino",
+          "titulo": "Banho Relaxante Pós-Treino: Guia de Autocuidado e Recuperação",
+          "jaTemLink": false
+        },
+        {
+          "slug": "como-evitar-espinhas-causadas-pelo-suor",
+          "titulo": "Como evitar espinhas causadas pelo suor: Guia prático e eficaz",
+          "jaTemLink": true
+        },
+        {
+          "slug": "skincare-para-quem-treina",
+          "titulo": "Skincare para quem treina: rotina prática antes e depois",
+          "jaTemLink": true
+        },
+        {
+          "slug": "maquiagem-que-resiste-ao-suor",
+          "titulo": "Maquiagem que resiste ao suor: truques para treinar sem derreter",
+          "jaTemLink": false
+        },
+        {
+          "slug": "hidratante-corporal-pos-treino",
+          "titulo": "Hidratante corporal pós-treino: pele macia sem grudar na roupa",
+          "jaTemLink": true
+        },
+        {
+          "slug": "cuidados-com-as-maos-musculacao",
+          "titulo": "Cuidados com as Mãos na Musculação: Evite Calos e Ressecamento",
+          "jaTemLink": false
+        },
+        {
+          "slug": "cuidados-com-a-pele-depois-da-academia",
+          "titulo": "Cuidados Com a Pele Depois da Academia: Guia para Acalmar e Hidratar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "escova-secadora-para-o-pos-treino",
+          "titulo": "Escova secadora para o pós-treino: saia pronta da academia em minutos",
+          "jaTemLink": false
         },
         {
           "slug": "body-splash-para-academia",
           "titulo": "Body splash para academia: como usar depois do treino",
           "jaTemLink": true
+        },
+        {
+          "slug": "protetor-solar-para-treinar-no-verao",
+          "titulo": "Protetor solar para treinar no verão: como escolher e usar sem derreter no suor",
+          "jaTemLink": false
+        },
+        {
+          "slug": "como-proteger-o-cabelo-do-sol-e-da-piscina",
+          "titulo": "Como Proteger o Cabelo do Sol e da Piscina ao Treinar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "como-cuidar-do-cabelo-depois-do-treino",
+          "titulo": "Como cuidar do cabelo depois do treino sem ressecar os fios",
+          "jaTemLink": true
+        },
+        {
+          "slug": "bolsa-para-academia-e-trabalho",
+          "titulo": "Bolsa para academia e trabalho: como escolher o modelo ideal",
+          "jaTemLink": false
         }
       ]
     },
     {
-      "slug": "tenis-de-corrida-para-iniciantes",
-      "titulo": "Tênis de corrida para iniciantes: como escolher o primeiro par",
+      "slug": "meia-de-compressao-para-corrida",
+      "titulo": "Meia de compressão para corrida: para que serve e como escolher",
+      "deveLigarPara": [
+        {
+          "slug": "top-de-academia-sustentacao",
+          "titulo": "Top de academia e sustentação: como escolher o ideal",
+          "jaTemLink": false
+        },
+        {
+          "slug": "jaqueta-corta-vento-para-corrida",
+          "titulo": "Jaqueta corta-vento para corrida: como escolher e treinar com estilo",
+          "jaTemLink": true
+        },
+        {
+          "slug": "bone-e-viseira-para-corrida",
+          "titulo": "Boné e viseira para corrida: como escolher o ideal",
+          "jaTemLink": false
+        },
+        {
+          "slug": "look-de-academia-para-o-calor",
+          "titulo": "Look de academia para o calor: Guia para treinar com frescor e estilo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "tenis-de-corrida-para-iniciantes",
+          "titulo": "Tênis de corrida para iniciantes: como escolher o primeiro par",
+          "jaTemLink": true
+        },
+        {
+          "slug": "bolsa-para-academia-e-trabalho",
+          "titulo": "Bolsa para academia e trabalho: como escolher o modelo ideal",
+          "jaTemLink": false
+        },
+        {
+          "slug": "shorts-de-academia-que-nao-sobe",
+          "titulo": "Shorts de academia que não sobe: como escolher e treinar sem incômodo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "conjunto-fitness-feminino",
+          "titulo": "Conjunto fitness feminino: looks práticos e estilosos para o treino",
+          "jaTemLink": true
+        },
+        {
+          "slug": "camiseta-dry-fit-feminina",
+          "titulo": "Camiseta Dry Fit Feminina: Como Escolher o Modelo Ideal",
+          "jaTemLink": false
+        },
+        {
+          "slug": "legging-que-nao-fica-transparente",
+          "titulo": "Legging que não fica transparente: como escolher a calça ideal",
+          "jaTemLink": false
+        },
+        {
+          "slug": "short-saia-fitness",
+          "titulo": "Short saia fitness: como escolher e usar no treino e no verão",
+          "jaTemLink": false
+        },
+        {
+          "slug": "meia-bola-bosu-para-que-serve",
+          "titulo": "Meia bola bosu para que serve? Guia de treino e benefícios em casa",
+          "jaTemLink": false
+        },
+        {
+          "slug": "corda-de-pular-para-iniciantes",
+          "titulo": "Corda de pular para iniciantes: o guia para o cardio perfeito em casa",
+          "jaTemLink": false
+        }
+      ]
+    },
+    {
+      "slug": "bicicleta-ergometrica-para-casa",
+      "titulo": "Bicicleta ergométrica para casa: como escolher e começar",
+      "deveLigarPara": [
+        {
+          "slug": "step-para-treino-aerobico-em-casa",
+          "titulo": "Step para treino aeróbico em casa: como escolher e começar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "corda-de-pular-para-iniciantes",
+          "titulo": "Corda de pular para iniciantes: o guia para o cardio perfeito em casa",
+          "jaTemLink": true
+        },
+        {
+          "slug": "treino-com-elastico-para-iniciantes",
+          "titulo": "Treino com elástico para iniciantes: guia para o corpo todo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "pilates-em-casa-com-bola",
+          "titulo": "Pilates em Casa com Bola: Guia Prático para Começar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "mini-band-treino-de-pernas",
+          "titulo": "Mini band no treino de pernas: como usar e escolher a sua",
+          "jaTemLink": false
+        },
+        {
+          "slug": "creatina-como-escolher",
+          "titulo": "Creatina: o que é, como escolher e os cuidados antes de começar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "banco-de-supino-para-casa",
+          "titulo": "Banco de Supino para Casa: Como Escolher e Treinar com Segurança",
+          "jaTemLink": false
+        },
+        {
+          "slug": "meia-bola-bosu-para-que-serve",
+          "titulo": "Meia bola bosu para que serve? Guia de treino e benefícios em casa",
+          "jaTemLink": false
+        },
+        {
+          "slug": "barra-fixa-de-porta",
+          "titulo": "Barra fixa de porta: como escolher, medir e treinar com segurança",
+          "jaTemLink": false
+        },
+        {
+          "slug": "colchonete-ou-tapete-de-yoga",
+          "titulo": "Colchonete ou tapete de yoga: qual escolher para treinar em casa?",
+          "jaTemLink": true
+        },
+        {
+          "slug": "halteres-para-treinar-em-casa",
+          "titulo": "Halteres para treinar em casa: como escolher o peso ideal",
+          "jaTemLink": false
+        },
+        {
+          "slug": "como-montar-uma-academia-em-casa-com-pouco-dinheiro",
+          "titulo": "Como montar uma academia em casa com pouco dinheiro: itens essenciais",
+          "jaTemLink": true
+        },
+        {
+          "slug": "whey-protein-para-iniciantes",
+          "titulo": "Whey protein para iniciantes: como ler o rótulo e escolher o seu",
+          "jaTemLink": false
+        }
+      ]
+    },
+    {
+      "slug": "como-evitar-espinhas-causadas-pelo-suor",
+      "titulo": "Como evitar espinhas causadas pelo suor: Guia prático e eficaz",
+      "deveLigarPara": [
+        {
+          "slug": "cuidados-com-a-pele-depois-da-academia",
+          "titulo": "Cuidados Com a Pele Depois da Academia: Guia para Acalmar e Hidratar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "banho-relaxante-pos-treino",
+          "titulo": "Banho Relaxante Pós-Treino: Guia de Autocuidado e Recuperação",
+          "jaTemLink": false
+        },
+        {
+          "slug": "kit-higiene-academia",
+          "titulo": "Kit higiene academia: o que levar para um pós-treino prático",
+          "jaTemLink": false
+        },
+        {
+          "slug": "cuidados-com-as-maos-musculacao",
+          "titulo": "Cuidados com as Mãos na Musculação: Evite Calos e Ressecamento",
+          "jaTemLink": false
+        },
+        {
+          "slug": "skincare-para-quem-treina",
+          "titulo": "Skincare para quem treina: rotina prática antes e depois",
+          "jaTemLink": true
+        },
+        {
+          "slug": "maquiagem-que-resiste-ao-suor",
+          "titulo": "Maquiagem que resiste ao suor: truques para treinar sem derreter",
+          "jaTemLink": true
+        },
+        {
+          "slug": "hidratante-corporal-pos-treino",
+          "titulo": "Hidratante corporal pós-treino: pele macia sem grudar na roupa",
+          "jaTemLink": true
+        },
+        {
+          "slug": "protetor-solar-para-treinar-no-verao",
+          "titulo": "Protetor solar para treinar no verão: como escolher e usar sem derreter no suor",
+          "jaTemLink": true
+        },
+        {
+          "slug": "como-proteger-o-cabelo-do-sol-e-da-piscina",
+          "titulo": "Como Proteger o Cabelo do Sol e da Piscina ao Treinar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "como-cuidar-do-cabelo-depois-do-treino",
+          "titulo": "Como cuidar do cabelo depois do treino sem ressecar os fios",
+          "jaTemLink": false
+        },
+        {
+          "slug": "escova-secadora-para-o-pos-treino",
+          "titulo": "Escova secadora para o pós-treino: saia pronta da academia em minutos",
+          "jaTemLink": false
+        },
+        {
+          "slug": "body-splash-para-academia",
+          "titulo": "Body splash para academia: como usar depois do treino",
+          "jaTemLink": false
+        }
+      ]
+    },
+    {
+      "slug": "jaqueta-corta-vento-para-corrida",
+      "titulo": "Jaqueta corta-vento para corrida: como escolher e treinar com estilo",
       "deveLigarPara": [
         {
           "slug": "top-de-academia-sustentacao",
           "titulo": "Top de academia e sustentação: como escolher o ideal",
           "jaTemLink": true
+        },
+        {
+          "slug": "conjunto-fitness-feminino",
+          "titulo": "Conjunto fitness feminino: looks práticos e estilosos para o treino",
+          "jaTemLink": false
+        },
+        {
+          "slug": "look-de-academia-para-o-calor",
+          "titulo": "Look de academia para o calor: Guia para treinar com frescor e estilo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "meia-de-compressao-para-corrida",
+          "titulo": "Meia de compressão para corrida: para que serve e como escolher",
+          "jaTemLink": false
+        },
+        {
+          "slug": "tenis-de-corrida-para-iniciantes",
+          "titulo": "Tênis de corrida para iniciantes: como escolher o primeiro par",
+          "jaTemLink": true
+        },
+        {
+          "slug": "bone-e-viseira-para-corrida",
+          "titulo": "Boné e viseira para corrida: como escolher o ideal",
+          "jaTemLink": false
+        },
+        {
+          "slug": "shorts-de-academia-que-nao-sobe",
+          "titulo": "Shorts de academia que não sobe: como escolher e treinar sem incômodo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "camiseta-dry-fit-feminina",
+          "titulo": "Camiseta Dry Fit Feminina: Como Escolher o Modelo Ideal",
+          "jaTemLink": false
         },
         {
           "slug": "bolsa-para-academia-e-trabalho",
@@ -1689,13 +2893,474 @@
       ]
     },
     {
-      "slug": "pilates-em-casa-com-bola",
-      "titulo": "Pilates em Casa com Bola: Guia Prático para Começar",
+      "slug": "colchonete-ou-tapete-de-yoga",
+      "titulo": "Colchonete ou tapete de yoga: qual escolher para treinar em casa?",
       "deveLigarPara": [
+        {
+          "slug": "halteres-para-treinar-em-casa",
+          "titulo": "Halteres para treinar em casa: como escolher o peso ideal",
+          "jaTemLink": false
+        },
+        {
+          "slug": "como-montar-uma-academia-em-casa-com-pouco-dinheiro",
+          "titulo": "Como montar uma academia em casa com pouco dinheiro: itens essenciais",
+          "jaTemLink": true
+        },
+        {
+          "slug": "meia-bola-bosu-para-que-serve",
+          "titulo": "Meia bola bosu para que serve? Guia de treino e benefícios em casa",
+          "jaTemLink": false
+        },
+        {
+          "slug": "treino-com-elastico-para-iniciantes",
+          "titulo": "Treino com elástico para iniciantes: guia para o corpo todo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "barra-fixa-de-porta",
+          "titulo": "Barra fixa de porta: como escolher, medir e treinar com segurança",
+          "jaTemLink": false
+        },
+        {
+          "slug": "pilates-em-casa-com-bola",
+          "titulo": "Pilates em Casa com Bola: Guia Prático para Começar",
+          "jaTemLink": true
+        },
         {
           "slug": "mini-band-treino-de-pernas",
           "titulo": "Mini band no treino de pernas: como usar e escolher a sua",
           "jaTemLink": true
+        },
+        {
+          "slug": "banco-de-supino-para-casa",
+          "titulo": "Banco de Supino para Casa: Como Escolher e Treinar com Segurança",
+          "jaTemLink": false
+        },
+        {
+          "slug": "corda-de-pular-para-iniciantes",
+          "titulo": "Corda de pular para iniciantes: o guia para o cardio perfeito em casa",
+          "jaTemLink": false
+        },
+        {
+          "slug": "step-para-treino-aerobico-em-casa",
+          "titulo": "Step para treino aeróbico em casa: como escolher e começar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "bicicleta-ergometrica-para-casa",
+          "titulo": "Bicicleta ergométrica para casa: como escolher e começar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "whey-protein-para-iniciantes",
+          "titulo": "Whey protein para iniciantes: como ler o rótulo e escolher o seu",
+          "jaTemLink": false
+        },
+        {
+          "slug": "creatina-como-escolher",
+          "titulo": "Creatina: o que é, como escolher e os cuidados antes de começar",
+          "jaTemLink": false
+        }
+      ]
+    },
+    {
+      "slug": "escova-secadora-para-o-pos-treino",
+      "titulo": "Escova secadora para o pós-treino: saia pronta da academia em minutos",
+      "deveLigarPara": [
+        {
+          "slug": "como-proteger-o-cabelo-do-sol-e-da-piscina",
+          "titulo": "Como Proteger o Cabelo do Sol e da Piscina ao Treinar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "kit-higiene-academia",
+          "titulo": "Kit higiene academia: o que levar para um pós-treino prático",
+          "jaTemLink": false
+        },
+        {
+          "slug": "como-cuidar-do-cabelo-depois-do-treino",
+          "titulo": "Como cuidar do cabelo depois do treino sem ressecar os fios",
+          "jaTemLink": true
+        },
+        {
+          "slug": "skincare-para-quem-treina",
+          "titulo": "Skincare para quem treina: rotina prática antes e depois",
+          "jaTemLink": true
+        },
+        {
+          "slug": "body-splash-para-academia",
+          "titulo": "Body splash para academia: como usar depois do treino",
+          "jaTemLink": true
+        },
+        {
+          "slug": "maquiagem-que-resiste-ao-suor",
+          "titulo": "Maquiagem que resiste ao suor: truques para treinar sem derreter",
+          "jaTemLink": false
+        },
+        {
+          "slug": "hidratante-corporal-pos-treino",
+          "titulo": "Hidratante corporal pós-treino: pele macia sem grudar na roupa",
+          "jaTemLink": false
+        },
+        {
+          "slug": "banho-relaxante-pos-treino",
+          "titulo": "Banho Relaxante Pós-Treino: Guia de Autocuidado e Recuperação",
+          "jaTemLink": false
+        },
+        {
+          "slug": "cuidados-com-as-maos-musculacao",
+          "titulo": "Cuidados com as Mãos na Musculação: Evite Calos e Ressecamento",
+          "jaTemLink": false
+        },
+        {
+          "slug": "cuidados-com-a-pele-depois-da-academia",
+          "titulo": "Cuidados Com a Pele Depois da Academia: Guia para Acalmar e Hidratar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "como-evitar-espinhas-causadas-pelo-suor",
+          "titulo": "Como evitar espinhas causadas pelo suor: Guia prático e eficaz",
+          "jaTemLink": false
+        },
+        {
+          "slug": "protetor-solar-para-treinar-no-verao",
+          "titulo": "Protetor solar para treinar no verão: como escolher e usar sem derreter no suor",
+          "jaTemLink": false
+        },
+        {
+          "slug": "short-saia-fitness",
+          "titulo": "Short saia fitness: como escolher e usar no treino e no verão",
+          "jaTemLink": false
+        }
+      ]
+    },
+    {
+      "slug": "conjunto-fitness-feminino",
+      "titulo": "Conjunto fitness feminino: looks práticos e estilosos para o treino",
+      "deveLigarPara": [
+        {
+          "slug": "top-de-academia-sustentacao",
+          "titulo": "Top de academia e sustentação: como escolher o ideal",
+          "jaTemLink": true
+        },
+        {
+          "slug": "look-de-academia-para-o-calor",
+          "titulo": "Look de academia para o calor: Guia para treinar com frescor e estilo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "shorts-de-academia-que-nao-sobe",
+          "titulo": "Shorts de academia que não sobe: como escolher e treinar sem incômodo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "jaqueta-corta-vento-para-corrida",
+          "titulo": "Jaqueta corta-vento para corrida: como escolher e treinar com estilo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "legging-que-nao-fica-transparente",
+          "titulo": "Legging que não fica transparente: como escolher a calça ideal",
+          "jaTemLink": true
+        },
+        {
+          "slug": "camiseta-dry-fit-feminina",
+          "titulo": "Camiseta Dry Fit Feminina: Como Escolher o Modelo Ideal",
+          "jaTemLink": false
+        },
+        {
+          "slug": "bolsa-para-academia-e-trabalho",
+          "titulo": "Bolsa para academia e trabalho: como escolher o modelo ideal",
+          "jaTemLink": true
+        },
+        {
+          "slug": "short-saia-fitness",
+          "titulo": "Short saia fitness: como escolher e usar no treino e no verão",
+          "jaTemLink": false
+        },
+        {
+          "slug": "tenis-de-corrida-para-iniciantes",
+          "titulo": "Tênis de corrida para iniciantes: como escolher o primeiro par",
+          "jaTemLink": true
+        },
+        {
+          "slug": "meia-de-compressao-para-corrida",
+          "titulo": "Meia de compressão para corrida: para que serve e como escolher",
+          "jaTemLink": false
+        },
+        {
+          "slug": "bone-e-viseira-para-corrida",
+          "titulo": "Boné e viseira para corrida: como escolher o ideal",
+          "jaTemLink": false
+        }
+      ]
+    },
+    {
+      "slug": "corda-de-pular-para-iniciantes",
+      "titulo": "Corda de pular para iniciantes: o guia para o cardio perfeito em casa",
+      "deveLigarPara": [
+        {
+          "slug": "step-para-treino-aerobico-em-casa",
+          "titulo": "Step para treino aeróbico em casa: como escolher e começar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "bicicleta-ergometrica-para-casa",
+          "titulo": "Bicicleta ergométrica para casa: como escolher e começar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "meia-bola-bosu-para-que-serve",
+          "titulo": "Meia bola bosu para que serve? Guia de treino e benefícios em casa",
+          "jaTemLink": false
+        },
+        {
+          "slug": "treino-com-elastico-para-iniciantes",
+          "titulo": "Treino com elástico para iniciantes: guia para o corpo todo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "mini-band-treino-de-pernas",
+          "titulo": "Mini band no treino de pernas: como usar e escolher a sua",
+          "jaTemLink": false
+        },
+        {
+          "slug": "halteres-para-treinar-em-casa",
+          "titulo": "Halteres para treinar em casa: como escolher o peso ideal",
+          "jaTemLink": true
+        },
+        {
+          "slug": "colchonete-ou-tapete-de-yoga",
+          "titulo": "Colchonete ou tapete de yoga: qual escolher para treinar em casa?",
+          "jaTemLink": false
+        },
+        {
+          "slug": "pilates-em-casa-com-bola",
+          "titulo": "Pilates em Casa com Bola: Guia Prático para Começar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "whey-protein-para-iniciantes",
+          "titulo": "Whey protein para iniciantes: como ler o rótulo e escolher o seu",
+          "jaTemLink": false
+        },
+        {
+          "slug": "look-de-academia-para-o-calor",
+          "titulo": "Look de academia para o calor: Guia para treinar com frescor e estilo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "meia-de-compressao-para-corrida",
+          "titulo": "Meia de compressão para corrida: para que serve e como escolher",
+          "jaTemLink": false
+        },
+        {
+          "slug": "tenis-de-corrida-para-iniciantes",
+          "titulo": "Tênis de corrida para iniciantes: como escolher o primeiro par",
+          "jaTemLink": true
+        },
+        {
+          "slug": "bolsa-para-academia-e-trabalho",
+          "titulo": "Bolsa para academia e trabalho: como escolher o modelo ideal",
+          "jaTemLink": false
+        },
+        {
+          "slug": "banco-de-supino-para-casa",
+          "titulo": "Banco de Supino para Casa: Como Escolher e Treinar com Segurança",
+          "jaTemLink": false
+        },
+        {
+          "slug": "barra-fixa-de-porta",
+          "titulo": "Barra fixa de porta: como escolher, medir e treinar com segurança",
+          "jaTemLink": false
+        },
+        {
+          "slug": "como-montar-uma-academia-em-casa-com-pouco-dinheiro",
+          "titulo": "Como montar uma academia em casa com pouco dinheiro: itens essenciais",
+          "jaTemLink": true
+        },
+        {
+          "slug": "creatina-como-escolher",
+          "titulo": "Creatina: o que é, como escolher e os cuidados antes de começar",
+          "jaTemLink": false
+        }
+      ]
+    },
+    {
+      "slug": "hidratante-corporal-pos-treino",
+      "titulo": "Hidratante corporal pós-treino: pele macia sem grudar na roupa",
+      "deveLigarPara": [
+        {
+          "slug": "banho-relaxante-pos-treino",
+          "titulo": "Banho Relaxante Pós-Treino: Guia de Autocuidado e Recuperação",
+          "jaTemLink": false
+        },
+        {
+          "slug": "cuidados-com-as-maos-musculacao",
+          "titulo": "Cuidados com as Mãos na Musculação: Evite Calos e Ressecamento",
+          "jaTemLink": false
+        },
+        {
+          "slug": "kit-higiene-academia",
+          "titulo": "Kit higiene academia: o que levar para um pós-treino prático",
+          "jaTemLink": false
+        },
+        {
+          "slug": "skincare-para-quem-treina",
+          "titulo": "Skincare para quem treina: rotina prática antes e depois",
+          "jaTemLink": true
+        },
+        {
+          "slug": "maquiagem-que-resiste-ao-suor",
+          "titulo": "Maquiagem que resiste ao suor: truques para treinar sem derreter",
+          "jaTemLink": false
+        },
+        {
+          "slug": "cuidados-com-a-pele-depois-da-academia",
+          "titulo": "Cuidados Com a Pele Depois da Academia: Guia para Acalmar e Hidratar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "como-evitar-espinhas-causadas-pelo-suor",
+          "titulo": "Como evitar espinhas causadas pelo suor: Guia prático e eficaz",
+          "jaTemLink": false
+        },
+        {
+          "slug": "escova-secadora-para-o-pos-treino",
+          "titulo": "Escova secadora para o pós-treino: saia pronta da academia em minutos",
+          "jaTemLink": false
+        },
+        {
+          "slug": "como-cuidar-do-cabelo-depois-do-treino",
+          "titulo": "Como cuidar do cabelo depois do treino sem ressecar os fios",
+          "jaTemLink": true
+        },
+        {
+          "slug": "protetor-solar-para-treinar-no-verao",
+          "titulo": "Protetor solar para treinar no verão: como escolher e usar sem derreter no suor",
+          "jaTemLink": false
+        },
+        {
+          "slug": "como-proteger-o-cabelo-do-sol-e-da-piscina",
+          "titulo": "Como Proteger o Cabelo do Sol e da Piscina ao Treinar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "body-splash-para-academia",
+          "titulo": "Body splash para academia: como usar depois do treino",
+          "jaTemLink": true
+        }
+      ]
+    },
+    {
+      "slug": "tenis-de-corrida-para-iniciantes",
+      "titulo": "Tênis de corrida para iniciantes: como escolher o primeiro par",
+      "deveLigarPara": [
+        {
+          "slug": "jaqueta-corta-vento-para-corrida",
+          "titulo": "Jaqueta corta-vento para corrida: como escolher e treinar com estilo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "top-de-academia-sustentacao",
+          "titulo": "Top de academia e sustentação: como escolher o ideal",
+          "jaTemLink": true
+        },
+        {
+          "slug": "look-de-academia-para-o-calor",
+          "titulo": "Look de academia para o calor: Guia para treinar com frescor e estilo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "meia-de-compressao-para-corrida",
+          "titulo": "Meia de compressão para corrida: para que serve e como escolher",
+          "jaTemLink": false
+        },
+        {
+          "slug": "camiseta-dry-fit-feminina",
+          "titulo": "Camiseta Dry Fit Feminina: Como Escolher o Modelo Ideal",
+          "jaTemLink": false
+        },
+        {
+          "slug": "shorts-de-academia-que-nao-sobe",
+          "titulo": "Shorts de academia que não sobe: como escolher e treinar sem incômodo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "conjunto-fitness-feminino",
+          "titulo": "Conjunto fitness feminino: looks práticos e estilosos para o treino",
+          "jaTemLink": false
+        },
+        {
+          "slug": "bolsa-para-academia-e-trabalho",
+          "titulo": "Bolsa para academia e trabalho: como escolher o modelo ideal",
+          "jaTemLink": false
+        },
+        {
+          "slug": "legging-que-nao-fica-transparente",
+          "titulo": "Legging que não fica transparente: como escolher a calça ideal",
+          "jaTemLink": true
+        },
+        {
+          "slug": "bone-e-viseira-para-corrida",
+          "titulo": "Boné e viseira para corrida: como escolher o ideal",
+          "jaTemLink": false
+        },
+        {
+          "slug": "short-saia-fitness",
+          "titulo": "Short saia fitness: como escolher e usar no treino e no verão",
+          "jaTemLink": false
+        },
+        {
+          "slug": "corda-de-pular-para-iniciantes",
+          "titulo": "Corda de pular para iniciantes: o guia para o cardio perfeito em casa",
+          "jaTemLink": false
+        },
+        {
+          "slug": "treino-com-elastico-para-iniciantes",
+          "titulo": "Treino com elástico para iniciantes: guia para o corpo todo",
+          "jaTemLink": false
+        }
+      ]
+    },
+    {
+      "slug": "pilates-em-casa-com-bola",
+      "titulo": "Pilates em Casa com Bola: Guia Prático para Começar",
+      "deveLigarPara": [
+        {
+          "slug": "meia-bola-bosu-para-que-serve",
+          "titulo": "Meia bola bosu para que serve? Guia de treino e benefícios em casa",
+          "jaTemLink": false
+        },
+        {
+          "slug": "step-para-treino-aerobico-em-casa",
+          "titulo": "Step para treino aeróbico em casa: como escolher e começar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "mini-band-treino-de-pernas",
+          "titulo": "Mini band no treino de pernas: como usar e escolher a sua",
+          "jaTemLink": true
+        },
+        {
+          "slug": "treino-com-elastico-para-iniciantes",
+          "titulo": "Treino com elástico para iniciantes: guia para o corpo todo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "colchonete-ou-tapete-de-yoga",
+          "titulo": "Colchonete ou tapete de yoga: qual escolher para treinar em casa?",
+          "jaTemLink": false
+        },
+        {
+          "slug": "bicicleta-ergometrica-para-casa",
+          "titulo": "Bicicleta ergométrica para casa: como escolher e começar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "corda-de-pular-para-iniciantes",
+          "titulo": "Corda de pular para iniciantes: o guia para o cardio perfeito em casa",
+          "jaTemLink": false
         },
         {
           "slug": "creatina-como-escolher",
@@ -1703,9 +3368,19 @@
           "jaTemLink": false
         },
         {
+          "slug": "barra-fixa-de-porta",
+          "titulo": "Barra fixa de porta: como escolher, medir e treinar com segurança",
+          "jaTemLink": false
+        },
+        {
           "slug": "como-montar-uma-academia-em-casa-com-pouco-dinheiro",
           "titulo": "Como montar uma academia em casa com pouco dinheiro: itens essenciais",
           "jaTemLink": true
+        },
+        {
+          "slug": "banco-de-supino-para-casa",
+          "titulo": "Banco de Supino para Casa: Como Escolher e Treinar com Segurança",
+          "jaTemLink": false
         },
         {
           "slug": "halteres-para-treinar-em-casa",
@@ -1729,13 +3404,48 @@
           "jaTemLink": true
         },
         {
+          "slug": "kit-higiene-academia",
+          "titulo": "Kit higiene academia: o que levar para um pós-treino prático",
+          "jaTemLink": false
+        },
+        {
           "slug": "skincare-para-quem-treina",
           "titulo": "Skincare para quem treina: rotina prática antes e depois",
           "jaTemLink": true
         },
         {
+          "slug": "cuidados-com-a-pele-depois-da-academia",
+          "titulo": "Cuidados Com a Pele Depois da Academia: Guia para Acalmar e Hidratar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "como-evitar-espinhas-causadas-pelo-suor",
+          "titulo": "Como evitar espinhas causadas pelo suor: Guia prático e eficaz",
+          "jaTemLink": false
+        },
+        {
           "slug": "hidratante-corporal-pos-treino",
           "titulo": "Hidratante corporal pós-treino: pele macia sem grudar na roupa",
+          "jaTemLink": false
+        },
+        {
+          "slug": "banho-relaxante-pos-treino",
+          "titulo": "Banho Relaxante Pós-Treino: Guia de Autocuidado e Recuperação",
+          "jaTemLink": false
+        },
+        {
+          "slug": "cuidados-com-as-maos-musculacao",
+          "titulo": "Cuidados com as Mãos na Musculação: Evite Calos e Ressecamento",
+          "jaTemLink": false
+        },
+        {
+          "slug": "como-proteger-o-cabelo-do-sol-e-da-piscina",
+          "titulo": "Como Proteger o Cabelo do Sol e da Piscina ao Treinar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "escova-secadora-para-o-pos-treino",
+          "titulo": "Escova secadora para o pós-treino: saia pronta da academia em minutos",
           "jaTemLink": false
         },
         {
@@ -1755,9 +3465,44 @@
       "titulo": "Bolsa para academia e trabalho: como escolher o modelo ideal",
       "deveLigarPara": [
         {
+          "slug": "look-de-academia-para-o-calor",
+          "titulo": "Look de academia para o calor: Guia para treinar com frescor e estilo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "shorts-de-academia-que-nao-sobe",
+          "titulo": "Shorts de academia que não sobe: como escolher e treinar sem incômodo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "meia-de-compressao-para-corrida",
+          "titulo": "Meia de compressão para corrida: para que serve e como escolher",
+          "jaTemLink": false
+        },
+        {
+          "slug": "jaqueta-corta-vento-para-corrida",
+          "titulo": "Jaqueta corta-vento para corrida: como escolher e treinar com estilo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "conjunto-fitness-feminino",
+          "titulo": "Conjunto fitness feminino: looks práticos e estilosos para o treino",
+          "jaTemLink": false
+        },
+        {
+          "slug": "bone-e-viseira-para-corrida",
+          "titulo": "Boné e viseira para corrida: como escolher o ideal",
+          "jaTemLink": false
+        },
+        {
           "slug": "top-de-academia-sustentacao",
           "titulo": "Top de academia e sustentação: como escolher o ideal",
           "jaTemLink": true
+        },
+        {
+          "slug": "camiseta-dry-fit-feminina",
+          "titulo": "Camiseta Dry Fit Feminina: Como Escolher o Modelo Ideal",
+          "jaTemLink": false
         },
         {
           "slug": "tenis-de-corrida-para-iniciantes",
@@ -1775,6 +3520,16 @@
           "jaTemLink": true
         },
         {
+          "slug": "corda-de-pular-para-iniciantes",
+          "titulo": "Corda de pular para iniciantes: o guia para o cardio perfeito em casa",
+          "jaTemLink": false
+        },
+        {
+          "slug": "kit-higiene-academia",
+          "titulo": "Kit higiene academia: o que levar para um pós-treino prático",
+          "jaTemLink": false
+        },
+        {
           "slug": "mini-band-treino-de-pernas",
           "titulo": "Mini band no treino de pernas: como usar e escolher a sua",
           "jaTemLink": false
@@ -1786,6 +3541,11 @@
       "titulo": "Mini band no treino de pernas: como usar e escolher a sua",
       "deveLigarPara": [
         {
+          "slug": "treino-com-elastico-para-iniciantes",
+          "titulo": "Treino com elástico para iniciantes: guia para o corpo todo",
+          "jaTemLink": false
+        },
+        {
           "slug": "pilates-em-casa-com-bola",
           "titulo": "Pilates em Casa com Bola: Guia Prático para Começar",
           "jaTemLink": false
@@ -1796,9 +3556,49 @@
           "jaTemLink": true
         },
         {
+          "slug": "corda-de-pular-para-iniciantes",
+          "titulo": "Corda de pular para iniciantes: o guia para o cardio perfeito em casa",
+          "jaTemLink": false
+        },
+        {
+          "slug": "colchonete-ou-tapete-de-yoga",
+          "titulo": "Colchonete ou tapete de yoga: qual escolher para treinar em casa?",
+          "jaTemLink": false
+        },
+        {
+          "slug": "meia-bola-bosu-para-que-serve",
+          "titulo": "Meia bola bosu para que serve? Guia de treino e benefícios em casa",
+          "jaTemLink": false
+        },
+        {
+          "slug": "barra-fixa-de-porta",
+          "titulo": "Barra fixa de porta: como escolher, medir e treinar com segurança",
+          "jaTemLink": false
+        },
+        {
+          "slug": "step-para-treino-aerobico-em-casa",
+          "titulo": "Step para treino aeróbico em casa: como escolher e começar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "bicicleta-ergometrica-para-casa",
+          "titulo": "Bicicleta ergométrica para casa: como escolher e começar",
+          "jaTemLink": false
+        },
+        {
           "slug": "halteres-para-treinar-em-casa",
           "titulo": "Halteres para treinar em casa: como escolher o peso ideal",
           "jaTemLink": true
+        },
+        {
+          "slug": "banco-de-supino-para-casa",
+          "titulo": "Banco de Supino para Casa: Como Escolher e Treinar com Segurança",
+          "jaTemLink": false
+        },
+        {
+          "slug": "look-de-academia-para-o-calor",
+          "titulo": "Look de academia para o calor: Guia para treinar com frescor e estilo",
+          "jaTemLink": false
         },
         {
           "slug": "bolsa-para-academia-e-trabalho",
@@ -1822,6 +3622,26 @@
       "titulo": "Como cuidar do cabelo depois do treino sem ressecar os fios",
       "deveLigarPara": [
         {
+          "slug": "cuidados-com-a-pele-depois-da-academia",
+          "titulo": "Cuidados Com a Pele Depois da Academia: Guia para Acalmar e Hidratar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "como-proteger-o-cabelo-do-sol-e-da-piscina",
+          "titulo": "Como Proteger o Cabelo do Sol e da Piscina ao Treinar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "cuidados-com-as-maos-musculacao",
+          "titulo": "Cuidados com as Mãos na Musculação: Evite Calos e Ressecamento",
+          "jaTemLink": false
+        },
+        {
+          "slug": "escova-secadora-para-o-pos-treino",
+          "titulo": "Escova secadora para o pós-treino: saia pronta da academia em minutos",
+          "jaTemLink": false
+        },
+        {
           "slug": "skincare-para-quem-treina",
           "titulo": "Skincare para quem treina: rotina prática antes e depois",
           "jaTemLink": true
@@ -1837,8 +3657,23 @@
           "jaTemLink": false
         },
         {
+          "slug": "como-evitar-espinhas-causadas-pelo-suor",
+          "titulo": "Como evitar espinhas causadas pelo suor: Guia prático e eficaz",
+          "jaTemLink": false
+        },
+        {
+          "slug": "banho-relaxante-pos-treino",
+          "titulo": "Banho Relaxante Pós-Treino: Guia de Autocuidado e Recuperação",
+          "jaTemLink": false
+        },
+        {
           "slug": "maquiagem-que-resiste-ao-suor",
           "titulo": "Maquiagem que resiste ao suor: truques para treinar sem derreter",
+          "jaTemLink": false
+        },
+        {
+          "slug": "kit-higiene-academia",
+          "titulo": "Kit higiene academia: o que levar para um pós-treino prático",
           "jaTemLink": false
         },
         {
@@ -1853,13 +3688,48 @@
       "titulo": "Top de academia e sustentação: como escolher o ideal",
       "deveLigarPara": [
         {
+          "slug": "jaqueta-corta-vento-para-corrida",
+          "titulo": "Jaqueta corta-vento para corrida: como escolher e treinar com estilo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "look-de-academia-para-o-calor",
+          "titulo": "Look de academia para o calor: Guia para treinar com frescor e estilo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "conjunto-fitness-feminino",
+          "titulo": "Conjunto fitness feminino: looks práticos e estilosos para o treino",
+          "jaTemLink": false
+        },
+        {
           "slug": "legging-que-nao-fica-transparente",
           "titulo": "Legging que não fica transparente: como escolher a calça ideal",
           "jaTemLink": true
         },
         {
+          "slug": "camiseta-dry-fit-feminina",
+          "titulo": "Camiseta Dry Fit Feminina: Como Escolher o Modelo Ideal",
+          "jaTemLink": false
+        },
+        {
+          "slug": "meia-de-compressao-para-corrida",
+          "titulo": "Meia de compressão para corrida: para que serve e como escolher",
+          "jaTemLink": false
+        },
+        {
+          "slug": "shorts-de-academia-que-nao-sobe",
+          "titulo": "Shorts de academia que não sobe: como escolher e treinar sem incômodo",
+          "jaTemLink": false
+        },
+        {
           "slug": "tenis-de-corrida-para-iniciantes",
           "titulo": "Tênis de corrida para iniciantes: como escolher o primeiro par",
+          "jaTemLink": false
+        },
+        {
+          "slug": "bone-e-viseira-para-corrida",
+          "titulo": "Boné e viseira para corrida: como escolher o ideal",
           "jaTemLink": false
         },
         {
@@ -1884,6 +3754,36 @@
           "jaTemLink": true
         },
         {
+          "slug": "banco-de-supino-para-casa",
+          "titulo": "Banco de Supino para Casa: Como Escolher e Treinar com Segurança",
+          "jaTemLink": false
+        },
+        {
+          "slug": "barra-fixa-de-porta",
+          "titulo": "Barra fixa de porta: como escolher, medir e treinar com segurança",
+          "jaTemLink": false
+        },
+        {
+          "slug": "treino-com-elastico-para-iniciantes",
+          "titulo": "Treino com elástico para iniciantes: guia para o corpo todo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "colchonete-ou-tapete-de-yoga",
+          "titulo": "Colchonete ou tapete de yoga: qual escolher para treinar em casa?",
+          "jaTemLink": false
+        },
+        {
+          "slug": "step-para-treino-aerobico-em-casa",
+          "titulo": "Step para treino aeróbico em casa: como escolher e começar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "corda-de-pular-para-iniciantes",
+          "titulo": "Corda de pular para iniciantes: o guia para o cardio perfeito em casa",
+          "jaTemLink": false
+        },
+        {
           "slug": "mini-band-treino-de-pernas",
           "titulo": "Mini band no treino de pernas: como usar e escolher a sua",
           "jaTemLink": false
@@ -1899,6 +3799,16 @@
           "jaTemLink": false
         },
         {
+          "slug": "meia-bola-bosu-para-que-serve",
+          "titulo": "Meia bola bosu para que serve? Guia de treino e benefícios em casa",
+          "jaTemLink": false
+        },
+        {
+          "slug": "bicicleta-ergometrica-para-casa",
+          "titulo": "Bicicleta ergométrica para casa: como escolher e começar",
+          "jaTemLink": false
+        },
+        {
           "slug": "pilates-em-casa-com-bola",
           "titulo": "Pilates em Casa com Bola: Guia Prático para Começar",
           "jaTemLink": false
@@ -1910,13 +3820,43 @@
       "titulo": "Skincare para quem treina: rotina prática antes e depois",
       "deveLigarPara": [
         {
+          "slug": "cuidados-com-a-pele-depois-da-academia",
+          "titulo": "Cuidados Com a Pele Depois da Academia: Guia para Acalmar e Hidratar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "banho-relaxante-pos-treino",
+          "titulo": "Banho Relaxante Pós-Treino: Guia de Autocuidado e Recuperação",
+          "jaTemLink": false
+        },
+        {
+          "slug": "kit-higiene-academia",
+          "titulo": "Kit higiene academia: o que levar para um pós-treino prático",
+          "jaTemLink": false
+        },
+        {
           "slug": "maquiagem-que-resiste-ao-suor",
           "titulo": "Maquiagem que resiste ao suor: truques para treinar sem derreter",
           "jaTemLink": false
         },
         {
+          "slug": "como-evitar-espinhas-causadas-pelo-suor",
+          "titulo": "Como evitar espinhas causadas pelo suor: Guia prático e eficaz",
+          "jaTemLink": false
+        },
+        {
           "slug": "hidratante-corporal-pos-treino",
           "titulo": "Hidratante corporal pós-treino: pele macia sem grudar na roupa",
+          "jaTemLink": false
+        },
+        {
+          "slug": "cuidados-com-as-maos-musculacao",
+          "titulo": "Cuidados com as Mãos na Musculação: Evite Calos e Ressecamento",
+          "jaTemLink": false
+        },
+        {
+          "slug": "escova-secadora-para-o-pos-treino",
+          "titulo": "Escova secadora para o pós-treino: saia pronta da academia em minutos",
           "jaTemLink": false
         },
         {
@@ -1935,6 +3875,11 @@
           "jaTemLink": true
         },
         {
+          "slug": "como-proteger-o-cabelo-do-sol-e-da-piscina",
+          "titulo": "Como Proteger o Cabelo do Sol e da Piscina ao Treinar",
+          "jaTemLink": false
+        },
+        {
           "slug": "creatina-como-escolher",
           "titulo": "Creatina: o que é, como escolher e os cuidados antes de começar",
           "jaTemLink": false
@@ -1946,6 +3891,26 @@
       "titulo": "Short saia fitness: como escolher e usar no treino e no verão",
       "deveLigarPara": [
         {
+          "slug": "shorts-de-academia-que-nao-sobe",
+          "titulo": "Shorts de academia que não sobe: como escolher e treinar sem incômodo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "look-de-academia-para-o-calor",
+          "titulo": "Look de academia para o calor: Guia para treinar com frescor e estilo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "jaqueta-corta-vento-para-corrida",
+          "titulo": "Jaqueta corta-vento para corrida: como escolher e treinar com estilo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "conjunto-fitness-feminino",
+          "titulo": "Conjunto fitness feminino: looks práticos e estilosos para o treino",
+          "jaTemLink": false
+        },
+        {
           "slug": "top-de-academia-sustentacao",
           "titulo": "Top de academia e sustentação: como escolher o ideal",
           "jaTemLink": false
@@ -1956,13 +3921,33 @@
           "jaTemLink": false
         },
         {
+          "slug": "camiseta-dry-fit-feminina",
+          "titulo": "Camiseta Dry Fit Feminina: Como Escolher o Modelo Ideal",
+          "jaTemLink": false
+        },
+        {
           "slug": "legging-que-nao-fica-transparente",
           "titulo": "Legging que não fica transparente: como escolher a calça ideal",
           "jaTemLink": false
         },
         {
+          "slug": "bone-e-viseira-para-corrida",
+          "titulo": "Boné e viseira para corrida: como escolher o ideal",
+          "jaTemLink": false
+        },
+        {
           "slug": "tenis-de-corrida-para-iniciantes",
           "titulo": "Tênis de corrida para iniciantes: como escolher o primeiro par",
+          "jaTemLink": false
+        },
+        {
+          "slug": "meia-de-compressao-para-corrida",
+          "titulo": "Meia de compressão para corrida: para que serve e como escolher",
+          "jaTemLink": false
+        },
+        {
+          "slug": "escova-secadora-para-o-pos-treino",
+          "titulo": "Escova secadora para o pós-treino: saia pronta da academia em minutos",
           "jaTemLink": false
         }
       ]
@@ -1974,6 +3959,31 @@
         {
           "slug": "top-de-academia-sustentacao",
           "titulo": "Top de academia e sustentação: como escolher o ideal",
+          "jaTemLink": false
+        },
+        {
+          "slug": "conjunto-fitness-feminino",
+          "titulo": "Conjunto fitness feminino: looks práticos e estilosos para o treino",
+          "jaTemLink": false
+        },
+        {
+          "slug": "camiseta-dry-fit-feminina",
+          "titulo": "Camiseta Dry Fit Feminina: Como Escolher o Modelo Ideal",
+          "jaTemLink": false
+        },
+        {
+          "slug": "shorts-de-academia-que-nao-sobe",
+          "titulo": "Shorts de academia que não sobe: como escolher e treinar sem incômodo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "look-de-academia-para-o-calor",
+          "titulo": "Look de academia para o calor: Guia para treinar com frescor e estilo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "jaqueta-corta-vento-para-corrida",
+          "titulo": "Jaqueta corta-vento para corrida: como escolher e treinar com estilo",
           "jaTemLink": false
         },
         {
@@ -1990,6 +4000,16 @@
           "slug": "short-saia-fitness",
           "titulo": "Short saia fitness: como escolher e usar no treino e no verão",
           "jaTemLink": false
+        },
+        {
+          "slug": "meia-de-compressao-para-corrida",
+          "titulo": "Meia de compressão para corrida: para que serve e como escolher",
+          "jaTemLink": false
+        },
+        {
+          "slug": "bone-e-viseira-para-corrida",
+          "titulo": "Boné e viseira para corrida: como escolher o ideal",
+          "jaTemLink": false
         }
       ]
     },
@@ -1998,6 +4018,26 @@
       "titulo": "Body splash para academia: como usar depois do treino",
       "deveLigarPara": [
         {
+          "slug": "cuidados-com-a-pele-depois-da-academia",
+          "titulo": "Cuidados Com a Pele Depois da Academia: Guia para Acalmar e Hidratar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "banho-relaxante-pos-treino",
+          "titulo": "Banho Relaxante Pós-Treino: Guia de Autocuidado e Recuperação",
+          "jaTemLink": false
+        },
+        {
+          "slug": "kit-higiene-academia",
+          "titulo": "Kit higiene academia: o que levar para um pós-treino prático",
+          "jaTemLink": false
+        },
+        {
+          "slug": "escova-secadora-para-o-pos-treino",
+          "titulo": "Escova secadora para o pós-treino: saia pronta da academia em minutos",
+          "jaTemLink": false
+        },
+        {
           "slug": "como-cuidar-do-cabelo-depois-do-treino",
           "titulo": "Como cuidar do cabelo depois do treino sem ressecar os fios",
           "jaTemLink": false
@@ -2005,6 +4045,21 @@
         {
           "slug": "skincare-para-quem-treina",
           "titulo": "Skincare para quem treina: rotina prática antes e depois",
+          "jaTemLink": false
+        },
+        {
+          "slug": "cuidados-com-as-maos-musculacao",
+          "titulo": "Cuidados com as Mãos na Musculação: Evite Calos e Ressecamento",
+          "jaTemLink": false
+        },
+        {
+          "slug": "como-proteger-o-cabelo-do-sol-e-da-piscina",
+          "titulo": "Como Proteger o Cabelo do Sol e da Piscina ao Treinar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "como-evitar-espinhas-causadas-pelo-suor",
+          "titulo": "Como evitar espinhas causadas pelo suor: Guia prático e eficaz",
           "jaTemLink": false
         },
         {
@@ -2034,6 +4089,26 @@
           "jaTemLink": false
         },
         {
+          "slug": "banco-de-supino-para-casa",
+          "titulo": "Banco de Supino para Casa: Como Escolher e Treinar com Segurança",
+          "jaTemLink": false
+        },
+        {
+          "slug": "treino-com-elastico-para-iniciantes",
+          "titulo": "Treino com elástico para iniciantes: guia para o corpo todo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "colchonete-ou-tapete-de-yoga",
+          "titulo": "Colchonete ou tapete de yoga: qual escolher para treinar em casa?",
+          "jaTemLink": false
+        },
+        {
+          "slug": "barra-fixa-de-porta",
+          "titulo": "Barra fixa de porta: como escolher, medir e treinar com segurança",
+          "jaTemLink": false
+        },
+        {
           "slug": "mini-band-treino-de-pernas",
           "titulo": "Mini band no treino de pernas: como usar e escolher a sua",
           "jaTemLink": false
@@ -2046,6 +4121,26 @@
         {
           "slug": "pilates-em-casa-com-bola",
           "titulo": "Pilates em Casa com Bola: Guia Prático para Começar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "meia-bola-bosu-para-que-serve",
+          "titulo": "Meia bola bosu para que serve? Guia de treino e benefícios em casa",
+          "jaTemLink": false
+        },
+        {
+          "slug": "step-para-treino-aerobico-em-casa",
+          "titulo": "Step para treino aeróbico em casa: como escolher e começar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "bicicleta-ergometrica-para-casa",
+          "titulo": "Bicicleta ergométrica para casa: como escolher e começar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "corda-de-pular-para-iniciantes",
+          "titulo": "Corda de pular para iniciantes: o guia para o cardio perfeito em casa",
           "jaTemLink": false
         },
         {
@@ -2065,8 +4160,48 @@
           "jaTemLink": true
         },
         {
+          "slug": "step-para-treino-aerobico-em-casa",
+          "titulo": "Step para treino aeróbico em casa: como escolher e começar",
+          "jaTemLink": false
+        },
+        {
           "slug": "halteres-para-treinar-em-casa",
           "titulo": "Halteres para treinar em casa: como escolher o peso ideal",
+          "jaTemLink": false
+        },
+        {
+          "slug": "treino-com-elastico-para-iniciantes",
+          "titulo": "Treino com elástico para iniciantes: guia para o corpo todo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "corda-de-pular-para-iniciantes",
+          "titulo": "Corda de pular para iniciantes: o guia para o cardio perfeito em casa",
+          "jaTemLink": false
+        },
+        {
+          "slug": "banco-de-supino-para-casa",
+          "titulo": "Banco de Supino para Casa: Como Escolher e Treinar com Segurança",
+          "jaTemLink": false
+        },
+        {
+          "slug": "meia-bola-bosu-para-que-serve",
+          "titulo": "Meia bola bosu para que serve? Guia de treino e benefícios em casa",
+          "jaTemLink": false
+        },
+        {
+          "slug": "barra-fixa-de-porta",
+          "titulo": "Barra fixa de porta: como escolher, medir e treinar com segurança",
+          "jaTemLink": false
+        },
+        {
+          "slug": "bicicleta-ergometrica-para-casa",
+          "titulo": "Bicicleta ergométrica para casa: como escolher e começar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "colchonete-ou-tapete-de-yoga",
+          "titulo": "Colchonete ou tapete de yoga: qual escolher para treinar em casa?",
           "jaTemLink": false
         },
         {
@@ -2096,8 +4231,28 @@
           "jaTemLink": true
         },
         {
+          "slug": "step-para-treino-aerobico-em-casa",
+          "titulo": "Step para treino aeróbico em casa: como escolher e começar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "bicicleta-ergometrica-para-casa",
+          "titulo": "Bicicleta ergométrica para casa: como escolher e começar",
+          "jaTemLink": false
+        },
+        {
           "slug": "halteres-para-treinar-em-casa",
           "titulo": "Halteres para treinar em casa: como escolher o peso ideal",
+          "jaTemLink": false
+        },
+        {
+          "slug": "banco-de-supino-para-casa",
+          "titulo": "Banco de Supino para Casa: Como Escolher e Treinar com Segurança",
+          "jaTemLink": false
+        },
+        {
+          "slug": "barra-fixa-de-porta",
+          "titulo": "Barra fixa de porta: como escolher, medir e treinar com segurança",
           "jaTemLink": false
         },
         {
@@ -2111,8 +4266,33 @@
           "jaTemLink": false
         },
         {
+          "slug": "cuidados-com-as-maos-musculacao",
+          "titulo": "Cuidados com as Mãos na Musculação: Evite Calos e Ressecamento",
+          "jaTemLink": false
+        },
+        {
           "slug": "skincare-para-quem-treina",
           "titulo": "Skincare para quem treina: rotina prática antes e depois",
+          "jaTemLink": false
+        },
+        {
+          "slug": "meia-bola-bosu-para-que-serve",
+          "titulo": "Meia bola bosu para que serve? Guia de treino e benefícios em casa",
+          "jaTemLink": false
+        },
+        {
+          "slug": "treino-com-elastico-para-iniciantes",
+          "titulo": "Treino com elástico para iniciantes: guia para o corpo todo",
+          "jaTemLink": false
+        },
+        {
+          "slug": "colchonete-ou-tapete-de-yoga",
+          "titulo": "Colchonete ou tapete de yoga: qual escolher para treinar em casa?",
+          "jaTemLink": false
+        },
+        {
+          "slug": "corda-de-pular-para-iniciantes",
+          "titulo": "Corda de pular para iniciantes: o guia para o cardio perfeito em casa",
           "jaTemLink": false
         },
         {
@@ -2132,8 +4312,38 @@
           "jaTemLink": false
         },
         {
+          "slug": "cuidados-com-a-pele-depois-da-academia",
+          "titulo": "Cuidados Com a Pele Depois da Academia: Guia para Acalmar e Hidratar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "como-evitar-espinhas-causadas-pelo-suor",
+          "titulo": "Como evitar espinhas causadas pelo suor: Guia prático e eficaz",
+          "jaTemLink": false
+        },
+        {
           "slug": "skincare-para-quem-treina",
           "titulo": "Skincare para quem treina: rotina prática antes e depois",
+          "jaTemLink": false
+        },
+        {
+          "slug": "banho-relaxante-pos-treino",
+          "titulo": "Banho Relaxante Pós-Treino: Guia de Autocuidado e Recuperação",
+          "jaTemLink": false
+        },
+        {
+          "slug": "cuidados-com-as-maos-musculacao",
+          "titulo": "Cuidados com as Mãos na Musculação: Evite Calos e Ressecamento",
+          "jaTemLink": false
+        },
+        {
+          "slug": "como-proteger-o-cabelo-do-sol-e-da-piscina",
+          "titulo": "Como Proteger o Cabelo do Sol e da Piscina ao Treinar",
+          "jaTemLink": false
+        },
+        {
+          "slug": "kit-higiene-academia",
+          "titulo": "Kit higiene academia: o que levar para um pós-treino prático",
           "jaTemLink": false
         },
         {
@@ -2144,6 +4354,11 @@
         {
           "slug": "body-splash-para-academia",
           "titulo": "Body splash para academia: como usar depois do treino",
+          "jaTemLink": false
+        },
+        {
+          "slug": "escova-secadora-para-o-pos-treino",
+          "titulo": "Escova secadora para o pós-treino: saia pronta da academia em minutos",
           "jaTemLink": false
         },
         {
